@@ -1,0 +1,906 @@
+{
+  "BusinessEurope": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Eurochambres": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Round Table for Industry (ERT)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "AmCham EU": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "SMEunited": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Invest Europe": {
+    "feed": "https://www.investeurope.eu/rss",
+    "checked": "2026-11-30"
+  },
+  "Sifted": {
+    "feed": "https://sifted.eu/feed",
+    "checked": "2026-11-30"
+  },
+  "Atomico": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "BDI (Federation of German Industries)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "MEDEF": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "VNO-NCW": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Confindustria": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Eurofound": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Investment Bank (EIB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Commission – DG GROW": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "De Nederlandsche Bank (DNB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "AFM": {
+    "feed": "https://www.afm.nl/rss",
+    "checked": "2026-11-30"
+  },
+  "CPB Netherlands Bureau for Economic Policy Analysis": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Het Financieele Dagblad": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ING Think": {
+    "feed": "https://think.ing.com/rss",
+    "checked": "2026-11-30"
+  },
+  "Deutsche Bundesbank": {
+    "feed": "https://www.bundesbank.de/service/rss/en/633292/feed.rss",
+    "checked": "2026-11-30"
+  },
+  "BaFin": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ifo Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Handelsblatt": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Oesterreichische Nationalbank (OeNB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "WIFO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Swiss National Bank (SNB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "FINMA": {
+    "feed": "https://www.finma.ch/rss/news",
+    "checked": "2026-11-30"
+  },
+  "KOF Swiss Economic Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Neue Zürcher Zeitung (NZZ)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "NATO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "EU Institute for Security Studies (EUISS)": {
+    "feed": "https://www.iss.europa.eu/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "IISS": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "RUSI": {
+    "feed": "https://www.rusi.org/rss/latest-commentary.xml",
+    "checked": "2026-11-30"
+  },
+  "Clingendael": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "The Hague Centre for Strategic Studies (HCSS)": {
+    "feed": "https://hcss.nl/feed/",
+    "checked": "2026-11-30"
+  },
+  "SWP – German Institute for International and Security Affairs": {
+    "feed": "https://www.swp-berlin.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "DGAP – German Council on Foreign Relations": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "IFRI": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Carnegie Europe": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Centre for European Reform (CER)": {
+    "feed": "https://www.cer.eu/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "European Defence Agency (EDA)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "OSCE": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Munich Security Conference": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Leadership Network (ELN)": {
+    "feed": "https://europeanleadershipnetwork.org/feed",
+    "checked": "2026-11-30"
+  },
+  "European Commission – Press Corner": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Parliament": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Council of the EU": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Court of Justice of the EU (CJEU)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "EUR-Lex": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Central Bank (ECB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Eurostat": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Parliamentary Research Service (EPRS)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Euractiv": {
+    "feed": "https://euractiv.com/feed/",
+    "checked": "2026-11-30"
+  },
+  "Politico Europe": {
+    "feed": "https://www.politico.eu/feed/",
+    "checked": "2026-11-30"
+  },
+  "EUobserver": {
+    "feed": "https://euobserver.com/feed/",
+    "checked": "2026-11-30"
+  },
+  "European Policy Centre (EPC)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "CEPS": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Jacques Delors Institute": {
+    "feed": "https://institutdelors.eu/feed/",
+    "checked": "2026-11-30"
+  },
+  "Bruegel": {
+    "feed": "https://www.bruegel.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "WTO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNCTAD": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "International Chamber of Commerce (ICC)": {
+    "feed": "https://iccwbo.org/feed",
+    "checked": "2026-11-30"
+  },
+  "OECD": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "World Economic Forum": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Harvard Business Review": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "McKinsey Global Institute": {
+    "feed": "https://mckinsey.com/rss",
+    "checked": "2026-11-30"
+  },
+  "Financial Times": {
+    "feed": "https://ft.com/rss/news",
+    "checked": "2026-11-30"
+  },
+  "The Economist": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Reuters Business": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Peterson Institute for International Economics (PIIE)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Global Trade Alert": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "fDi Intelligence": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "International Trade Centre (ITC)": {
+    "feed": "https://intracen.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Nikkei Asia": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "International Energy Agency (IEA)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "IRENA": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "OPEC": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "US Energy Information Administration (EIA)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Oxford Institute for Energy Studies": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Ember": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ACER": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ENTSO-E": {
+    "feed": "https://www.entsoe.eu/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "ENTSOG": {
+    "feed": "https://www.entsog.eu/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Center on Global Energy Policy (Columbia)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Energy Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "S&P Global Commodity Insights": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Argus Media": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Clean Energy Wire": {
+    "feed": "https://www.cleanenergywire.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "BloombergNEF": {
+    "feed": "https://about.bnef.com/feed",
+    "checked": "2026-11-30"
+  },
+  "IMF": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "World Bank": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Bank for International Settlements (BIS)": {
+    "feed": "https://www.bis.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Financial Stability Board (FSB)": {
+    "feed": "https://www.fsb.org/feed",
+    "checked": "2026-11-30"
+  },
+  "New Development Bank (BRICS)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Asian Infrastructure Investment Bank (AIIB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "African Development Bank (AfDB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Asian Development Bank (ADB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Inter-American Development Bank (IDB)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "EBRD": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Institute of International Finance (IIF)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Center for Global Development (CGD)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ODI Global": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "OMFIF": {
+    "feed": "https://www.omfif.org/feed/",
+    "checked": "2026-11-30"
+  },
+  "Bretton Woods Project": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European External Action Service (EEAS)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Council on Foreign Relations (ECFR)": {
+    "feed": "https://ecfr.eu/feed/",
+    "checked": "2026-11-30"
+  },
+  "Egmont Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Chatham House": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Istituto Affari Internazionali (IAI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ISPI": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Elcano Royal Institute": {
+    "feed": "https://www.realinstitutoelcano.org/feed/",
+    "checked": "2026-11-30"
+  },
+  "Polish Institute of International Affairs (PISM)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Finnish Institute of International Affairs (FIIA)": {
+    "feed": "https://fiia.fi/feed",
+    "checked": "2026-11-30"
+  },
+  "Swedish Institute of International Affairs (UI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Danish Institute for International Studies (DIIS)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Austrian Institute for International Affairs (oiip)": {
+    "feed": "https://www.oiip.ac.at/feed",
+    "checked": "2026-11-30"
+  },
+  "German Marshall Fund (GMF)": {
+    "feed": "https://www.gmfus.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Friends of Europe": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Norwegian Institute of International Affairs (NUPI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "MIT Technology Review": {
+    "feed": "https://www.technologyreview.com/feed",
+    "checked": "2026-11-30"
+  },
+  "Wired": {
+    "feed": "https://www.wired.com/feed/rss",
+    "checked": "2026-11-30"
+  },
+  "Ars Technica": {
+    "feed": "https://arstechnica.com/feed",
+    "checked": "2026-11-30"
+  },
+  "The Verge": {
+    "feed": "https://www.theverge.com/rss/index.xml",
+    "checked": "2026-11-30"
+  },
+  "Rest of World": {
+    "feed": "https://restofworld.org/feed/latest",
+    "checked": "2026-11-30"
+  },
+  "IEEE Spectrum": {
+    "feed": "https://spectrum.ieee.org/feeds/feed.rss",
+    "checked": "2026-11-30"
+  },
+  "Nature News": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "TechCrunch": {
+    "feed": "https://techcrunch.com/feed/",
+    "checked": "2026-11-30"
+  },
+  "Tech.eu": {
+    "feed": "https://tech.eu/feed",
+    "checked": "2026-11-30"
+  },
+  "Stratechery": {
+    "feed": "https://stratechery.com/feed",
+    "checked": "2026-11-30"
+  },
+  "ITU": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Australian Strategic Policy Institute (ASPI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "SEMI": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "European Patent Office (EPO)": {
+    "feed": "https://www.epo.org/en/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "WIPO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "CSIS": {
+    "feed": "https://www.csis.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Brookings Institution": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Council on Foreign Relations (CFR)": {
+    "feed": "https://www.cfr.org/feed",
+    "checked": "2026-11-30"
+  },
+  "Atlantic Council (GeoEconomics Center)": {
+    "feed": "https://www.atlanticcouncil.org/feed/",
+    "checked": "2026-11-30"
+  },
+  "Foreign Affairs": {
+    "feed": "https://www.foreignaffairs.com/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Foreign Policy": {
+    "feed": "https://foreignpolicy.com/feed",
+    "checked": "2026-11-30"
+  },
+  "Lowy Institute": {
+    "feed": "https://www.lowyinstitute.org/feed",
+    "checked": "2026-11-30"
+  },
+  "Observer Research Foundation (ORF)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "MERICS": {
+    "feed": "https://merics.org/en/rss",
+    "checked": "2026-11-30"
+  },
+  "Rhodium Group": {
+    "feed": "https://rhg.com/feed",
+    "checked": "2026-11-30"
+  },
+  "Eurasia Group": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Kiel Institute for the World Economy": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Hinrich Foundation": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "The Diplomat": {
+    "feed": "https://thediplomat.com/feed",
+    "checked": "2026-11-30"
+  },
+  "South African Institute of International Affairs (SAIIA)": {
+    "feed": "https://saiia.org.za/feed/",
+    "checked": "2026-11-30"
+  },
+  "International Crisis Group": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ACLED": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "SIPRI": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Institute for the Study of War (ISW)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Uppsala Conflict Data Program (UCDP)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ICRC": {
+    "feed": "https://www.icrc.org/en/rss/general",
+    "checked": "2026-11-30"
+  },
+  "ReliefWeb (UN OCHA)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "War on the Rocks": {
+    "feed": "https://warontherocks.com/feed",
+    "checked": "2026-11-30"
+  },
+  "Small Arms Survey": {
+    "feed": "https://www.smallarmssurvey.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Bellingcat": {
+    "feed": "https://www.bellingcat.com/feed",
+    "checked": "2026-11-30"
+  },
+  "Geneva Centre for Security Policy (GCSP)": {
+    "feed": "https://www.gcsp.ch/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Peace Research Institute Oslo (PRIO)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Berghof Foundation": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Conflict Armament Research": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Global Centre for the Responsibility to Protect": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Human Rights Watch": {
+    "feed": "https://www.hrw.org/rss",
+    "checked": "2026-11-30"
+  },
+  "Amnesty International": {
+    "feed": "https://www.amnesty.org/en/feed/",
+    "checked": "2026-11-30"
+  },
+  "International IDEA": {
+    "feed": "https://www.idea.int:443/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Freedom House": {
+    "feed": "https://freedomhouse.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "V-Dem Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "IFES": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ElectionGuide (IFES)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "OSCE ODIHR": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "CIVICUS": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UN Human Rights Office (OHCHR)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Council of Europe": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Transparency International": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Reporters Without Borders (RSF)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "openDemocracy": {
+    "feed": "https://www.opendemocracy.net/rss/",
+    "checked": "2026-11-30"
+  },
+  "Access Now": {
+    "feed": "https://www.accessnow.org/feed/",
+    "checked": "2026-11-30"
+  },
+  "UN News": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Security Council Report": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNDP": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNHCR": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNESCO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "WHO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "ILO": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNICEF": {
+    "feed": "https://www.unicef.org/news/rss",
+    "checked": "2026-11-30"
+  },
+  "UN Global Compact": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "PassBlue": {
+    "feed": "https://passblue.com/feed/",
+    "checked": "2026-11-30"
+  },
+  "International Peace Institute (IPI)": {
+    "feed": "https://www.ipinst.org/feed",
+    "checked": "2026-11-30"
+  },
+  "United Nations University (UNU)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Stimson Center": {
+    "feed": "https://stimson.org/feed",
+    "checked": "2026-11-30"
+  },
+  "Geneva Graduate Institute – Global Governance Centre": {
+    "feed": "https://www.graduateinstitute.ch/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Devex": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "IPCC": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNFCCC": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "UNEP": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Carbon Brief": {
+    "feed": "https://www.carbonbrief.org/feed",
+    "checked": "2026-11-30"
+  },
+  "World Resources Institute (WRI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Climate Action Tracker": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Potsdam Institute for Climate Impact Research (PIK)": {
+    "feed": "https://www.pik-potsdam.de/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "European Environment Agency (EEA)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Copernicus Climate Change Service": {
+    "feed": "https://climate.copernicus.eu/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Global Center on Adaptation (GCA)": {
+    "feed": "https://gca.org/feed",
+    "checked": "2026-11-30"
+  },
+  "E3G": {
+    "feed": "https://www.e3g.org/feed",
+    "checked": "2026-11-30"
+  },
+  "IISD (Earth Negotiations Bulletin)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Grantham Research Institute (LSE)": {
+    "feed": "https://www.lse.ac.uk/granthaminstitute/home/feed/",
+    "checked": "2026-11-30"
+  },
+  "Climate Policy Initiative": {
+    "feed": "https://www.climatepolicyinitiative.org/feed",
+    "checked": "2026-11-30"
+  },
+  "UNDRR / PreventionWeb": {
+    "feed": "https://www.undrr.org/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "Deltares": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "OECD.AI Policy Observatory": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Stanford HAI": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "AI Now Institute": {
+    "feed": "https://ainowinstitute.org/feed",
+    "checked": "2026-11-30"
+  },
+  "Ada Lovelace Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Epoch AI": {
+    "feed": "https://epoch.ai/atom.xml",
+    "checked": "2026-11-30"
+  },
+  "CSET (Georgetown)": {
+    "feed": "https://cset.georgetown.edu/feed/",
+    "checked": "2026-11-30"
+  },
+  "EU AI Act Newsletter (Future of Life Institute)": {
+    "feed": "https://artificialintelligenceact.eu/feed/",
+    "checked": "2026-11-30"
+  },
+  "European Commission – AI Office": {
+    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "The Batch (DeepLearning.AI)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Centre for the Governance of AI (GovAI)": {
+    "feed": "https://www.governance.ai/post/rss.xml",
+    "checked": "2026-11-30"
+  },
+  "AlgorithmWatch": {
+    "feed": "https://algorithmwatch.org/feed",
+    "checked": "2026-11-30"
+  },
+  "UK AI Security Institute": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Partnership on AI": {
+    "feed": "https://partnershiponai.org/feed",
+    "checked": "2026-11-30"
+  },
+  "interface (formerly SNV)": {
+    "feed": null,
+    "checked": "2026-11-30"
+  },
+  "Hugging Face Blog": {
+    "feed": "https://huggingface.co/blog/feed.xml",
+    "checked": "2026-11-30"
+  }
+}
