@@ -29,15 +29,19 @@ def _client():
 
 
 def _ask_tool(client, model: str, system: str, prompt: str, tool: dict) -> dict:
-    """Force the model to answer by filling in `tool`'s schema; return that data."""
-    resp = client.messages.create(
-        model=model,
-        max_tokens=MAX_TOKENS,
-        system=system,
-        tools=[tool],
-        tool_choice={"type": "tool", "name": tool["name"]},
-        messages=[{"role": "user", "content": prompt}],
-    )
+    """Have the model answer by filling in `tool`'s schema; return that data.
+    Some models don't allow a forced tool choice; for those we ask instead of force."""
+    kwargs = dict(model=model, max_tokens=MAX_TOKENS, system=system, tools=[tool],
+                  messages=[{"role": "user", "content": prompt}])
+    try:
+        resp = client.messages.create(
+            tool_choice={"type": "tool", "name": tool["name"]}, **kwargs)
+    except anthropic.BadRequestError as exc:
+        if "tool_choice" not in str(exc):
+            raise
+        kwargs["messages"] = [{"role": "user", "content":
+                               prompt + f"\n\nRespond ONLY by calling the `{tool['name']}` tool."}]
+        resp = client.messages.create(tool_choice={"type": "auto"}, **kwargs)
     if resp.stop_reason == "max_tokens":
         raise ValueError("answer was cut off (too long)")
     for block in resp.content:
