@@ -15,12 +15,13 @@ import json
 import os
 import re
 
+from concurrent.futures import ThreadPoolExecutor
+
 import anthropic
 
 from .common import CONFIG, DIGEST_MODEL, THEMES, TRIAGE_MODEL
 
 BATCH_SIZE = 50           # items per triage call (small = short, reliable answers)
-MAX_DIGEST_ITEMS = 200    # most important kept items sent to the digest writer
 MAX_TOKENS = 16000
 
 
@@ -70,6 +71,8 @@ Judge each item strictly against the reader's interests below.
 TRIAGE_PROMPT = """Screen every item below and record one judgement per item.
 - keep=false for anything irrelevant per the reader's interests, or importance 1.
 - duplicate_of: the id of an EARLIER item in this list about the same story, else null.
+- title_en: the item's title in English (translate it if it is in Dutch, German or any
+  other language; copy it unchanged if it is already English).
 
 ITEMS:
 {items}
@@ -93,8 +96,9 @@ TRIAGE_TOOL = {
                         "region": {"type": "string", "description": "e.g. EU, Global, Netherlands"},
                         "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
                         "duplicate_of": {"type": ["string", "null"]},
+                        "title_en": {"type": "string", "description": "title in English"},
                     },
-                    "required": ["id", "keep", "importance", "theme"],
+                    "required": ["id", "keep", "importance", "theme", "title_en"],
                 },
             }
         },
@@ -148,6 +152,7 @@ def triage(items: list) -> list:
             "region": r.get("region"),
             "tags": r.get("tags") or [],
             "duplicate_of": r.get("duplicate_of"),
+            "title_en": r.get("title_en") or item["title"],
         })
     kept = sum(1 for j in judged if j.get("keep"))
     failed = sum(1 for j in judged if j.get("triage_failed"))
@@ -155,21 +160,26 @@ def triage(items: list) -> list:
     return judged
 
 
-# ---------- stage 3: digest ----------
+# ---------- stage 3: digest (one writer call per theme) ----------
 
-DIGEST_SYSTEM = """You write a daily intelligence briefing for a busy reader.
+STORIES_PER_THEME = 5     # most stories any theme gets in the morning digest
+ITEMS_PER_THEME = 60      # most kept items sent to the writer for one theme
+
+DIGEST_SYSTEM = """You write one section of a daily intelligence briefing for a busy reader.
 Style: fast, legible, neutral, factual. No hype, no opinion, no filler.
+Always write in English. Many sources are in Dutch, German, French or other languages:
+translate their content faithfully; keep official names (laws, bodies) recognisable,
+e.g. "Tweede Kamer (Dutch House of Representatives)".
 
 {interests}
 """
 
-DIGEST_PROMPT = """Below are today's screened items (already filtered for relevance).
+THEME_PROMPT = """Today's screened items for the theme "{theme}" (already filtered for relevance).
 1. Merge items that cover the same story (across organisations) into ONE story.
 2. For each story write a short headline and 1-2 bullet points (max ~30 words each)
    saying what happened and why it matters.
-3. Group stories by theme; within a theme order by importance (5 first).
-   Keep at most 6 stories per theme: the most important ones.
-4. top_lines: the 3-5 most important developments of the day, one line each.
+3. Return at most {n} stories, most important first. When stories are equally
+   important, prefer those from sources marked priority "core".
 Never invent facts beyond the items. Refer to sources only by item ids.
 
 ITEMS:
@@ -177,61 +187,100 @@ ITEMS:
 """
 
 ID_LIST = {"type": "array", "items": {"type": "string"}}
-DIGEST_TOOL = {
-    "name": "write_briefing",
-    "description": "Write the structured daily briefing.",
+THEME_TOOL = {
+    "name": "write_section",
+    "description": "Write the stories for one theme of the briefing.",
     "input_schema": {
         "type": "object",
-        "properties": {
-            "top_lines": {"type": "array", "items": {
-                "type": "object",
-                "properties": {"text": {"type": "string"}, "ids": ID_LIST},
-                "required": ["text", "ids"]}},
-            "sections": {"type": "array", "items": {
-                "type": "object",
-                "properties": {
-                    "theme": {"type": "string", "enum": THEMES},
-                    "stories": {"type": "array", "items": {
-                        "type": "object",
-                        "properties": {
-                            "headline": {"type": "string"},
-                            "bullets": {"type": "array", "items": {"type": "string"}},
-                            "importance": {"type": "integer", "minimum": 1, "maximum": 5},
-                            "ids": ID_LIST,
-                        },
-                        "required": ["headline", "bullets", "importance", "ids"]}},
-                },
-                "required": ["theme", "stories"]}},
-        },
-        "required": ["top_lines", "sections"],
+        "properties": {"stories": {"type": "array", "items": {
+            "type": "object",
+            "properties": {
+                "headline": {"type": "string"},
+                "bullets": {"type": "array", "items": {"type": "string"}},
+                "importance": {"type": "integer", "minimum": 1, "maximum": 5},
+                "ids": ID_LIST,
+            },
+            "required": ["headline", "bullets", "importance", "ids"]}}},
+        "required": ["stories"],
+    },
+}
+
+TOP_PROMPT = """Here are all stories in today's briefing, numbered.
+Pick the 3-5 most important developments of the day and write one line for each.
+
+STORIES:
+{stories}
+"""
+
+TOP_TOOL = {
+    "name": "write_top_lines",
+    "description": "Write the top lines of the day.",
+    "input_schema": {
+        "type": "object",
+        "properties": {"top_lines": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"text": {"type": "string"},
+                           "story": {"type": "integer", "description": "story number"}},
+            "required": ["text", "story"]}}},
+        "required": ["top_lines"],
     },
 }
 
 
-def _fallback_digest(kept: list) -> dict:
-    """If the writer fails, still deliver a plain list of the top items by theme."""
-    sections = {}
-    for i in kept:
-        sections.setdefault(i["theme"], []).append({
-            "headline": i["title"], "bullets": [i["summary"][:200]] if i["summary"] else [],
-            "importance": i.get("importance") or 2, "ids": [i["id"]]})
-    return {"top_lines": [], "sections": [
-        {"theme": t, "stories": sorted(s, key=lambda x: -x["importance"])[:6]}
-        for t, s in sections.items()]}
+def _fallback_section(items: list) -> list:
+    """If the writer fails for a theme, still list its most important items."""
+    return [{"headline": i.get("title_en") or i["title"],
+             "bullets": [i["summary"][:200]] if i["summary"] else [],
+             "importance": i.get("importance") or 2, "ids": [i["id"]]}
+            for i in items[:STORIES_PER_THEME]]
+
+
+def _write_section(client, system, theme, items) -> dict:
+    items = sorted(items, key=lambda i: (-(i.get("importance") or 0),
+                                         i.get("priority") != "core"))[:ITEMS_PER_THEME]
+    compact = [{"id": i["id"], "org": i["organisation"], "priority": i.get("priority") or "",
+                "importance": i.get("importance"), "title": i.get("title_en") or i["title"],
+                "original_title": i["title"], "summary": i["summary"][:400],
+                "type": i["type"]} for i in items]
+    try:
+        data = _ask_tool(client, DIGEST_MODEL, system,
+                         THEME_PROMPT.format(theme=theme, n=STORIES_PER_THEME,
+                                             items=json.dumps(compact, ensure_ascii=False)),
+                         THEME_TOOL)
+        stories = data.get("stories", [])[:STORIES_PER_THEME]
+    except Exception as exc:
+        print(f"[sleuth] WARNING: writer failed for '{theme}' ({exc}); plain list used")
+        stories = _fallback_section(items)
+    stories.sort(key=lambda s: -(s.get("importance") or 0))
+    return {"theme": theme, "stories": stories}
 
 
 def digest(kept: list) -> dict:
-    kept = sorted(kept, key=lambda i: -(i.get("importance") or 0))[:MAX_DIGEST_ITEMS]
-    compact = [{"id": i["id"], "org": i["organisation"], "theme": i["theme"],
-                "importance": i.get("importance"), "title": i["title"],
-                "summary": i["summary"][:400], "type": i["type"]} for i in kept]
-    try:
-        return _ask_tool(_client(), DIGEST_MODEL, DIGEST_SYSTEM.format(interests=_interests()),
-                         DIGEST_PROMPT.format(items=json.dumps(compact, ensure_ascii=False)),
-                         DIGEST_TOOL)
-    except Exception as exc:
-        print(f"[sleuth] WARNING: digest writer failed ({exc}); using plain list instead")
-        return _fallback_digest(kept)
+    client = _client()
+    system = DIGEST_SYSTEM.format(interests=_interests())
+    by_theme = {}
+    for i in kept:
+        by_theme.setdefault(i["theme"], []).append(i)
+    themes = [t for t in THEMES if t in by_theme]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        sections = list(pool.map(lambda t: _write_section(client, system, t, by_theme[t]), themes))
+
+    numbered = [(s["theme"], st) for s in sections for st in s["stories"]]
+    top_lines = []
+    if numbered:
+        listing = "\n".join(f"{n}. [{t}] (importance {st.get('importance')}) {st['headline']}"
+                             for n, (t, st) in enumerate(numbered))
+        try:
+            data = _ask_tool(client, DIGEST_MODEL, system,
+                             TOP_PROMPT.format(stories=listing), TOP_TOOL)
+            for line in data.get("top_lines", [])[:5]:
+                n = line.get("story")
+                if isinstance(n, int) and 0 <= n < len(numbered):
+                    top_lines.append({"text": line["text"], "ids": numbered[n][1]["ids"]})
+        except Exception as exc:
+            print(f"[sleuth] WARNING: top lines failed ({exc})")
+    print(f"[sleuth] wrote {len(numbered)} stories across {len(sections)} themes")
+    return {"top_lines": top_lines, "sections": sections}
 
 
 def run(raw: dict) -> dict:
