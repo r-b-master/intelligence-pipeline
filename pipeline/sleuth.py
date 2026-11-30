@@ -5,6 +5,9 @@ score, a theme, region and tags, and linked to duplicates of the same story.
 Stage 3 (digest, stronger model): kept items are merged into stories and written up
 as short bullet points, ordered by theme and importance.
 
+The models answer through a "tool" with a fixed schema, so the reply always arrives
+as structured data instead of free text that has to be parsed.
+
 Links are never written by the AI: it refers to item ids, and the code attaches the
 real URLs, so every source link in the digest is exactly what the feed provided.
 """
@@ -16,32 +19,31 @@ import anthropic
 
 from .common import CONFIG, DIGEST_MODEL, THEMES, TRIAGE_MODEL
 
-BATCH_SIZE = 120
-MAX_DIGEST_ITEMS = 250
+BATCH_SIZE = 50           # items per triage call (small = short, reliable answers)
+MAX_DIGEST_ITEMS = 200    # most important kept items sent to the digest writer
+MAX_TOKENS = 16000
 
 
 def _client():
-    return anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
+    return anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=4)
 
 
-def _ask_json(client, model: str, system: str, prompt: str, max_tokens: int):
-    """Call the model and parse the JSON it returns (one retry on bad JSON)."""
-    for attempt in range(2):
-        resp = client.messages.create(
-            model=model,
-            max_tokens=max_tokens,
-            system=system,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
-        match = re.search(r"(\{.*\}|\[.*\])", text, re.S)
-        if match:
-            try:
-                return json.loads(match.group(1))
-            except json.JSONDecodeError:
-                pass
-        prompt += "\n\nYour previous answer was not valid JSON. Return ONLY valid JSON."
-    raise ValueError("Model did not return valid JSON")
+def _ask_tool(client, model: str, system: str, prompt: str, tool: dict) -> dict:
+    """Force the model to answer by filling in `tool`'s schema; return that data."""
+    resp = client.messages.create(
+        model=model,
+        max_tokens=MAX_TOKENS,
+        system=system,
+        tools=[tool],
+        tool_choice={"type": "tool", "name": tool["name"]},
+        messages=[{"role": "user", "content": prompt}],
+    )
+    if resp.stop_reason == "max_tokens":
+        raise ValueError("answer was cut off (too long)")
+    for block in resp.content:
+        if getattr(block, "type", "") == "tool_use":
+            return block.input
+    raise ValueError(f"no structured answer (stop_reason={resp.stop_reason})")
 
 
 def _norm(title: str) -> str:
@@ -59,43 +61,93 @@ from international organisations, think tanks, institutions and media.
 Judge each item strictly against the reader's interests below.
 
 {interests}
-
-Valid themes: {themes}
 """
 
-TRIAGE_PROMPT = """Screen these items. For EVERY item return one object:
-{{"id": str, "keep": bool, "importance": 1-5, "theme": one valid theme,
-  "region": short region label (e.g. "EU", "Global", "Netherlands", "Middle East"),
-  "tags": up to 5 short lowercase keywords,
-  "duplicate_of": id of an EARLIER item in this list covering the same story, or null}}
-
-Drop (keep=false) anything irrelevant per the reader's interests, or importance 1.
-Return ONLY a JSON array.
+TRIAGE_PROMPT = """Screen every item below and record one judgement per item.
+- keep=false for anything irrelevant per the reader's interests, or importance 1.
+- duplicate_of: the id of an EARLIER item in this list about the same story, else null.
 
 ITEMS:
 {items}
 """
 
+TRIAGE_TOOL = {
+    "name": "record_judgements",
+    "description": "Record the screening judgement for every item.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "judgements": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "id": {"type": "string"},
+                        "keep": {"type": "boolean"},
+                        "importance": {"type": "integer", "minimum": 1, "maximum": 5},
+                        "theme": {"type": "string", "enum": THEMES},
+                        "region": {"type": "string", "description": "e.g. EU, Global, Netherlands"},
+                        "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
+                        "duplicate_of": {"type": ["string", "null"]},
+                    },
+                    "required": ["id", "keep", "importance", "theme"],
+                },
+            }
+        },
+        "required": ["judgements"],
+    },
+}
+
+
+def _triage_batch(client, system, batch) -> list:
+    compact = [{"id": i["id"], "org": i["organisation"], "theme": i["theme"],
+                "title": i["title"], "summary": i["summary"][:300]} for i in batch]
+    data = _ask_tool(client, TRIAGE_MODEL, system,
+                     TRIAGE_PROMPT.format(items=json.dumps(compact, ensure_ascii=False)),
+                     TRIAGE_TOOL)
+    return data.get("judgements", [])
+
 
 def triage(items: list) -> list:
     client = _client()
-    system = TRIAGE_SYSTEM.format(interests=_interests(), themes="; ".join(THEMES))
+    system = TRIAGE_SYSTEM.format(interests=_interests())
     by_id = {i["id"]: i for i in items}
-    judged = []
+    results = {}
+
+    def run_batch(batch):
+        try:
+            for r in _triage_batch(client, system, batch):
+                if r.get("id") in by_id:
+                    results[r["id"]] = r
+        except Exception as exc:
+            if len(batch) > 5:          # split and try again in smaller pieces
+                mid = len(batch) // 2
+                run_batch(batch[:mid])
+                run_batch(batch[mid:])
+            else:
+                print(f"[sleuth] WARNING: could not screen {len(batch)} items: {exc}")
+
     for start in range(0, len(items), BATCH_SIZE):
-        batch = items[start:start + BATCH_SIZE]
-        compact = [{"id": i["id"], "org": i["organisation"], "theme": i["theme"],
-                    "title": i["title"], "summary": i["summary"][:300]} for i in batch]
-        result = _ask_json(client, TRIAGE_MODEL, system,
-                           TRIAGE_PROMPT.format(items=json.dumps(compact, ensure_ascii=False)),
-                           max_tokens=16000)
-        for r in result:
-            if r.get("id") in by_id:
-                judged.append({**by_id[r["id"]], **{k: r.get(k) for k in
-                               ("keep", "importance", "region", "tags", "duplicate_of")},
-                               "theme": r.get("theme") if r.get("theme") in THEMES
-                               else by_id[r["id"]]["theme"]})
-    print(f"[sleuth] triage kept {sum(1 for j in judged if j.get('keep'))} of {len(items)}")
+        run_batch(items[start:start + BATCH_SIZE])
+
+    judged = []
+    for item in items:
+        r = results.get(item["id"])
+        if r is None:   # never judged: kept in the archive, left out of the digest
+            judged.append({**item, "keep": False, "triage_failed": True})
+            continue
+        judged.append({
+            **item,
+            "keep": bool(r.get("keep")),
+            "importance": r.get("importance"),
+            "theme": r.get("theme") if r.get("theme") in THEMES else item["theme"],
+            "region": r.get("region"),
+            "tags": r.get("tags") or [],
+            "duplicate_of": r.get("duplicate_of"),
+        })
+    kept = sum(1 for j in judged if j.get("keep"))
+    failed = sum(1 for j in judged if j.get("triage_failed"))
+    print(f"[sleuth] triage kept {kept} of {len(items)} ({failed} could not be screened)")
     return judged
 
 
@@ -112,17 +164,56 @@ DIGEST_PROMPT = """Below are today's screened items (already filtered for releva
 2. For each story write a short headline and 1-2 bullet points (max ~30 words each)
    saying what happened and why it matters.
 3. Group stories by theme; within a theme order by importance (5 first).
-4. Also write "top_lines": the 3-5 most important developments of the day, one line each.
-Never invent facts beyond the items. Never write URLs: refer to items by their ids.
-
-Return ONLY JSON:
-{{"top_lines": [{{"text": str, "ids": [item ids]}}],
-  "sections": [{{"theme": str, "stories": [
-      {{"headline": str, "bullets": [str], "importance": 1-5, "ids": [item ids]}}]}}]}}
+   Keep at most 6 stories per theme: the most important ones.
+4. top_lines: the 3-5 most important developments of the day, one line each.
+Never invent facts beyond the items. Refer to sources only by item ids.
 
 ITEMS:
 {items}
 """
+
+ID_LIST = {"type": "array", "items": {"type": "string"}}
+DIGEST_TOOL = {
+    "name": "write_briefing",
+    "description": "Write the structured daily briefing.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "top_lines": {"type": "array", "items": {
+                "type": "object",
+                "properties": {"text": {"type": "string"}, "ids": ID_LIST},
+                "required": ["text", "ids"]}},
+            "sections": {"type": "array", "items": {
+                "type": "object",
+                "properties": {
+                    "theme": {"type": "string", "enum": THEMES},
+                    "stories": {"type": "array", "items": {
+                        "type": "object",
+                        "properties": {
+                            "headline": {"type": "string"},
+                            "bullets": {"type": "array", "items": {"type": "string"}},
+                            "importance": {"type": "integer", "minimum": 1, "maximum": 5},
+                            "ids": ID_LIST,
+                        },
+                        "required": ["headline", "bullets", "importance", "ids"]}},
+                },
+                "required": ["theme", "stories"]}},
+        },
+        "required": ["top_lines", "sections"],
+    },
+}
+
+
+def _fallback_digest(kept: list) -> dict:
+    """If the writer fails, still deliver a plain list of the top items by theme."""
+    sections = {}
+    for i in kept:
+        sections.setdefault(i["theme"], []).append({
+            "headline": i["title"], "bullets": [i["summary"][:200]] if i["summary"] else [],
+            "importance": i.get("importance") or 2, "ids": [i["id"]]})
+    return {"top_lines": [], "sections": [
+        {"theme": t, "stories": sorted(s, key=lambda x: -x["importance"])[:6]}
+        for t, s in sections.items()]}
 
 
 def digest(kept: list) -> dict:
@@ -130,9 +221,13 @@ def digest(kept: list) -> dict:
     compact = [{"id": i["id"], "org": i["organisation"], "theme": i["theme"],
                 "importance": i.get("importance"), "title": i["title"],
                 "summary": i["summary"][:400], "type": i["type"]} for i in kept]
-    return _ask_json(_client(), DIGEST_MODEL, DIGEST_SYSTEM.format(interests=_interests()),
-                     DIGEST_PROMPT.format(items=json.dumps(compact, ensure_ascii=False)),
-                     max_tokens=16000)
+    try:
+        return _ask_tool(_client(), DIGEST_MODEL, DIGEST_SYSTEM.format(interests=_interests()),
+                         DIGEST_PROMPT.format(items=json.dumps(compact, ensure_ascii=False)),
+                         DIGEST_TOOL)
+    except Exception as exc:
+        print(f"[sleuth] WARNING: digest writer failed ({exc}); using plain list instead")
+        return _fallback_digest(kept)
 
 
 def run(raw: dict) -> dict:
