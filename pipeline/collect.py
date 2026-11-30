@@ -259,6 +259,13 @@ def run() -> dict:
         w.writerow(["theme", "organisation", "website", "feed_url", "status", "new_items_today"])
         w.writerows(sorted(status_rows))
 
+    # a second run on the same day keeps what the first run already collected
+    raw_path = archive_file("raw", date, "json")
+    earlier = read_json(raw_path, {}).get("items", [])
+    if earlier:
+        have = {i["id"] for i in earlier}
+        all_items = earlier + [i for i in all_items if i["id"] not in have]
+
     raw = {
         "date": date.isoformat(),
         "collected_at": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -266,7 +273,7 @@ def run() -> dict:
         "sources_with_errors": sum(1 for r in status_rows if r[4].startswith("Error")),
         "items": all_items,
     }
-    write_json(archive_file("raw", date, "json"), raw)
-    print(f"[collect] {len(all_items)} new items from {len(orgs)} sources "
+    write_json(raw_path, raw)
+    print(f"[collect] {len(all_items)} items for today from {len(orgs)} sources "
           f"({raw['sources_with_errors']} sources failed)")
     return raw
