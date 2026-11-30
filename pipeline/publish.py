@@ -111,6 +111,20 @@ INDEX_HEADER = ["Date", "Theme", "Importance", "Headline", "Summary", "Organisat
                 "Links", "Regions", "Tags", "Content types"]
 
 
+def _parse_key(text: str) -> dict:
+    """Read the service-account key, tolerating stray characters and curly quotes
+    that sneak in when the file is copied through a text editor."""
+    text = text.replace("“", '"').replace("”", '"').replace(" ", " ")
+    start, end = text.find("{"), text.rfind("}")
+    if start == -1 or end == -1:
+        raise ValueError("GOOGLE_SERVICE_ACCOUNT_JSON does not contain a JSON key "
+                         "(it should start with { and end with })")
+    key = json.loads(text[start:end + 1])
+    if key.get("type") != "service_account":
+        raise ValueError("GOOGLE_SERVICE_ACCOUNT_JSON is JSON but not a service-account key")
+    return key
+
+
 def append_to_sheet(rows):
     sheet_id = os.environ.get("INDEX_SHEET_ID")
     creds = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON")
@@ -118,7 +132,7 @@ def append_to_sheet(rows):
         print("[publish] Google Sheet not configured or nothing to add — skipped")
         return
     import gspread
-    gc = gspread.service_account_from_dict(json.loads(creds))
+    gc = gspread.service_account_from_dict(_parse_key(creds))
     ws = gc.open_by_key(sheet_id).sheet1
     if not ws.row_values(1):
         ws.append_row(INDEX_HEADER)
