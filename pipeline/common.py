@@ -41,6 +41,26 @@ TRIAGE_MODEL = "claude-haiku-5-5"
 DIGEST_MODEL = "claude-sonnet-5-5"
 
 
+# Ranking: each criterion is scored 1-5 by the AI (definitions in config/ranking.md).
+# The weights decide how much each counts in the final 0-100 score; they must add up to 1.
+RANK_WEIGHTS = {"urgency": 0.35, "europe": 0.35, "value": 0.30}
+RANK_LABELS = {"urgency": "Urgency", "europe": "Europe relevance", "value": "Professional value"}
+
+
+def rank_score(scores: dict) -> int:
+    """Combine 1-5 criterion scores into one 0-100 score."""
+    total = 0.0
+    for key, weight in RANK_WEIGHTS.items():
+        value = min(max(int(scores.get(key) or 1), 1), 5)
+        total += weight * (value - 1) / 4
+    return round(total * 100)
+
+
+def importance_from_score(score: int) -> int:
+    """Map a 0-100 score onto the 1-5 importance scale used for colour coding."""
+    return 5 if score >= 80 else 4 if score >= 60 else 3 if score >= 40 else 2 if score >= 20 else 1
+
+
 def today() -> dt.date:
     return dt.datetime.now(TZ).date()
 

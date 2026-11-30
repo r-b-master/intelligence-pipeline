@@ -14,10 +14,20 @@ import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
-from .common import ARCHIVE, THEMES, archive_file, today, write_json
+from .common import ARCHIVE, RANK_LABELS, THEMES, archive_file, today, write_json
 
 TYPE_ICON = {"pdf": "📄", "video": "🎥", "podcast": "🎧", "article": ""}
 STARS = {5: "🔴", 4: "🟠", 3: "🟡", 2: "⚪", 1: "⚪"}
+
+
+def _badge(story) -> str:
+    """e.g. '🔴 86' — colour by importance, number = ranking score (0-100)."""
+    return f"{STARS.get(story.get('importance', 2), '')} {story.get('score', '')}".strip()
+
+
+def _subscores(story) -> str:
+    s = story.get("scores") or {}
+    return f"U{s.get('urgency', '-')} · E{s.get('europe', '-')} · V{s.get('value', '-')}"
 
 
 def _sources(ids, by_id):
@@ -48,11 +58,22 @@ def render_markdown(date, digest, by_id, stats) -> str:
                              for s in _sources(t.get("ids", []), by_id)[:3])
             lines.append(f"- **{t['text']}** {links}")
         lines.append("")
+    if digest.get("ranking"):
+        lines += ["## Today's ranking", "",
+                  "_Score 0–100 from U = urgency, E = Europe relevance, "
+                  "V = value for business, strategy and policy (each 1–5)._", "",
+                  "| # | Score | Story | Theme | U·E·V |", "|---|---|---|---|---|"]
+        for n, st in enumerate(digest["ranking"], 1):
+            src = _sources(st.get("ids", []), by_id)
+            head = f"[{st['headline']}]({src[0]['link']})" if src else st["headline"]
+            head = head.replace("|", "/")
+            lines.append(f"| {n} | {_badge(st)} | {head} | {st['theme']} | {_subscores(st)} |")
+        lines.append("")
     for section in _ordered_sections(digest):
         lines += [f"## {section['theme']}", ""]
         for story in section.get("stories", []):
-            icon = STARS.get(story.get("importance", 2), "")
-            lines.append(f"**{icon} {story['headline']}**")
+            lines.append(f"**{_badge(story)} — {story['headline']}**  ")
+            lines.append(f"<sub>{_subscores(story)}</sub>")
             for b in story.get("bullets", []):
                 lines.append(f"- {b}")
             srcs = _sources(story.get("ids", []), by_id)
@@ -78,15 +99,118 @@ def render_html(date, digest, by_id, stats) -> str:
                              for s in _sources(t.get("ids", []), by_id)[:3])
             parts.append(f"<li><b>{e(t['text'])}</b> {links}</li>")
         parts.append("</ul>")
+    if digest.get("ranking"):
+        parts.append("<h3>Today's ranking</h3><table style='border-collapse:collapse;font-size:13px'>"
+                     "<tr><th align='left'>#</th><th align='left'>Score</th><th align='left'>Story</th>"
+                     "<th align='left'>Theme</th><th align='left'>U·E·V</th></tr>")
+        for n, st in enumerate(digest["ranking"], 1):
+            src = _sources(st.get("ids", []), by_id)
+            head = (f"<a href='{e(src[0]['link'])}'>{e(st['headline'])}</a>" if src
+                    else e(st["headline"]))
+            parts.append(f"<tr><td>{n}</td><td>{e(_badge(st))}</td><td>{head}</td>"
+                         f"<td>{e(st['theme'])}</td><td>{e(_subscores(st))}</td></tr>")
+        parts.append("</table><p style='color:#666;font-size:12px'>Score 0–100 from "
+                     "U = urgency, E = Europe relevance, V = value for business, strategy "
+                     "and policy (each 1–5).</p>")
     for section in _ordered_sections(digest):
         parts.append(f"<h3>{e(section['theme'])}</h3>")
         for story in section.get("stories", []):
-            parts.append(f"<p><b>{STARS.get(story.get('importance', 2), '')} {e(story['headline'])}</b></p><ul>")
+            parts.append(f"<p><b>{e(_badge(story))} — {e(story['headline'])}</b> "
+                         f"<span style='color:#888;font-size:12px'>{e(_subscores(story))}</span></p><ul>")
             parts += [f"<li>{e(b)}</li>" for b in story.get("bullets", [])]
             srcs = _sources(story.get("ids", []), by_id)
             parts.append("</ul><p style='font-size:12px'>Sources: " + " · ".join(
                 f"<a href='{e(s['link'])}'>{e(s['organisation'])}</a>" for s in srcs) + "</p>")
     return "<div style='font-family:Arial,sans-serif;max-width:720px'>" + "".join(parts) + "</div>"
+
+
+EMAIL_WORD_LIMIT = 500
+MAX_SOURCES_PER_THEME = 4
+
+
+def _full_briefing_url() -> str:
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
+    return f"{server}/{repo}/blob/main/archive/latest.md" if repo else ""
+
+
+def _words(text: str) -> int:
+    return len(text.split())
+
+
+def render_email(date, email, by_id):
+    """Build the short email (plain text + HTML) and keep it within EMAIL_WORD_LIMIT words.
+    Themes at the end are dropped whole if the limit would be exceeded."""
+    e = html.escape
+    url = _full_briefing_url()
+
+    head_t = [f"Daily briefing — {date:%a %d %b %Y}", ""]
+    head_h = [f"<h2 style='margin-bottom:4px'>Daily briefing — {date:%a %d %b %Y}</h2>"]
+    if email.get("top"):
+        head_t += ["TOP 5 TODAY (score 0–100)"]
+        head_h += ["<p style='margin:12px 0 4px'><b>Top 5 today</b> "
+                   "<span style='color:#888;font-size:12px'>score 0–100</span></p><ol style='margin-top:0'>"]
+        for t in email["top"]:
+            src = _sources(t["ids"], by_id)[:1]
+            link = f" <a href='{e(src[0]['link'])}'>{e(src[0]['organisation'])}</a>" if src else ""
+            head_t.append(f"{len(head_t) - 2}. [{t['score']}] {t['text']}"
+                          + (f" ({src[0]['organisation']}: {src[0]['link']})" if src else ""))
+            head_h.append(f"<li>[{t['score']}] {e(t['text'])}{link}</li>")
+        head_h.append("</ol>")
+        head_t.append("")
+
+    blocks = []   # one per theme: (theme, text lines, html, words)
+    for th in email.get("themes", []):
+        srcs, seen = [], set()
+        for b in th["bullets"]:
+            for sitem in _sources(b["ids"], by_id):
+                if sitem["organisation"] not in seen:
+                    seen.add(sitem["organisation"])
+                    srcs.append(sitem)
+        srcs = srcs[:MAX_SOURCES_PER_THEME]
+        t_lines = [th["theme"].upper()] + [f"• {b['text']}" for b in th["bullets"]]
+        if srcs:
+            t_lines.append("Sources: " + " · ".join(f"{x['organisation']} ({x['link']})" for x in srcs))
+        t_lines.append("")
+        h = (f"<p style='margin:14px 0 2px'><b>{e(th['theme'])}</b></p><ul style='margin:0'>"
+             + "".join(f"<li>{e(b['text'])}</li>" for b in th["bullets"]) + "</ul>")
+        if srcs:
+            h += ("<p style='margin:2px 0 0 0;font-size:12px;color:#666'>Sources: "
+                  + " · ".join(f"<a href='{e(x['link'])}'>{e(x['organisation'])}</a>" for x in srcs)
+                  + "</p>")
+        visible = " ".join([th["theme"]] + [b["text"] for b in th["bullets"]]
+                           + ["Sources:"] + [x["organisation"] for x in srcs])
+        blocks.append((th["theme"], t_lines, h, _words(visible)))
+
+    foot_t = [f"Full briefing, ranking and all stories: {url}" if url else
+              "Full briefing: archive/latest.md in your repository"]
+    foot_h = [f"<p style='font-size:12px;color:#666;margin-top:16px'>"
+              + (f"<a href='{e(url)}'>Full briefing</a>" if url else "Full briefing in archive/latest.md")
+              + " — ranking table and all stories.</p>"]
+
+    # words the reader sees in the header and footer (URLs are links, not words)
+    base = _words(f"Daily briefing — {date:%a %d %b %Y} Top 5 today score 0–100 Full briefing "
+                  "— ranking table and all stories.")
+    for t in email.get("top", []):
+        src = _sources(t["ids"], by_id)[:1]
+        base += _words(t["text"]) + 1 + (_words(src[0]["organisation"]) if src else 0)
+    kept, used, dropped = [], base, []
+    for theme, t_lines, h, w in blocks:
+        if used + w <= EMAIL_WORD_LIMIT - 12:   # room for the "Also in…" line
+            kept.append((t_lines, h))
+            used += w
+        else:
+            dropped.append(theme)
+    if dropped:
+        more = "Also in the full briefing: " + ", ".join(dropped)
+        foot_t.insert(0, more)
+        foot_h.insert(0, f"<p style='font-size:12px;color:#666'>{e(more)}</p>")
+        used += _words(more)
+
+    text = "\n".join(head_t + [l for t_lines, _ in kept for l in t_lines] + foot_t)
+    body = ("<div style='font-family:Arial,sans-serif;max-width:640px;font-size:14px;line-height:1.45'>"
+            + "".join(head_h) + "".join(h for _, h in kept) + "".join(foot_h) + "</div>")
+    return text, body, used
 
 
 def index_rows(date, digest, by_id):
@@ -103,12 +227,15 @@ def index_rows(date, digest, by_id):
                 "\n".join(s["link"] for s in srcs),
                 ", ".join(regions), ", ".join(tags),
                 ", ".join(sorted({s["type"] for s in srcs})),
+                story.get("score", ""),
+                *[(story.get("scores") or {}).get(k, "") for k in RANK_LABELS],
             ])
     return rows
 
 
 INDEX_HEADER = ["Date", "Theme", "Importance", "Headline", "Summary", "Organisations",
-                "Links", "Regions", "Tags", "Content types"]
+                "Links", "Regions", "Tags", "Content types", "Score (0-100)",
+                *RANK_LABELS.values()]
 
 
 def _parse_key(text: str) -> dict:
@@ -134,8 +261,8 @@ def append_to_sheet(rows):
     import gspread
     gc = gspread.service_account_from_dict(_parse_key(creds))
     ws = gc.open_by_key(sheet_id).sheet1
-    if not ws.row_values(1):
-        ws.append_row(INDEX_HEADER)
+    if ws.row_values(1) != INDEX_HEADER:   # new sheet, or columns added in an update
+        ws.update(range_name="A1", values=[INDEX_HEADER])
     ws.append_rows(rows, value_input_option="RAW")
     print(f"[publish] added {len(rows)} rows to the Index Sheet")
 
@@ -170,9 +297,14 @@ def run(raw: dict, result: dict):
     (ARCHIVE / "latest.md").write_text(md, encoding="utf-8")
     print(f"[publish] digest written ({stats['kept']} stories)")
 
+    # the short email edition (max 500 words) — also kept in the archive
+    email_text, email_html, words = render_email(date, result["digest"].get("email", {}), by_id)
+    archive_file("email", date, "txt").write_text(email_text, encoding="utf-8")
+    print(f"[publish] email edition: about {words} words")
+
     # Delivery steps must never lose the archive, so failures are reported, not fatal.
     for step in (lambda: append_to_sheet(index_rows(date, result["digest"], by_id)),
-                 lambda: send_email(date, render_html(date, result["digest"], by_id, stats), md)):
+                 lambda: send_email(date, email_html, email_text)):
         try:
             step()
         except Exception as exc:

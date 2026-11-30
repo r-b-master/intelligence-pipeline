@@ -8,7 +8,8 @@ A daily briefing on international affairs, built from ~279 organisations in 23 t
 
 | What | Where |
 |---|---|
-| Today's briefing | `archive/latest.md` |
+| Today's full briefing (headlines, ranking, all stories) | `archive/latest.md` |
+| The short email edition (max 500 words) | `archive/email/YYYY/MM/YYYY-MM-DD.txt` |
 | Every past briefing | `archive/digests/YYYY/MM/YYYY-MM-DD.md` |
 | Everything collected (raw, unfiltered, compressed) | `archive/raw/YYYY/MM/YYYY-MM-DD.json.gz` |
 | Every item with AI tags, scores, duplicates (compressed) | `archive/processed/YYYY/MM/YYYY-MM-DD.json.gz` |
@@ -22,6 +23,8 @@ A daily briefing on international affairs, built from ~279 organisations in 23 t
   Put `core` in the `priority` column for sources that should win ties in the digest.
 - `config/interests.md` — what you care about and what counts as irrelevant. The AI
   reads this every run, so changing it changes what gets kept.
+- `config/ranking.md` — how stories are ranked (urgency, Europe relevance, professional
+  value). The weights of the three criteria are `RANK_WEIGHTS` in `pipeline/common.py`.
 - `.github/workflows/daily.yml` — the time it runs (the `cron` line, in UTC).
 
 ## Secrets (Settings → Secrets and variables → Actions)
@@ -46,9 +49,13 @@ Without `ANTHROPIC_API_KEY` the run only collects — a cheap way to test the fe
    `interests.md`: keep or drop, importance 1–5, theme, region, tags, duplicates.
 3. **Brief** — a stronger model writes each theme's section separately (max 5 stories per
    theme, merged across sources, 1–2 bullets each), then picks the top lines of the day.
+   Every story gets a 0–100 score from three 1–5 criteria; the briefing opens with a
+   Top 10 ranking and each theme is ordered by score.
    Links are attached by the code from the original feeds, never written by the AI.
 4. **Archive** (`pipeline/publish.py`) — saves all files above, adds one row per story
-   to the Google Sheet, and emails the briefing.
+   to the Google Sheet, and emails a short edition: Top 5 plus bullet summaries per main
+   theme with sources linked below, capped at 500 words (`EMAIL_WORD_LIMIT`). Themes that
+   don't fit are named at the bottom, with a link to the full briefing.
 
 Paywalled sites (FT, The Economist, Handelsblatt…) only provide headlines and teasers.
 
