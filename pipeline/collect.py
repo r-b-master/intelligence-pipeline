@@ -213,7 +213,7 @@ def resolve_feeds(orgs: list) -> dict:
                 return name, entry
         return name, {"feed": discover_feed(org["website"]), "checked": now.isoformat()}
 
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=20) as pool:
         for name, entry in pool.map(resolve, orgs):
             cache[name] = entry
     write_json(DISCOVERED_PATH, cache)
@@ -239,7 +239,7 @@ def run() -> dict:
             return org, feed, f"Error: {type(exc).__name__}", []
 
     all_items = []
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=20) as pool:
         for org, feed, status, items in pool.map(work, orgs):
             new = [i for i in items if i["id"] not in seen]
             for i in new:

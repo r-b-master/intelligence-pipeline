@@ -2,7 +2,7 @@
 
 Writes, for each day:
   archive/digests/YYYY/MM/<date>.md       readable briefing (opens nicely on GitHub)
-  archive/processed/YYYY/MM/<date>.json   every judged item with tags (for data scans)
+  archive/processed/YYYY/MM/<date>.json.gz every judged item with tags (compressed, for data scans)
   archive/latest.md                       always today's briefing
 Then (if configured) appends one row per story to the Google Sheet index,
 and emails the briefing.
@@ -162,7 +162,7 @@ def run(raw: dict, result: dict):
     stats = {"collected": len(raw["items"]), "sources": raw["sources"],
              "kept": sum(len(s.get("stories", [])) for s in result["digest"].get("sections", []))}
 
-    write_json(archive_file("processed", date, "json"),
+    write_json(archive_file("processed", date, "json.gz"),
                {"date": date.isoformat(), "stats": stats, "digest": result["digest"],
                 "items": result["items"]})
     md = render_markdown(date, result["digest"], by_id, stats)

@@ -14,7 +14,15 @@ and government align or collide. I care most about:
 - Technology and AI: regulation, governance, geopolitics of chips and data.
 - Elections, democracy, human rights and social movements worldwide.
 - Dutch, German, Austrian and Swiss economy and finance.
-- Asia–Europe relations; South Africa and India.
+- Asia–Europe relations, ASEAN, the African Union; South Africa and India.
+- Dutch government and policy: cabinet and parliament decisions, advisory council reports.
+- Cities and local governance, especially Dutch municipalities and Utrecht.
+- Migration, integration, inclusion and social cohesion.
+- Responsible business: ESG and sustainability reporting rules, due diligence,
+  business and human rights, non-market strategy.
+- Culture, the creative economy and cultural diplomacy.
+- Data for public good: open data, new datasets and statistics on society.
+- Public sector innovation and organisational change in government.
 
 Treat as IRRELEVANT: job vacancies, event logistics and registration notices,
 internal staff news, award ceremonies, generic marketing, cookie/privacy notices,
