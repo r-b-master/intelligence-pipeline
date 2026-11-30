@@ -259,9 +259,19 @@ def run() -> dict:
         w.writerow(["theme", "organisation", "website", "feed_url", "status", "new_items_today"])
         w.writerows(sorted(status_rows))
 
+    # sources marked "core" in feeds.csv get priority in the digest
+    priority = {o["organisation"]: (o.get("priority") or "").strip().lower() for o in orgs}
+    for i in all_items:
+        i["priority"] = priority.get(i["organisation"], "")
+
     # a second run on the same day keeps what the first run already collected
-    raw_path = archive_file("raw", date, "json")
-    earlier = read_json(raw_path, {}).get("items", [])
+    # (raw files are compressed; an uncompressed file from older versions is read too)
+    raw_path = archive_file("raw", date, "json.gz")
+    old_plain = raw_path.with_suffix("")
+    earlier = read_json(raw_path, None) or read_json(old_plain, {})
+    earlier = earlier.get("items", [])
+    if old_plain.exists():
+        old_plain.unlink()
     if earlier:
         have = {i["id"] for i in earlier}
         all_items = earlier + [i for i in all_items if i["id"] not in have]
