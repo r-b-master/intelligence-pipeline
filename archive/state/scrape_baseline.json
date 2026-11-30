@@ -45,6 +45,7 @@
     "https://fd.nl/bedrijfsleven/1620871/bouwbedrijf-wessels-stevin-voor-de-derde-keer-naar-beursplein-5",
     "https://fd.nl/bedrijfsleven/1620896/transavia-in-zwaar-weer-banenreductie-en-loonmatiging-door-dure-kerosine",
     "https://fd.nl/bedrijfsleven/1620918/personalia-maandag-30-november-2026",
+    "https://fd.nl/economie/1620898/na-chaotische-start-krijgen-heffingen-vs-meer-vaste-grond-onder-de-voeten",
     "https://fd.nl/economie/1620908/overwaarde-uitbetaald-krijgen-tijdens-pensioen-afm-maakt-zich-zorgen",
     "https://fd.nl/economie/1620911/draghi-denktank-pleit-voor-loslaten-unanimiteit-bij-europese-regels",
     "https://fd.nl/economie/1620954/frankrijk-verkeert-in-technische-recessie",
@@ -53,6 +54,7 @@
     "https://fd.nl/financiele-markten/1620469/jeroen-zweers-de-advocatuur-is-een-enorm-verwende-markt",
     "https://fd.nl/financiele-markten/1620635/snel-geld-verdienen-met-eriks",
     "https://fd.nl/financiele-markten/1620870/wie-de-ceo-meer-wil-betalen-gebruikt-een-amerikaan-als-referentie",
+    "https://fd.nl/financiele-markten/1620965/winst-democraten-leidde-tot-een-onrustige-maand-op-de-financiele-markten",
     "https://fd.nl/financiele-markten/1621075/koper-boekt-slechtste-maandprestatie-maart-2020",
     "https://fd.nl/opinie/1620728/minder-afhankelijk-van-china-betekent-niet-alles-zelf-produceren",
     "https://fd.nl/opinie/1620763/is-dat-nou-zo-moeilijk-een-eerlijk-salaris",
@@ -62,6 +64,7 @@
     "https://fd.nl/politiek/1620952/leghennen-influencers-en-een-belaagde-burgervader",
     "https://fd.nl/politiek/1620953/rechts-wint-overtuigend-in-spanje",
     "https://fd.nl/politiek/1620964/internationaal-strafhof-vergadert-over-voortbestaan-onder-amerikaanse-sancties",
+    "https://fd.nl/samenleving/1620378/sharon-dijksma-is-pragmatisch-onconventioneel-en-gewiekst-een-buitencategorie-politica",
     "https://fd.nl/samenleving/1620720/jachtenbouwer-dries-wajer-een-boot-aan-trump-verkopen-gaat-me-te-ver",
     "https://fd.nl/samenleving/1620730/culinaire-hoogtepunten-uit-de-andes",
     "https://fd.nl/samenleving/1620805/kevin-fan-verloor-zijn-ouders-bij-de-mh17-ramp-en-zette-hun-restaurant-voort",
@@ -115,6 +118,7 @@
   ],
   "Handelsblatt": [
     "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-regierung-der-streit-um-die-rente-eskaliert---spanien-rechtsbuendnis-gewinnt-bei-wahlen/100273625.html",
+    "https://www.handelsblatt.com/audio/wall-street/wall-street-black-friday-stark-tech-dreht-ist-der-ausverkauf-fuer-2026-beendet/100273851.html",
     "https://www.handelsblatt.com/mobilitaet/motor/auto-neuheiten-2027-diese-neuen-modelle-warten-im-neuen-jahr/100272999.html",
     "https://www.handelsblatt.com/unternehmen/industrie/ruestung-quantum-systems-steigt-offenbar-zum-decacorn-auf/100272086.html"
   ],
@@ -263,6 +267,7 @@
     "https://epc.eu/publication/democracy-crowdfunded-the-turkish-political-experiment-europe-should-watch/",
     "https://epc.eu/publication/from-reset-to-integrated-partnership-the-eu-perspective/",
     "https://epc.eu/publication/gold-plating-why-a-pact-against-it-is-not-enough/",
+    "https://epc.eu/publication/governing-eu-external-migration-through-funding-same-old-or-new-horizons-under-the-eu-budget/",
     "https://epc.eu/publication/merge-policy-briefs-for-policies-and-governance-supporting-sustainable-and-inclusive-well-being/",
     "https://epc.eu/publication/options-for-britain-keep-out-or-get-in/",
     "https://epc.eu/publication/radmila-shekerinska-nato-must-turn-security-commitments-into-action/",
@@ -289,6 +294,8 @@
   ],
   "Harvard Business Review": [
     "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy?ab=HP-bottom-popular-text-2",
+    "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy?ab=HP-hero-for-you-1",
+    "https://hbr.org/2022/04/are-you-taking-on-too-many-non-promotable-tasks?ab=HP-hero-for-you-2",
     "https://hbr.org/2022/04/are-you-taking-on-too-many-non-promotable-tasks?ab=HP-latest-5",
     "https://hbr.org/2024/07/make-the-most-of-your-vacation-when-you-cant-fully-unplug?ab=HP-bottom-popular-text-3",
     "https://hbr.org/2024/07/make-the-most-of-your-vacation-when-you-cant-fully-unplug?ab=HP-hero-for-you-1",
@@ -306,22 +313,28 @@
     "https://hbr.org/2026/11/11-24-agenda?ab=HP-hero-latest-3",
     "https://hbr.org/2026/11/5-habits-for-keeping-up-with-an-ever-increasing-workload",
     "https://hbr.org/2026/11/5-habits-for-keeping-up-with-an-ever-increasing-workload?ab=HP-topics-text-17",
+    "https://hbr.org/2026/11/an-ai-supplier-wants-your-data-heres-how-to-negotiate?ab=HP-hero-latest-2",
     "https://hbr.org/2026/11/design-your-supply-chain-as-a-portfolio-of-options?ab=HP-magazine-3",
     "https://hbr.org/2026/11/do-your-employees-want-time-or-money?ab=HP-latest-4",
     "https://hbr.org/2026/11/for-real-performance-gains-with-ai-start-by-mapping-your-workflows?ab=HP-topics-text-4",
     "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge?ab=HP-hero-latest-1",
+    "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge?ab=HP-hero-latest-3",
     "https://hbr.org/2026/11/leaders-shouldnt-underestimate-time-based-rewards?ab=HP-bottom-popular-text-4",
     "https://hbr.org/2026/11/leaders-shouldnt-underestimate-time-based-rewards?ab=HP-topics-text-6",
     "https://hbr.org/2026/11/leaders-shouldnt-underestimate-time-based-rewards?autocomplete=true",
     "https://hbr.org/2026/11/leading-others-without-losing-yourself?ab=HP-latest-1",
+    "https://hbr.org/2026/11/leading-others-without-losing-yourself?ab=HP-latest-3",
     "https://hbr.org/2026/11/leading-others-without-losing-yourself?ab=HP-topics-text-23",
     "https://hbr.org/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake?ab=HP-hero-featured-1",
     "https://hbr.org/2026/11/position-your-product-so-regulators-say-yes-faster?ab=HP-topics-text-2",
     "https://hbr.org/2026/11/research-the-risks-of-rewarding-top-employees-with-better-schedules?ab=HP-topics-text-7",
     "https://hbr.org/2026/11/research-when-leaders-practice-gratitude-it-spreads-through-their-organization?ab=HP-latest-2",
+    "https://hbr.org/2026/11/research-when-leaders-practice-gratitude-it-spreads-through-their-organization?ab=HP-latest-4",
     "https://hbr.org/2026/11/the-10-most-popular-hbr-articles-of-november-2026?ab=HP-hero-latest-2",
+    "https://hbr.org/2026/11/the-10-most-popular-hbr-articles-of-november-2026?ab=HP-latest-1",
     "https://hbr.org/2026/11/the-10-most-popular-hbr-articles-of-november-2026?ab=HP-topics-text-15",
     "https://hbr.org/2026/11/the-paradox-of-ai-designed-green-products?ab=HP-topics-text-3",
+    "https://hbr.org/2026/11/what-goes-unsaid-could-undermine-your-leadership?ab=HP-hero-latest-1",
     "https://hbr.org/2026/11/what-sycophantic-ai-can-cost-your-organization?ab=HP-topics-text-27",
     "https://hbr.org/2026/11/what-the-volatility-of-the-ai-trade-means-for-your-company?ab=HP-latest-6",
     "https://hbr.org/2026/11/what-will-you-stop-doing-under-your-new-strategy?ab=HP-latest-8",
@@ -330,8 +343,10 @@
     "https://hbr.org/2026/11/why-even-your-best-employees-override-ai-systems-that-work?ab=HP-magazine-2",
     "https://hbr.org/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce?ab=HP-bottom-podcast-text-1",
     "https://hbr.org/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce?ab=HP-latest-3",
+    "https://hbr.org/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce?ab=HP-latest-8",
     "https://hbr.org/podcast/2026/11/recruiting-and-retaining-cybersecurity-talent-at-walmart?ab=HP-bottom-podcast-text-2",
     "https://hbr.org/podcast/2026/11/the-subtle-marketing-tactics-that-shape-what-we-buy?ab=HP-bottom-podcast-text-3",
+    "https://hbr.org/podcast/2026/11/the-subtle-marketing-tactics-that-shape-what-we-buy?ab=HP-latest-6",
     "https://hbr.org/sponsored/2026/11/in-regulated-industries-ai-without-certainty-is-just-risk?ab=HP-latest-sponsored-7",
     "https://hbr.org/sponsored/2026/11/the-math-driving-agentic-ai-adoption-in-netops?ab=HP-topics-sponsored-text-9"
   ],
@@ -537,7 +552,11 @@
     "https://egmontinstitute.be/training/26-30-oct-2026-benchmarking-study-visit-to-belgium-and-france-to-support-ena-rdcs-recruitment-reform/",
     "https://egmontinstitute.be/training/5-9-oct-2026-introductory-course-to-belgium-for-newly-arrived-diplomats/"
   ],
-  "Polish Institute of International Affairs (PISM)": [],
+  "Polish Institute of International Affairs (PISM)": [
+    "https://pism.pl/publikacje/kontrowersje-wokol-modelu-wdrazania-wieloletniego-budzetu-ue-2028-2034",
+    "https://pism.pl/publikacje/polski-przeglad-dyplomatyczny-call-for-articles",
+    "https://pism.pl/publikacje?publicationtype_id=6"
+  ],
   "Norwegian Institute of International Affairs (NUPI)": [
     "https://www.nupi.no/arrangementer/2026/frokostseminar-ukrainsk-politikk-og-styring-i-krigstid",
     "https://www.nupi.no/arrangementer/2026/norsk-utenrikspolitisk-konferanse-2027",
@@ -662,7 +681,19 @@
   "ACLED": [
     "https://acleddata.com/webinar/virtual-launch-acled-conflict-and-civil-unrest-index-2027-watchlist"
   ],
-  "ReliefWeb (UN OCHA)": [],
+  "ReliefWeb (UN OCHA)": [
+    "https://reliefweb.int/blogpost/reliefweb-30-reliable-public-good-humanitarian-sector",
+    "https://reliefweb.int/blogpost/reliefwebs-el-nino-topic-page-credibility-through-crisis",
+    "https://reliefweb.int/report/democratic-republic-congo/nearly-6-10-women-and-adolescent-girls-surveyed-ebola-hit-ituri-report-increase-violence-and-abuse-enar",
+    "https://reliefweb.int/report/democratic-republic-congo/public-health-emergency-international-concern-pheic-epidemic-ebola-bundibugyo-virus-disease-democratic-republic-congo-temporary-recommendations-november-2026",
+    "https://reliefweb.int/report/occupied-palestinian-territory/gaza-basic-winter-survival-items-out-reach-families-nrc",
+    "https://reliefweb.int/report/somalia/flash-floods-cut-families-healthcare-mudug-somalia",
+    "https://reliefweb.int/report/sudan/over-380000-displaced-sudans-kordofan-violence-forces-thousands-more-flee",
+    "https://reliefweb.int/report/world/one-girl-married-every-three-seconds-world-falls-behind-promise-end-child-marriage",
+    "https://reliefweb.int/report/world/unodc-global-report-trafficking-persons-2026",
+    "https://reliefweb.int/report/world/world-aids-day-people-still-dont-have-access-key-hiv-prevention-medicine",
+    "https://reliefweb.int/report/yemen/world-food-programme-scales-food-assistance-displacement-and-hunger-rise-yemen"
+  ],
   "Observer Research Foundation (ORF)": [
     "https://www.orfonline.org/forums/technology-dialogue-2026",
     "https://www.orfonline.org/research/between-powers-beyond-dependence-kazakhstan-s-path-to-strategic-resilience",
@@ -759,7 +790,9 @@
     "https://www.prio.org/publications/15006",
     "https://www.prio.org/publications/15007",
     "https://www.prio.org/publications/15008",
-    "https://www.prio.org/publications/15009"
+    "https://www.prio.org/publications/15009",
+    "https://www.prio.org/publications/15010",
+    "https://www.prio.org/publications/15011"
   ],
   "UN News": [
     "https://news.un.org/en/audio/2026/11/1168870",
@@ -870,7 +903,16 @@
     "https://www.wri.org/research/scenario-analysis-chinas-sustainable-aviation-fuel-targets-2050-costs-biomass-constraints",
     "https://www.wri.org/research/stakeholder-consultation-members-network-traditional-chiefs-central-africa-rectrad"
   ],
-  "UNFCCC": [],
+  "UNFCCC": [
+    "https://unfccc.int/news/25-years-of-least-developed-countries-adaptation-support",
+    "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+    "https://unfccc.int/news/cop31-sees-launch-of-first-version-of-article-62-international-registry",
+    "https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake",
+    "https://unfccc.int/news/redd-countries-explore-new-ways-to-fund-forest-conservation",
+    "https://unfccc.int/news/transcript-of-cop31-president-of-negotiations-interview-with-journalists-today",
+    "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31",
+    "https://unfccc.int/topics/pre-2020"
+  ],
   "Climate Action Tracker": [
     "https://climateactiontracker.org/press/india-already-on-track-to-meet-new-2035-target-by-or-before-2030/",
     "https://climateactiontracker.org/press/release-35-by-35-electrification-target-from-symbol-to-substance/",
@@ -918,5 +960,29 @@
     "https://www.interface-eu.org/publications/germany-case-study",
     "https://www.interface-eu.org/publications/governance_of_data_purchases_by_european_intelligence_agencies",
     "https://www.interface-eu.org/publications/how-the-eu-implements-the-un-cyber-norms"
+  ],
+  "ACER": [
+    "https://acer.europa.eu/events-and-engagement/news/press-release-acer-publishes-its-final-assessment-eu-wholesale",
+    "https://acer.europa.eu/gas/infrastructure/ten-e/cost-benefit-analysis-and-interlinked-model",
+    "https://acer.europa.eu/gas/network-codes/tariffs/acer-reports-national-tariff-consultations",
+    "https://acer.europa.eu/green-deal/about-green-deal/how-will-europe-get-climate-neutrality-2050",
+    "https://acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+    "https://acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+    "https://acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
+    "https://acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
+    "https://acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
+    "https://acer.europa.eu/remit/remit-for-you/how-to-register-as-a-registered-reporting-mechanism",
+    "https://acer.europa.eu/remit/remit-for-you/how-to-report-suspicious-behaviour",
+    "https://acer.europa.eu/sites/default/files/documents/Directors%20Decisions/Director-Decision-2026-45-Rules-of-Procedure-selection-Temporary-Contract-Staff.pdf",
+    "https://acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-Security-of-EU-electricity-supply.pdf",
+    "https://acer.europa.eu/sites/default/files/documents/Publications/ACER-guidance-performance-indicators-2026.pdf"
+  ],
+  "Friends of Europe": [
+    "https://www.friendsofeurope.org/events/state-of-europe-2026/",
+    "https://www.friendsofeurope.org/insights/critical-thinking-europe-and-china-competing-in-clean-technology-cooperating-on-climate/",
+    "https://www.friendsofeurope.org/insights/critical-thinking-from-brexit-to-partnership-why-the-eu-uk-summit-must-deliver/",
+    "https://www.friendsofeurope.org/insights/lets-make-27-november-europes-whatever-it-takes-moment-for-ukraine/",
+    "https://www.friendsofeurope.org/insights/lets-stop-the-narcissism-over-small-differences-about-data-centres/",
+    "https://www.friendsofeurope.org/insights/the-one-europe-one-market-policy-guide/"
   ]
 }
