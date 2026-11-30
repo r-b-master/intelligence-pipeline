@@ -1,0 +1,36 @@
+Daily briefing — Mon 30 Nov 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] Netherlands rallies EU states against US chip equipment export bill. (Politico Europe: https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+2. [84] Merz warns Ukraine against widening war through strikes on Russian ships. (Politico Europe: https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+3. [84] EU 2028–2034 budget talks stall after failed summit; no deal. (Euractiv: https://www.rapporteur.com/opinion/europes-next-budget-the-price-of-a-december-deal/)
+4. [84] EU states near carbon market overhaul deal; fuel CO2 price divisive. (Euractiv: https://www.rapporteur.com/news/eu-countries-eye-deal-on-small-firms-in-carbon-market-overhaul/)
+5. [84] Commission accepts Meta's DSA commitments on easier illegal-content reporting. (European Commission – AI Office: https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging)
+
+EU POLICY AND BUDGET
+• Leaders failed to settle the long-term budget; Meloni and Merz met without agreement, Fico blocks Ukraine cash, Council meets 17–18 December.
+• France builds a coalition against extending the ETS to flights to neighbouring hubs, as the wider ETS overhaul nears agreement.
+Sources: Euractiv (https://www.rapporteur.com/opinion/europes-next-budget-the-price-of-a-december-deal/) · EUobserver (https://euobserver.com/252139/slovakias-fico-blocks-eu-cash-for-ukraine-while-spending-scandals-pile-up-at-home/) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/kontrowersje-wokol-modelu-wdrazania-wieloletniego-budzetu-ue-2028-2034) · Jacques Delors Institute (https://institutdelors.eu/evenements/euroquestions-briefing-delors-a-lapproche-du-conseil-europeen-17-18-decembre-2026-avec-lequipe-de-linstitut-jacques-delors/)
+
+SECURITY AND UKRAINE WAR
+• Analysts expect Russia to escalate against Europe despite slow gains; drones dominate the battlefield as both sides target supply roads.
+• Spain's People's Party and Vox won a parliamentary majority, ending Sánchez's government.
+Sources: Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/) · EUobserver (https://euobserver.com/252416/buckle-up-escalation-is-inevitable-russias-war-is-spreading-across-europe-and-beyond-blame-the-kremlin-not-ukraine/) · Foreign Policy (https://foreignpolicy.com/2026/11/30/russia-ukraine-war-putin-deaths-casualties-budget-defense-spending/) · Euractiv (https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/)
+
+GEOECONOMICS AND SANCTIONS
+• US blockade squeezes Iranian oil exports; rial hits record low. UK arm of Iran's Bank Sepah collapsed after sanctions.
+• FD reports China's rare metals give it strong leverage; US tariffs gain legal footing while export curbs strain partners.
+Sources: Euractiv (https://www.rapporteur.com/news/berlin-reckons-us-oil-blockade-is-working-in-iran/) · Financial Times (https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1) · ICRC (https://www.icrc.org/en/statement/icrc-president-urgent-steps-needed-de-escalate-hostilities-middle-east) · TechCrunch (https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+
+TECHNOLOGY AND AI
+• Nvidia tightens chip export compliance before Huang testifies to Congress.
+• EU AI envoy Snabe proposes tripling EU computing share to 15% by 2030 and EU robotics leadership.
+• Hacker group claims large data theft at Wolters Kluwer.
+Sources: The Verge (https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance) · TechCrunch (https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/) · EUobserver (https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint/) · Euractiv (https://www.rapporteur.com/news/eu-bets-on-ai-powered-prevention-and-personalised-medicine-by-2030/)
+
+FINANCE AND MARKETS
+• EU moves to T+1 settlement on 11 October 2027, ESMA says.
+• Oil heads for first monthly fall since June; OPEC+ postponed 2027 quota decision.
+Sources: ESMA (https://www.esma.europa.eu/press-news/esma-news/one-year-go-t1-settlement-regulatory-framework-complete-now-lets-make-it) · ING Think (https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
