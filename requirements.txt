@@ -1,0 +1,6 @@
+feedparser>=6.0
+requests>=2.31
+beautifulsoup4>=4.12
+anthropic>=0.40
+gspread>=6.0
+google-auth>=2.29
