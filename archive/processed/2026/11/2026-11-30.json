@@ -1,109 +1,105 @@
 {
   "date": "2026-11-30",
   "stats": {
-    "collected": 388,
+    "collected": 402,
     "sources": 226,
-    "kept": 81
+    "kept": 51
   },
   "digest": {
-    "top_lines": [],
-    "sections": [
+    "top_lines": [
       {
-        "theme": "Climate change & resilience",
-        "stories": [
-          {
-            "headline": "23 Nov 2026 COP31 delivers important progress across negotiations and Action Agenda, advancing implementation, but fails to agree Presidency-Led Decision Article",
-            "bullets": [],
-            "importance": 5,
-            "ids": [
-              "decb2c976901"
-            ]
-          },
-          {
-            "headline": "EU countries close in on carbon market overhaul by Christmas",
-            "bullets": [
-              "Pushback against the EU's fuel CO2 price will be divisive, among both diplomats and MEPs"
-            ],
-            "importance": 4,
-            "ids": [
-              "5e5d1b9a6b47"
-            ]
-          },
-          {
-            "headline": "What comes next for South Africa’s Just Energy Transition Partnership: A pro-growth, pro-justice transition for 2027–2032",
-            "bullets": [
-              "This is the final part of a three-part series on South Africa’s Just Energy Transition Partnership (JETP). Read Part 1 on what worked here, and Part 2 on what didn’t work here. The first phase of Sout"
-            ],
-            "importance": 4,
-            "ids": [
-              "1836922a9511"
-            ]
-          },
-          {
-            "headline": "COP31: Antalya’s no-deal outcome isn’t the real story",
-            "bullets": [
-              "The geopolitics of climate action are getting harder – the task now is to drive change through coalitions, not consensus."
-            ],
-            "importance": 3,
-            "ids": [
-              "b8015792a8ef"
-            ]
-          },
-          {
-            "headline": "20 November 2026 REDD+ countries explore new ways to fund forest conservation",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "2dfec0c4676b"
-            ]
-          },
-          {
-            "headline": "17 November 2026 COP31 Sees Launch of First Version of Article 6.2 International Registry",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "55cc0db8a75a"
-            ]
-          }
+        "text": "Spain's snap election ends Sánchez's rule: PP won most seats and is set to govern in coalition with far-right Vox.",
+        "ids": [
+          "b209521d9188",
+          "ed8c09e82db5",
+          "740e319d75e3",
+          "4b05c9638b73"
         ]
       },
+      {
+        "text": "Commission accepts Meta's DSA commitments on simpler reporting of illegal content, so Meta avoids a fine.",
+        "ids": [
+          "a274e6da5ec6",
+          "bcba4309c79c",
+          "2b57ad037b8a"
+        ]
+      },
+      {
+        "text": "EU budget 2028–34 stays unresolved after the failed summit. Member states are also close to an ETS overhaul by Christmas, with disputes over the fuel CO2 price and aviation.",
+        "ids": [
+          "06914e925b4b",
+          "5e5d1b9a6b47",
+          "cfced71666c2",
+          "ba467a4f354a"
+        ]
+      },
+      {
+        "text": "US blockade squeezes Iran: the rial passes 3mn to the dollar, UK-based Bank Sepah collapses and Berlin judges the oil blockade is working.",
+        "ids": [
+          "c64428408e6c",
+          "aa6eebf4b6f7",
+          "26957690f6d2"
+        ]
+      },
+      {
+        "text": "Commission AI envoy Snabe's blueprint targets 15% of global computing power by 2030. Nvidia faces US export-control scrutiny as Huang goes before Congress.",
+        "ids": [
+          "beab70316b57",
+          "5061806588bf",
+          "cf14fd61848d"
+        ]
+      }
+    ],
+    "sections": [
       {
         "theme": "European Union",
         "stories": [
           {
-            "headline": "Sánchez out: Vote upends Spanish politics",
+            "headline": "Spain: Sánchez ousted, PP and Vox win majority",
             "bullets": [
-              "Nationalist parties gain ground at opposite extremes of political spectrum"
+              "Snap election gave the conservative PP the most seats. A PP–Vox coalition is expected, ending Sánchez's socialist rule, and nationalist parties gained at both extremes.",
+              "ING expects little near-term change to the economic outlook because of existing spending commitments. A 2027 budget could shift toward tax relief and tighter spending control."
             ],
-            "importance": 4,
+            "importance": 5,
             "ids": [
-              "b209521d9188"
+              "b209521d9188",
+              "ed8c09e82db5",
+              "740e319d75e3",
+              "15b6fd458e5b",
+              "b5f30faf77da"
             ]
           },
           {
-            "headline": "Europe’s next budget: The price of a December deal",
+            "headline": "Meta commits to simpler illegal-content reporting under DSA",
             "bullets": [
-              "The cost of a deal could land heavily on budget areas that have no national constituency: instruments for competitiveness, defence and external action"
+              "Commission accepted Meta's commitments: reporting in two clicks instead of 11–20, plus easier complaints against moderation decisions on Facebook and Instagram.",
+              "Meta avoids a fine; the case is an early test of DSA enforcement."
             ],
             "importance": 4,
             "ids": [
-              "06914e925b4b"
+              "a274e6da5ec6",
+              "bcba4309c79c",
+              "2b57ad037b8a"
             ]
           },
           {
-            "headline": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
+            "headline": "Next EU budget: December deal could hit competitiveness, defence, external action",
             "bullets": [
-              "The conservative People’s Party secured the most seats in Sunday’s snap elections"
+              "Budget areas without a national constituency risk bearing the cost of a deal after last week's failed summit; PISM flags controversy over the implementation model for 2028–34.",
+              "Slovakia's Fico is reported to be blocking EU cash for Ukraine."
             ],
             "importance": 4,
             "ids": [
-              "ed8c09e82db5"
+              "06914e925b4b",
+              "ba467a4f354a",
+              "9131b868a542",
+              "bd282a1b57d3"
             ]
           },
           {
-            "headline": "France forges coalition against extension of EU carbon pricing for airlines",
+            "headline": "France builds coalition against extending ETS to flights to neighbouring hubs",
             "bullets": [
-              "Paris builds alliance opposing proposal to include flights to neighbouring hubs in the EU emissions trading system"
+              "Paris is seeking allies to oppose including flights to neighbouring hubs in EU emissions trading."
             ],
             "importance": 4,
             "ids": [
@@ -111,21 +107,65 @@
             ]
           },
           {
-            "headline": "Spain’s Vox win fires up far-right allies across Europe and beyond",
+            "headline": "Snabe AI blueprint: triple EU computing share, pool data-centre demand",
             "bullets": [
-              "Far-right European and global leaders are sending their congratulations to Vox's Santiago Abascal. Vox will enter a coalition government with the conservative Popular Party after Sunday's election res"
+              "The blueprint seeks to raise the EU share of computing power from about 5% to 15% by 2030, and proposes pooled demand for data centres and AI-native armed forces.",
+              "The author faces conflict-of-interest accusations over chairing Siemens. Industry confidence in the AI gigafactory plan is fading as deadlines slip."
             ],
             "importance": 4,
             "ids": [
-              "740e319d75e3"
+              "beab70316b57",
+              "6f3d881ffe26",
+              "141dcd2625dd",
+              "13db2654e19e",
+              "be5ba89cb4f7",
+              "10e2b203f061",
+              "eee1f2387a99"
             ]
           },
           {
-            "headline": "Kontrowersje wokół modelu wdrażania wieloletniego budżetu UE 2028-2034",
-            "bullets": [],
-            "importance": 4,
+            "headline": "SAFE defence loans: only three states request new funds",
+            "bullets": [
+              "About €4bn requested, so roughly €17bn could go unused. A study finds Europe's rearmament yields little economic growth, with the US the main beneficiary."
+            ],
+            "importance": 3,
             "ids": [
-              "ba467a4f354a"
+              "6edc8f29185c",
+              "9fc165ecdde5"
+            ]
+          },
+          {
+            "headline": "Cloud sovereignty and pesticides files",
+            "bullets": [
+              "CAIDA co-rapporteur acknowledges risk of a sovereign-audit 'loophole'.",
+              "MEPs again delayed their position on the pesticides Omnibus, drawing activist criticism."
+            ],
+            "importance": 3,
+            "ids": [
+              "6cb8f339004b",
+              "63f804d075e6"
+            ]
+          },
+          {
+            "headline": "Platform Work Directive deadline set to be missed",
+            "bullets": [
+              "HRW says most member states will miss the 2 December 2026 transposition deadline for the first EU law protecting gig workers."
+            ],
+            "importance": 3,
+            "ids": [
+              "fc50cc623449"
+            ]
+          },
+          {
+            "headline": "Politics: Kristersson re-elected in Sweden; Sarkozy jail term upheld",
+            "bullets": [
+              "Kristersson wins another term as Swedish PM.",
+              "French court upheld Sarkozy's jail term over Libya financing."
+            ],
+            "importance": 2,
+            "ids": [
+              "444294b71a5b",
+              "196cd38a32c8"
             ]
           }
         ]
@@ -134,9 +174,9 @@
         "theme": "European geopolitics & security",
         "stories": [
           {
-            "headline": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+            "headline": "Merz warns Ukraine against widening war with strikes on Russian ships",
             "bullets": [
-              "The German chancellor said Ukrainian attacks on Russian ships in the Mediterranean and the Baltic may be \"legitimate,\" but nevertheless \"we do not want it.\""
+              "Merz said Ukrainian attacks on Russian ships in the Mediterranean and Baltic may be 'legitimate' but 'we do not want it'."
             ],
             "importance": 4,
             "ids": [
@@ -144,19 +184,23 @@
             ]
           },
           {
-            "headline": "FirstFT: Sánchez ousted as Spain swings to the right",
+            "headline": "Russia escalating against Europe as battlefield stalls",
             "bullets": [
-              "Also in today’s newsletter: equity markets set to end bruising month with gains and Democrats target tax loophole beloved by tech billionaires"
+              "Analysts argue Putin is escalating against Europe while Russian forces struggle in Ukraine; leaked figures reportedly show heavy Russian losses and budgeting for more.",
+              "Drone war intensifies: Russia reportedly deploys 10,000 FPV drones a day."
             ],
             "importance": 4,
             "ids": [
-              "4b05c9638b73"
+              "e30a6d03a0d8",
+              "8a13580ed224",
+              "d9ce9f064ffa",
+              "bf2b7425eb36"
             ]
           },
           {
-            "headline": "Levers of influence",
+            "headline": "EU's Africa and Middle East/Gulf influence assessed",
             "bullets": [
-              "Levers of influence christian.diet… Mon, 11/30/2026 - 07:00 12 minutes The EU has a broad and deep-rooted presence in both Africa and the Middle East and the Gulf, although the scope and depth of its "
+              "EUISS says the EU remains a major player in Africa, but is one of several leading actors in the Middle East and Gulf."
             ],
             "importance": 3,
             "ids": [
@@ -164,33 +208,37 @@
             ]
           },
           {
-            "headline": "Only three EU countries request new SAFE loans for combined €4bn",
+            "headline": "UK mobilises private capital for defence scaleups",
             "bullets": [
-              "That means potentially €17 billion will go unused under SAFE"
+              "MoD and Bridgepoint partnership mobilises at least £500m of private capital for defence scaleups. Separately, the UK commits an extra £2.2bn to the troubled Ajax programme."
             ],
             "importance": 3,
             "ids": [
-              "6edc8f29185c"
+              "f1b0a8b7efe9",
+              "5ef932deeeeb",
+              "91c7234e9589"
             ]
           },
           {
-            "headline": "London strikes deal with investment firm to boost defence capital",
+            "headline": "Swiss referendum backs easing arms exports",
             "bullets": [
-              "The aim is to mobilise at least €599 million in private capital for defence companies"
-            ],
-            "importance": 3,
-            "ids": [
-              "5ef932deeeeb"
-            ]
-          },
-          {
-            "headline": "Swiss referendum backs easing weapons exports",
-            "bullets": [
-              "The wealthy landlocked country does not export to nations involved in armed conflicts"
+              "Swiss voters supported loosening weapons export rules."
             ],
             "importance": 3,
             "ids": [
               "21b17f033a6c"
+            ]
+          },
+          {
+            "headline": "Hostile-state proxies and EU-UK deal",
+            "bullets": [
+              "RUSI: hostile states recruiting criminal proxies challenge UK policing.",
+              "CER's Bond questions whether the new EU-UK deal is a win-win."
+            ],
+            "importance": 2,
+            "ids": [
+              "7aaa4d6c7e75",
+              "e27f6d09da20"
             ]
           }
         ]
@@ -199,63 +247,62 @@
         "theme": "International geopolitics & geoeconomics",
         "stories": [
           {
-            "headline": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
+            "headline": "US tariffs gain firmer legal footing; export curbs strain partners",
             "bullets": [
-              "Tehran-owned lender serves Iranian armed forces as well as the wider public"
+              "FD: US import duties are increasingly hard to challenge legally, while export restrictions further strain relations with trading partners.",
+              "FT: latest round is Trump patching his tariff wall, not a return to all-out trade war."
             ],
             "importance": 4,
             "ids": [
-              "aa6eebf4b6f7"
-            ]
-          },
-          {
-            "headline": "As Russia stalls in Ukraine, Putin escalates against Europe",
-            "bullets": [
-              "With the Russian army struggling to advance on the battlefield in Ukraine despite suffering heavy losses, there are now mounting indications that Vladimir Putin is intent on escalating against Europe,"
-            ],
-            "importance": 4,
-            "ids": [
-              "e30a6d03a0d8"
-            ]
-          },
-          {
-            "headline": "China and Hong Kong are using Interpol’s red notices for political ends",
-            "bullets": [
-              "A system built to catch fugitives is now quietly feeding China’s police state, and Europe has become the hand that delivers its targets."
-            ],
-            "importance": 3,
-            "ids": [
-              "e74283b9797d"
-            ]
-          },
-          {
-            "headline": "All in all, it’s just Trump patching his wall",
-            "bullets": [
-              "The latest round of US tariffs does not mark a return to all-out trade war"
-            ],
-            "importance": 3,
-            "ids": [
+              "3b490b446013",
               "485fbdd85d53"
             ]
           },
           {
-            "headline": "Putin’s New Hostage Bank",
+            "headline": "China's rare-earth leverage and Britain's 'China shock'",
             "bullets": [
-              "Russia is using western prisoners for leverage on Ukraine."
+              "FD: China holds a powerful lever through rare metals.",
+              "CFR: the EU's China shock may be spreading to Britain."
             ],
-            "importance": 3,
+            "importance": 4,
             "ids": [
-              "e4b5e2901bef"
+              "59e9d952833f",
+              "989fe025cee9"
             ]
           },
           {
-            "headline": "Why Saudi Arabia Can’t Defend Itself",
+            "headline": "Berlin: US oil blockade is working against Iran",
             "bullets": [
-              "The kingdom needs a deal—and a better army."
+              "German assessments say Tehran is increasingly unable to export oil."
             ],
             "importance": 3,
             "ids": [
-              "d3d150213ef6"
+              "26957690f6d2"
+            ]
+          },
+          {
+            "headline": "Trump in the Philippines; ASEAN secretary-general choice",
+            "bullets": [
+              "Trump claimed deals benefiting US farmers and energy, but details are lacking.",
+              "Indonesia's pick for ASEAN secretary-general will signal its commitment to the bloc."
+            ],
+            "importance": 3,
+            "ids": [
+              "2f239cf5f373",
+              "47976516791d"
+            ]
+          },
+          {
+            "headline": "Russian hostage diplomacy; Saudi defence gaps; robotics supply chains",
+            "bullets": [
+              "Russia uses Western prisoners as leverage over Ukraine.",
+              "The US Section 232 robotics finding prompts calls for allied industrial cooperation."
+            ],
+            "importance": 2,
+            "ids": [
+              "e4b5e2901bef",
+              "d3d150213ef6",
+              "fc89ddd90156"
             ]
           }
         ]
@@ -264,263 +311,68 @@
         "theme": "International conflict & wars",
         "stories": [
           {
-            "headline": "Kyiv plans insurance fund as Ukraine deemed ‘not insurable’",
+            "headline": "Middle East escalation: ICRC urges de-escalation, civilian protection",
             "bullets": [
-              "Kyiv to put almost $700mn into first-layer damage pot to remove ‘uninsurable’ tag from country"
+              "ICRC president called for urgent steps on widening hostilities and for protection of West Bank civilians.",
+              "SpaceX denied Starlink was used by the Iranian military against the US."
             ],
             "importance": 4,
             "ids": [
-              "3eb2385056db"
+              "7634886958d6",
+              "7d9969e4a0e9",
+              "e1ecb166fd36",
+              "e3e992f8d686"
             ]
           },
           {
-            "headline": "Ethiopia: ICRC responds to humanitarian needs amid renewed hostilities in the north",
-            "bullets": [],
-            "importance": 4,
-            "ids": [
-              "99150a00a968"
-            ]
-          },
-          {
-            "headline": "Middle East: ICRC president calls for de-escalation and protection of civilians",
-            "bullets": [],
-            "importance": 4,
-            "ids": [
-              "7d9969e4a0e9"
-            ]
-          },
-          {
-            "headline": "Cluster munitions: \"The suffering must not continue for another generation\"",
+            "headline": "Ebola Bundibugyo PHEIC: WHO temporary recommendations",
             "bullets": [
-              "Opening Statement by ICRC Vice President Jürg Lauber at the Third Review Conference of the Convention on Cluster Munitions, Vientiane, Lao People's Democratic Republic, 14 September, 2026"
+              "Temporary recommendations were issued for the DRC outbreak, which is classed as a public health emergency of international concern.",
+              "Surveys in Ituri show rising violence against women and girls."
             ],
             "importance": 4,
             "ids": [
-              "ba229d05d22b"
+              "7b72bf5bce05",
+              "2e906d33e3fe",
+              "441878a240dd"
             ]
           },
           {
-            "headline": "ICRC president: Urgent steps needed to de-escalate hostilities in Middle East",
+            "headline": "Ethiopia, Sudan, Yemen, Myanmar: worsening humanitarian situations",
             "bullets": [
-              "The following is a statement from ICRC President Mirjana Spoljaric on the widening of hostilities in the Middle East:"
-            ],
-            "importance": 4,
-            "ids": [
-              "7634886958d6"
-            ]
-          },
-          {
-            "headline": "WFP loses access to 700,000 people in Yemen as fighting deepens hunger",
-            "bullets": [],
-            "importance": 4,
-            "ids": [
-              "281779c30ee9"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "International technology & AI",
-        "stories": [
-          {
-            "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-            "bullets": [
-              "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most a"
-            ],
-            "importance": 4,
-            "ids": [
-              "5061806588bf"
-            ]
-          },
-          {
-            "headline": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-            "bullets": [
-              "President Donald Trump may still be celebrating Jensen Huang's return to Nvidia as CEO after his direct intervention, but the vibe on Capitol Hill remains tense. Even several of the president's allies"
-            ],
-            "importance": 4,
-            "ids": [
-              "cf14fd61848d"
-            ]
-          },
-          {
-            "headline": "ICRC renews urgent call for legally binding rules on autonomous weapons after failure to launch negotiations",
-            "bullets": [],
-            "importance": 4,
-            "ids": [
-              "ebfbdfd63b0a"
-            ]
-          },
-          {
-            "headline": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-            "bullets": [
-              "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission se"
-            ],
-            "importance": 4,
-            "ids": [
-              "a274e6da5ec6"
-            ]
-          },
-          {
-            "headline": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
-            "bullets": [
-              "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’"
-            ],
-            "importance": 4,
-            "ids": [
-              "31f3973df91b"
-            ]
-          },
-          {
-            "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-            "bullets": [
-              "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei la"
-            ],
-            "importance": 4,
-            "ids": [
-              "bce8acca81d3"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "Dutch & DACH finance",
-        "stories": [
-          {
-            "headline": "5 min leestijd • Analyse Na chaotische start krijgen heffingen VS meer vaste grond onder de voeten De Amerikaanse importheffingen worden juridisch steeds moeilijker aan te vechten. En met exportbeperkingen zetten de Verenigde Staten de verhoudingen met handelspartners nog meer op scherp.",
-            "bullets": [],
-            "importance": 4,
-            "ids": [
-              "3b490b446013"
-            ]
-          },
-          {
-            "headline": "Europese toezichthouders werken aan consistente handhaving",
-            "bullets": [
-              "ESMA heeft haar derde jaarlijkse rapport gepubliceerd over sancties en maatregelen die Europese toezichthouders in 2025 hebben opgelegd. Het rapport biedt inzicht in de manier waarop handhaving binnen"
+              "ICRC responds to renewed hostilities in northern Ethiopia. Over 380,000 displaced from Sudan's Kordofan.",
+              "WFP lost access to 700,000 people in Yemen. Myanmar air strikes reportedly killed over 70 civilians, days after the ICJ genocide finding on the Rohingya."
             ],
             "importance": 3,
             "ids": [
-              "5df6a5afc764"
+              "99150a00a968",
+              "e1c35d3e0ea3",
+              "0c32291bb190",
+              "281779c30ee9",
+              "68540a5317b5"
             ]
           },
           {
-            "headline": "Opvragen informatieregisters over ICT-aanbieders in januari",
+            "headline": "Cluster munitions, mines and nuclear-ban treaty meetings",
             "bullets": [
-              "De Autoriteit Financiële Markten (AFM) vraagt in januari opnieuw de DORA informatieregisters op bij een deel van de financiële ondernemingen. De informatieregisters bevatten alle contractuele overeenk"
-            ],
-            "importance": 2,
-            "ids": [
-              "74211fc2be9f"
-            ]
-          },
-          {
-            "headline": "Investment supports growth in Poland as cheaper fuel drags inflation lower",
-            "bullets": [
-              "CENTRAL AND EASTERN EUROPE: Poland's 3Q26 GDP growth was confirmed at 3.5% YoY. Consumption is losing steam, but investment is still growing by more than 8% YoY. Cheaper fuel pulled November CPI down "
-            ],
-            "importance": 2,
-            "ids": [
-              "f85414925145"
-            ]
-          },
-          {
-            "headline": "Inflationary pressure fades further in Germany",
-            "bullets": [
-              "EUROPE: Fading inflationary pressures in Germany are down to more than just the government’s tax rebate on gasoline"
-            ],
-            "importance": 2,
-            "ids": [
-              "e0107f9fb69f"
-            ]
-          },
-          {
-            "headline": "Italian inflation holds at 5.5%, but underlying pressures ease",
-            "bullets": [
-              "EUROPE: Italy’s headline inflation rate remained at 5.5% in November, driven once again by the energy price shock. Beneath the surface, however, inflationary pressure eased: core inflation fell below "
-            ],
-            "importance": 2,
-            "ids": [
-              "175dc08259a1"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "International energy markets",
-        "stories": [
-          {
-            "headline": "The Commodities Feed: OPEC+ delays production quota decision",
-            "bullets": [
-              "Oil prices are on track for their first monthly decline since June as the market risk premium erodes and Middle East supply improves. Meanwhile, OPEC+ has delayed a decision on 2027 production quotas"
+              "ICRC urged action at the Cluster Munitions review conference and condemned any mine use at the Mine Ban Convention meeting.",
+              "ICRC issued recommendations for the nuclear weapons ban treaty's first review conference."
             ],
             "importance": 3,
             "ids": [
-              "daea4e0aa29a"
+              "ba229d05d22b",
+              "5432ddba95ee",
+              "d52cad78cd50"
             ]
           },
           {
-            "headline": "INTERVIEW: Time to pull the plug on power trading monopolies",
+            "headline": "Ukraine's lethality push",
             "bullets": [
-              "EPEX SPOT’s Lukas Gresnigt imagines the future of European electricity market coupling"
+              "Lowy: Ukraine's growing battlefield lethality has far-reaching effects."
             ],
             "importance": 3,
             "ids": [
-              "8317efdcdb3d"
-            ]
-          },
-          {
-            "headline": "Berlin reckons US oil blockade is working in Iran",
-            "bullets": [
-              "Tehran is increasingly unable to export its oil, according to German government assessments"
-            ],
-            "importance": 3,
-            "ids": [
-              "26957690f6d2"
-            ]
-          },
-          {
-            "headline": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-            "bullets": [
-              "Argentina LNG could generate about $10bn a year in export revenues over two decades"
-            ],
-            "importance": 3,
-            "ids": [
-              "3b9050b03378"
-            ]
-          },
-          {
-            "headline": "Clean Energy Supply Chain Chartpack",
-            "bullets": [
-              "Clean energy technology supply chains are being reshaped by shifting trade regimes, localization policies, material constraints and rapid technological change."
-            ],
-            "importance": 3,
-            "ids": [
-              "60824c597146"
-            ]
-          }
-        ]
-      },
-      {
-        "theme": "European foreign policy",
-        "stories": [
-          {
-            "headline": "EU-Israel relations poised for a reset",
-            "bullets": [
-              "A thaw is on the way if Yair Lapid becomes foreign minister"
-            ],
-            "importance": 3,
-            "ids": [
-              "87fee184ce9b"
-            ]
-          },
-          {
-            "headline": "Repensar las relaciones entre la UE y el sur global",
-            "bullets": [
-              "El 29 de octubre de 2026, la Fundación Friedrich Ebert (FES) y el Real Instituto Elcano organizaron un diálogo hispano-alemán sobre las relaciones entre la Unión Europea (UE) y el sur global. Teniendo"
-            ],
-            "importance": 2,
-            "ids": [
-              "e1374b9da5a1"
+              "3c00a898fe15"
             ]
           }
         ]
@@ -529,29 +381,31 @@
         "theme": "International financial systems",
         "stories": [
           {
-            "headline": "US tech stocks rise at end of bruising month",
+            "headline": "Iran's rial hits record low; UK arm of Bank Sepah collapses",
             "bullets": [
-              "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain"
+              "The rial passed 3mn to the dollar under the US blockade.",
+              "Sanctions pushed the UK arm of Bank Sepah, which serves Iran's armed forces, into collapse."
             ],
-            "importance": 3,
+            "importance": 4,
             "ids": [
-              "27876bbcf1c8"
+              "c64428408e6c",
+              "aa6eebf4b6f7"
             ]
           },
           {
-            "headline": "Iran’s currency falls to record low",
+            "headline": "Ukraine plans insurance fund after 'not insurable' tag",
             "bullets": [
-              "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels"
+              "Kyiv will put almost $700mn into a first-layer damage pot to remove the 'uninsurable' label."
             ],
-            "importance": 3,
+            "importance": 4,
             "ids": [
-              "c64428408e6c"
+              "3eb2385056db"
             ]
           },
           {
-            "headline": "India’s economy surges despite Iran war",
+            "headline": "India grows 7.9% despite Iran war",
             "bullets": [
-              "World’s fastest-growing major economy grew 7.9% year on year in three months to September"
+              "India's GDP grew 7.9% year on year in the three months to September, the fastest among major economies."
             ],
             "importance": 3,
             "ids": [
@@ -559,78 +413,222 @@
             ]
           },
           {
-            "headline": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+            "headline": "Markets: volatile November; Trump-linked WLFI token slumps",
             "bullets": [
-              "Final implementation progress report on over-the-counter (OTC) derivatives market reforms finds that frameworks are largely in place across member jurisdictions, with limited gaps remaining."
+              "US tech stocks rose at month-end after a bruising November in which AI-trade conviction was strained.",
+              "WLFI token fell 69% in a week to a record low amid scrutiny of financing."
             ],
             "importance": 3,
             "ids": [
-              "06e61988c2dd"
+              "27876bbcf1c8",
+              "df2bf4460ee9",
+              "1b0115e655e7",
+              "b29ffdc1fb0b"
             ]
           },
           {
-            "headline": "CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies",
+            "headline": "FSB OTC derivatives report; IMF CBDC paper",
             "bullets": [
-              "Read the full paper here The post CBDC tracker cited in IMF Policy Paper on which countries are developing digital currencies appeared first on Atlantic Council ."
+              "FSB: OTC derivatives reform frameworks largely in place, with limited gaps.",
+              "IMF paper cites the Atlantic Council CBDC tracker."
             ],
             "importance": 3,
             "ids": [
+              "06e61988c2dd",
               "99fe15ebdac2"
-            ]
-          },
-          {
-            "headline": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
-            "bullets": [
-              "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt"
-            ],
-            "importance": 2,
-            "ids": [
-              "1b0115e655e7"
             ]
           }
         ]
       },
       {
-        "theme": "International business",
+        "theme": "Dutch & DACH finance",
         "stories": [
           {
-            "headline": "Texas ‘blue wave’ threatens Musk’s SpaceX expansion",
+            "headline": "Eurozone inflation: Germany easing, Italy 5.5%",
             "bullets": [
-              "After a Democratic victory, the permits and incentives enjoyed by the billionaire’s companies are under new scrutiny"
+              "German inflationary pressure is fading by more than the fuel tax rebate alone explains. Italian headline inflation held at 5.5% on energy, with core below 2%.",
+              "Poland's Q3 GDP was 3.5%; November CPI fell to 3.1%, but ING sees a 25bp hike in March."
             ],
             "importance": 3,
             "ids": [
-              "53678eedcfc4"
+              "e0107f9fb69f",
+              "175dc08259a1",
+              "f85414925145"
             ]
           },
           {
-            "headline": "Trump Media Is in a World of Trouble",
+            "headline": "Energy transition investment gap; BDI leadership",
             "bullets": [
-              "The company behind Truth Social faces a plummeting stock price, multiple investigations, and nearly $900 million of debt that could come due as soon as Monday. And that’s just for starters."
+              "FD reports an €18bn shortfall in energy-transition investment.",
+              "Peter Leibinger re-elected BDI president."
             ],
             "importance": 3,
             "ids": [
-              "5f72cf0530b2"
+              "36d9cca143b9",
+              "43a698913db4"
             ]
           },
           {
-            "headline": "The pharma operations reset: Choosing what matters",
+            "headline": "DORA registers and EU enforcement report",
             "bullets": [
-              "Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital, talent, and attention."
+              "AFM will request DORA ICT-provider registers again in January, due by mid-March 2027.",
+              "ESMA's third sanctions report shows more supervisory alignment is desirable."
             ],
-            "importance": 2,
+            "importance": 3,
             "ids": [
-              "26026730fb88"
+              "74211fc2be9f",
+              "5df6a5afc764"
+            ]
+          }
+        ]
+      },
+      {
+        "theme": "International energy markets",
+        "stories": [
+          {
+            "headline": "Eni to build world's largest floating LNG project in Argentina",
+            "bullets": [
+              "Argentina LNG could generate about $10bn a year in export revenue over two decades, part of the race to diversify supply."
+            ],
+            "importance": 4,
+            "ids": [
+              "3b9050b03378"
             ]
           },
           {
-            "headline": "State of Fashion 2027: Designing the next wave of growth",
+            "headline": "Oil heads for first monthly fall since June; OPEC+ delays 2027 quotas",
             "bullets": [
-              "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete."
+              "Risk premium is eroding and Middle East supply is improving."
+            ],
+            "importance": 3,
+            "ids": [
+              "daea4e0aa29a"
+            ]
+          },
+          {
+            "headline": "Clean energy supply chains and power trading",
+            "bullets": [
+              "BNEF: trade regimes, localisation and material constraints are reshaping clean-tech supply chains.",
+              "EPEX SPOT's Gresnigt argues for ending power-trading monopolies."
+            ],
+            "importance": 3,
+            "ids": [
+              "60824c597146",
+              "8317efdcdb3d"
+            ]
+          }
+        ]
+      },
+      {
+        "theme": "Climate change & resilience",
+        "stories": [
+          {
+            "headline": "EU nears carbon market overhaul by Christmas",
+            "bullets": [
+              "Pushback against the fuel CO2 price will divide diplomats and MEPs."
+            ],
+            "importance": 4,
+            "ids": [
+              "5e5d1b9a6b47",
+              "fe0d87bb85de"
+            ]
+          },
+          {
+            "headline": "COP31: progress made, but no Presidency-Led Decision agreed",
+            "bullets": [
+              "UNFCCC cites progress on negotiations and the Action Agenda, but no agreement on the Presidency-Led Decision Article. Lowy: change now depends on coalitions, not consensus.",
+              "The first Article 6.2 International Registry was launched."
+            ],
+            "importance": 4,
+            "ids": [
+              "decb2c976901",
+              "b8015792a8ef",
+              "55cc0db8a75a"
+            ]
+          },
+          {
+            "headline": "South Africa JETP: next phase 2027–2032",
+            "bullets": [
+              "E3G sets out a 'pro-growth, pro-justice' agenda for the next phase after the institution-building first phase."
+            ],
+            "importance": 4,
+            "ids": [
+              "1836922a9511"
+            ]
+          },
+          {
+            "headline": "El Niño and Indonesian fires",
+            "bullets": [
+              "Somalia faces El Niño flood risk. Indonesian fires have created a public health crisis in Jakarta."
             ],
             "importance": 2,
             "ids": [
-              "9a6d543e9256"
+              "78c180345ee6",
+              "29c7a024f452"
+            ]
+          }
+        ]
+      },
+      {
+        "theme": "International technology & AI",
+        "stories": [
+          {
+            "headline": "AI-enabled cyber attack on UK pensions department",
+            "bullets": [
+              "PM Burnham said the attack was 'AI-enabled' and warned of potentially significant harm from AI without human controls."
+            ],
+            "importance": 4,
+            "ids": [
+              "31f3973df91b"
+            ]
+          },
+          {
+            "headline": "Anthropic seeks AI 'speed limit', delays next model",
+            "bullets": [
+              "Amodei proposes legislation for frontier AI including a speed limit on using AI to develop next-gen models.",
+              "The next model launch is delayed at least six weeks for safety."
+            ],
+            "importance": 4,
+            "ids": [
+              "bce8acca81d3",
+              "aa35b240dd3c"
+            ]
+          },
+          {
+            "headline": "ICRC pushes binding rules on autonomous weapons and military AI",
+            "bullets": [
+              "ICRC renewed calls for legally binding rules after failure to launch negotiations, ahead of the CCW review conference.",
+              "A War on the Rocks piece cites an erroneous AI-assisted assessment that nearly led US forces to board a Chinese ship."
+            ],
+            "importance": 3,
+            "ids": [
+              "ebfbdfd63b0a",
+              "42d4afbbb38b",
+              "d39e36a74ea5",
+              "5ce0ce8e83ad2",
+              "5251de069ec9"
+            ]
+          },
+          {
+            "headline": "Trump Media debt pressure; Apple Siri licensing deals",
+            "bullets": [
+              "Trump Media faces plummeting shares, investigations and nearly $900m of debt.",
+              "Apple signed licensing deals with news publishers to improve Siri."
+            ],
+            "importance": 2,
+            "ids": [
+              "5f72cf0530b2",
+              "82110fbe1c34"
+            ]
+          },
+          {
+            "headline": "Chip diversion: Gigabyte server",
+            "bullets": [
+              "Gigabyte says an Nvidia server reportedly found in China was shipped to Malaysia."
+            ],
+            "importance": 3,
+            "ids": [
+              "5ef5a78ad390"
             ]
           }
         ]
@@ -639,102 +637,56 @@
         "theme": "International technology updates",
         "stories": [
           {
-            "headline": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+            "headline": "Nvidia tightens export-control compliance as Huang faces Congress",
             "bullets": [
-              "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs."
+              "Nvidia is creating Chief Compliance Officer, Chief Security Officer and national-security VP roles.",
+              "Congress remains wary of Huang's reinstatement after 11 days."
             ],
-            "importance": 3,
+            "importance": 4,
             "ids": [
-              "d20119b7992e"
+              "5061806588bf",
+              "cf14fd61848d",
+              "638afba9fd97"
             ]
           },
           {
-            "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
+            "headline": "Deeptech funding rounds",
             "bullets": [
-              "The former AI partners are trading accusations as they prepare to compete in hardware."
+              "Riverlane raised $140m Series D backed by Nvidia and AMD. Nuvacore hit a $2.2B valuation; India's Astrobase raised $75M."
             ],
             "importance": 3,
             "ids": [
-              "eaa5641d53af"
-            ]
-          },
-          {
-            "headline": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-            "bullets": [
-              "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
-            ],
-            "importance": 3,
-            "ids": [
+              "90e913be7cfc",
+              "734877c6e107",
+              "f29e0c690520",
               "d7763e4cdad0"
             ]
           },
           {
-            "headline": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
+            "headline": "OpenAI–Apple hardware dispute; Meta smart glasses restrictions",
             "bullets": [
-              "Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026."
+              "OpenAI accuses Apple of trying to crush its hardware ambitions.",
+              "Institutions in several countries are restricting Meta smart glasses."
             ],
-            "importance": 2,
+            "importance": 3,
             "ids": [
-              "296d4657f086"
-            ]
-          },
-          {
-            "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-            "bullets": [
-              "The eight-months-old startup raised a $200 million Series A led by Coatue."
-            ],
-            "importance": 2,
-            "ids": [
-              "f29e0c690520"
-            ]
-          },
-          {
-            "headline": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-            "bullets": [
-              "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
-            ],
-            "importance": 2,
-            "ids": [
-              "64b5e3ded559"
+              "eaa5641d53af",
+              "d20119b7992e"
             ]
           }
         ]
       },
       {
-        "theme": "International political events",
+        "theme": "European foreign policy",
         "stories": [
           {
-            "headline": "What Indonesia’s Choice of ASEAN Secretary-General Will Signal",
+            "headline": "EU-Israel relations may reset if Lapid becomes foreign minister",
             "bullets": [
-              "Under Prabowo Subianto, Indonesia has placed less emphasis on ASEAN at a challenging time for the organization."
+              "Euractiv sees a thaw in prospect under Yair Lapid."
             ],
             "importance": 3,
             "ids": [
-              "47976516791d"
-            ]
-          },
-          {
-            "headline": "UNODC Global Report on Trafficking in Persons 2026",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "f19c81f61619"
-            ]
-          },
-          {
-            "headline": "Venezuela: Frequently asked questions about our work on detention",
-            "bullets": [],
-            "importance": 2,
-            "ids": [
-              "0c9dd2a0cfaa"
-            ]
-          },
-          {
-            "headline": "One girl marries every three seconds as progress against child marriage stalls",
-            "bullets": [],
-            "importance": 2,
-            "ids": [
-              "155ff801911b"
+              "87fee184ce9b"
             ]
           }
         ]
@@ -743,116 +695,28 @@
         "theme": "UN & global governance",
         "stories": [
           {
-            "headline": "ICRC working paper on recommendations for the First Review Conference of the Treaty on the Prohibition of Nuclear Weapons",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "d52cad78cd50"
-            ]
-          },
-          {
-            "headline": "Statement on universal jurisdiction to the UN General Assembly's Sixth Committee",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "db65de7d0a14"
-            ]
-          },
-          {
-            "headline": "Statement to the UN General Assembly's First Committee",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "bfd1b459d7c2"
-            ]
-          },
-          {
-            "headline": "Joint statement on the Global Initiative to galvanize political commitment to international humanitarian law",
-            "bullets": [],
-            "importance": 3,
-            "ids": [
-              "01ceab7c9350"
-            ]
-          },
-          {
-            "headline": "If the Board of Peace Hands Gaza Back to UNRWA, It Must Be Kept Afloat",
+            "headline": "Board of Peace warns Gaza recovery may stall",
             "bullets": [
-              "Earlier this month, the Board of Peace — the body chaired by President Trump to which the United Nations Security Council entrusted Gaza’s transition a year ago — gave Israeli officials a sobering bri"
+              "Board of Peace briefed Israeli officials and warned recovery is at risk if progress stays blocked; PassBlue says UNRWA would need funding if Gaza is handed back."
             ],
             "importance": 3,
             "ids": [
               "1b48690b9535"
             ]
-          },
-          {
-            "headline": "ICRC president underscores role of international humanitarian law as foundation for global peace and stability in Audience with Pope Leo XIV at the Vatican and President Mattarella in Rome",
-            "bullets": [],
-            "importance": 2,
-            "ids": [
-              "8a1e0894e478"
-            ]
           }
         ]
       },
       {
-        "theme": "European business world",
+        "theme": "International political events",
         "stories": [
           {
-            "headline": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
-            "bullets": [],
-            "importance": 2,
-            "ids": [
-              "036d1fcca1ee"
-            ]
-          },
-          {
-            "headline": "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought",
+            "headline": "China and Hong Kong use Interpol red notices politically",
             "bullets": [
-              "A UK government-backed initiative to plough more investment into female-founded startups says it has raised £140m in new funding, bringing its total funding pool to £775m, more than three times its or"
+              "EUobserver reports a system for catching fugitives is feeding China's police state, with Europe delivering targets."
             ],
-            "importance": 2,
+            "importance": 3,
             "ids": [
-              "526952626701"
-            ]
-          },
-          {
-            "headline": "Denmark’s EIFO commits €34.2M to help deeptech startups bridge the lab-to-market gap",
-            "bullets": [
-              "The Export and Investment Fund of Denmark (EIFO), Denmark’s state-backed investor and export credit agency, will invest €34.18 million (DKK 255 million) over the next three years in more than 50 deept"
-            ],
-            "importance": 2,
-            "ids": [
-              "5504f3ae27d3"
-            ]
-          },
-          {
-            "headline": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
-            "bullets": [
-              "Italian construction technology startup Now Vision has raised €2million in a pre-seed funding round led by Techshop Capital, with participationfrom CDP Venture Capital through CrossConnect, its infrat"
-            ],
-            "importance": 2,
-            "ids": [
-              "82ce09f85b3a"
-            ]
-          },
-          {
-            "headline": "EIFO backs Granite with €1.5M to build a more resilient European AI infrastructure",
-            "bullets": [
-              "Danish technology companyGranite has secured a €1.5 million growth loan from the Export and InvestmentFund of Denmark (EIFO) to support the development and European rollout of itsdistributed AI infras"
-            ],
-            "importance": 2,
-            "ids": [
-              "b66d48a6ff71"
-            ]
-          },
-          {
-            "headline": "European tech weekly recap: Over €559M invested across 60+ deals",
-            "bullets": [
-              "Last week, we tracked more than 60 tech funding deals worth over €559 million and over 5 exits, M&A transactions, rumours, and related news stories across Europe.📊 The top three industries that ra..."
-            ],
-            "importance": 2,
-            "ids": [
-              "c26b0619074d"
+              "e74283b9797d"
             ]
           }
         ]
@@ -874,9 +738,9 @@
       "importance": 2,
       "region": "UK",
       "tags": [
-        "ARIA",
-        "court",
-        "data"
+        "UK defence",
+        "data leak",
+        "court"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -884,7 +748,7 @@
     {
       "id": "90e913be7cfc",
       "organisation": "Sifted",
-      "theme": "International technology & AI",
+      "theme": "European business world",
       "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
       "link": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
       "published": "2026-11-30T09:00:15+00:00",
@@ -893,11 +757,11 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Europe",
+      "region": "Global",
       "tags": [
         "quantum",
         "funding",
-        "Nvidia"
+        "chips"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -933,12 +797,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Netherlands",
       "tags": [
         "DORA",
-        "AFM",
-        "ICT risk"
+        "ICT risk",
+        "AFM"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -959,7 +823,7 @@
       "tags": [
         "ESMA",
         "enforcement",
-        "sanctions"
+        "supervision"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -975,12 +839,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Poland",
       "tags": [
+        "Poland",
         "inflation",
-        "growth",
-        "CEE"
+        "MPC"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -996,9 +860,10 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Germany",
       "tags": [
+        "Germany",
         "inflation",
         "fuel tax"
       ],
@@ -1016,9 +881,10 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Italy",
       "tags": [
+        "Italy",
         "inflation",
         "energy"
       ],
@@ -1039,6 +905,7 @@
       "importance": 2,
       "region": "Italy",
       "tags": [
+        "Italy",
         "confidence",
         "growth"
       ],
@@ -1059,11 +926,12 @@
       "importance": 3,
       "region": "Spain",
       "tags": [
+        "Spain",
         "election",
-        "budget",
-        "PP"
+        "budget"
       ],
-      "duplicate_of": "b209521d9188"
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "5d35f1824e5c",
@@ -1081,7 +949,7 @@
       "tags": [
         "FX",
         "dollar",
-        "markets"
+        "US jobs"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1100,8 +968,8 @@
       "importance": 3,
       "region": "Global",
       "tags": [
-        "OPEC+",
         "oil",
+        "OPEC+",
         "quotas"
       ],
       "duplicate_of": null,
@@ -1121,8 +989,8 @@
       "importance": 2,
       "region": "China",
       "tags": [
-        "PMI",
         "China",
+        "PMI",
         "manufacturing"
       ],
       "duplicate_of": null,
@@ -1142,9 +1010,9 @@
       "importance": 2,
       "region": "Germany",
       "tags": [
+        "Bundesbank",
         "forecasting",
-        "government spending",
-        "Bundesbank"
+        "public finance"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1160,12 +1028,13 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
-      "region": "Africa",
+      "importance": 4,
+      "region": "Africa, Middle East",
       "tags": [
         "EU influence",
         "Africa",
-        "Gulf"
+        "Gulf",
+        "geoeconomics"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
@@ -1192,10 +1061,10 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Africa",
+      "region": "Africa, Middle East",
       "tags": [
-        "methodology",
-        "EU influence"
+        "EU influence",
+        "methodology"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1214,8 +1083,8 @@
       "region": "Africa",
       "tags": [
         "EU influence",
-        "China",
-        "Russia"
+        "Africa",
+        "security"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1234,8 +1103,8 @@
       "region": "Middle East",
       "tags": [
         "Gulf",
-        "US",
-        "security"
+        "US security",
+        "arms"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1250,12 +1119,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Middle East",
       "tags": [
-        "PPI",
         "Gulf",
-        "infrastructure"
+        "infrastructure",
+        "PPI"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1270,11 +1139,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Africa",
       "tags": [
-        "PPI",
-        "infrastructure"
+        "Africa",
+        "infrastructure",
+        "EU"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1289,11 +1159,11 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Africa",
       "tags": [
-        "aid",
-        "FDI",
+        "Africa",
+        "financing",
         "EU"
       ],
       "duplicate_of": "7f7028897713"
@@ -1309,11 +1179,11 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Middle East",
       "tags": [
+        "Gulf",
         "FDI",
-        "ODA",
         "EU"
       ],
       "duplicate_of": "7f7028897713"
@@ -1333,7 +1203,8 @@
       "region": "Middle East",
       "tags": [
         "soft power",
-        "EIB"
+        "EU",
+        "Gulf"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1352,7 +1223,8 @@
       "region": "Africa",
       "tags": [
         "soft power",
-        "EU"
+        "EU",
+        "Africa"
       ],
       "duplicate_of": "7f7028897713"
     },
@@ -1367,12 +1239,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "UK",
       "tags": [
         "hostile states",
         "policing",
-        "proxies"
+        "UK security"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1380,7 +1252,7 @@
     {
       "id": "e27f6d09da20",
       "organisation": "Centre for European Reform (CER)",
-      "theme": "European Union",
+      "theme": "European geopolitics & security",
       "title": "Euronews: Is the new EU-UK deal really a win-win?",
       "link": "https://www.cer.eu/media/euronews-new-eu-uk-deal-really-win-win",
       "published": "2026-11-30T09:40:09+00:00",
@@ -1389,9 +1261,10 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "UK",
+      "region": "EU, UK",
       "tags": [
         "EU-UK deal",
+        "UK",
         "trade"
       ],
       "duplicate_of": null,
@@ -1413,7 +1286,7 @@
       "tags": [
         "health",
         "AI",
-        "2030 plan"
+        "Commission"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1432,9 +1305,9 @@
       "importance": 3,
       "region": "EU",
       "tags": [
-        "defence",
-        "rearmament",
-        "growth"
+        "defence spending",
+        "growth",
+        "rearmament"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1450,11 +1323,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Sweden",
       "tags": [
+        "Sweden",
         "election",
-        "Sweden"
+        "government"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1473,13 +1347,12 @@
       "importance": 4,
       "region": "Spain",
       "tags": [
+        "Spain",
         "election",
-        "Sánchez",
-        "politics"
+        "Sánchez"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
-        "15b6fd458e5b",
         "2b8a6a35a319",
         "1168f8dea4af"
       ]
@@ -1506,7 +1379,7 @@
     {
       "id": "6f3d881ffe26",
       "organisation": "Euractiv",
-      "theme": "International technology & AI",
+      "theme": "European Union",
       "title": "EU should pool demand for building AI data centres, report says",
       "link": "https://www.rapporteur.com/news/eu-should-pool-demand-for-building-ai-data-centres-report-says/",
       "published": "2026-11-30T12:49:53+00:00",
@@ -1517,9 +1390,9 @@
       "importance": 3,
       "region": "EU",
       "tags": [
-        "AI data centres",
-        "compute",
-        "pooling"
+        "AI",
+        "data centres",
+        "compute"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1527,7 +1400,7 @@
     {
       "id": "6edc8f29185c",
       "organisation": "Euractiv",
-      "theme": "European geopolitics & security",
+      "theme": "European Union",
       "title": "Only three EU countries request new SAFE loans for combined €4bn",
       "link": "https://www.rapporteur.com/news/only-three-eu-countries-request-new-safe-loans-for-combined-e4bn/",
       "published": "2026-11-30T12:29:17+00:00",
@@ -1539,7 +1412,8 @@
       "region": "EU",
       "tags": [
         "SAFE",
-        "defence loans"
+        "defence loans",
+        "procurement"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
@@ -1557,12 +1431,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 2,
       "region": "France",
       "tags": [
+        "France",
         "MEP",
-        "court",
-        "free speech"
+        "court"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1600,9 +1474,9 @@
       "importance": 4,
       "region": "Spain",
       "tags": [
+        "Spain",
         "election",
-        "Sánchez",
-        "PSOE"
+        "Sánchez"
       ],
       "duplicate_of": "b209521d9188"
     },
@@ -1630,7 +1504,7 @@
     {
       "id": "5ef932deeeeb",
       "organisation": "Euractiv",
-      "theme": "European geopolitics & security",
+      "theme": "European Union",
       "title": "London strikes deal with investment firm to boost defence capital",
       "link": "https://www.rapporteur.com/news/london-strikes-deal-with-investment-firm-to-boost-defence-capital/",
       "published": "2026-11-30T10:31:13+00:00",
@@ -1641,9 +1515,9 @@
       "importance": 3,
       "region": "UK",
       "tags": [
-        "defence",
-        "investment",
-        "capital"
+        "defence finance",
+        "UK",
+        "private capital"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1651,7 +1525,7 @@
     {
       "id": "a9459407349d",
       "organisation": "Euractiv",
-      "theme": "European geopolitics & security",
+      "theme": "European Union",
       "title": "FIREPOWER: Deadline for SAFE leftover requests",
       "link": "https://www.rapporteur.com/news/firepower-deadline-for-safe-leftover-requests/",
       "published": "2026-11-30T09:43:00+00:00",
@@ -1670,7 +1544,7 @@
     {
       "id": "eee1f2387a99",
       "organisation": "Euractiv",
-      "theme": "International technology & AI",
+      "theme": "European Union",
       "title": "THE HACK: It’s Snabe’s industrial AI blueprint day",
       "link": "https://www.rapporteur.com/news/the-hack-its-snabes-industrial-ai-blueprint-day/",
       "published": "2026-11-30T09:29:46+00:00",
@@ -1681,8 +1555,8 @@
       "importance": 2,
       "region": "EU",
       "tags": [
-        "CAIDA",
         "AI",
+        "CAIDA",
         "newsletter"
       ],
       "duplicate_of": null,
@@ -1703,8 +1577,8 @@
       "region": "EU",
       "tags": [
         "ETS",
-        "newsletter",
-        "shipping"
+        "shipping",
+        "newsletter"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1740,10 +1614,10 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "EU",
+      "region": "EU, UK",
       "tags": [
+        "EU-UK food deal",
         "trade",
-        "EU-UK",
         "newsletter"
       ],
       "duplicate_of": null,
@@ -1790,7 +1664,7 @@
     {
       "id": "8dd43801b5b7",
       "organisation": "Euractiv",
-      "theme": "European geopolitics & security",
+      "theme": "European Union",
       "title": "Drones, doctors and dealmakers: can Europe fund the new way of war? [Partner Content]",
       "link": "https://www.rapporteur.com/news/drones-doctors-and-dealmakers-can-europe-fund-the-new-way-of-war/",
       "published": "2026-11-30T08:45:09+00:00",
@@ -1799,11 +1673,12 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Ukraine",
+      "region": "Ukraine, EU",
       "tags": [
-        "drones",
         "Ukraine",
-        "funding"
+        "drones",
+        "defence finance",
+        "partner content"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1841,8 +1716,8 @@
       "importance": 3,
       "region": "Spain",
       "tags": [
+        "Spain",
         "election",
-        "Sánchez",
         "newsletter"
       ],
       "duplicate_of": "b209521d9188"
@@ -1869,7 +1744,7 @@
     {
       "id": "6cb8f339004b",
       "organisation": "Euractiv",
-      "theme": "International technology & AI",
+      "theme": "European Union",
       "title": "INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk",
       "link": "https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/",
       "published": "2026-11-30T03:02:13+00:00",
@@ -1922,8 +1797,8 @@
       "region": "EU",
       "tags": [
         "ETS",
-        "carbon market",
-        "fuel CO2 price"
+        "carbon pricing",
+        "fuel CO2"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1980,9 +1855,8 @@
       "importance": 4,
       "region": "EU",
       "tags": [
-        "MFF",
-        "budget",
-        "December summit"
+        "MFF budget",
+        "December deal"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -1990,7 +1864,7 @@
     {
       "id": "618f1eb660b3",
       "organisation": "Euractiv",
-      "theme": "Climate change & resilience",
+      "theme": "International energy markets",
       "title": "How El Niño is heating up the EU fish market",
       "link": "https://www.rapporteur.com/news/how-el-nino-is-heating-up-the-eu-fish-market/",
       "published": "2026-11-30T03:00:05+00:00",
@@ -2001,7 +1875,7 @@
       "importance": 2,
       "region": "EU",
       "tags": [
-        "El Nino",
+        "El Niño",
         "fish prices"
       ],
       "duplicate_of": null,
@@ -2022,7 +1896,7 @@
       "region": "Israel",
       "tags": [
         "EU-Israel",
-        "diplomacy"
+        "Lapid"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2067,7 +1941,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Spain",
       "tags": [
         "Spain election",
@@ -2089,8 +1963,8 @@
       "importance": 3,
       "region": "Switzerland",
       "tags": [
-        "arms exports",
-        "referendum"
+        "Swiss referendum",
+        "arms exports"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2098,7 +1972,7 @@
     {
       "id": "26957690f6d2",
       "organisation": "Euractiv",
-      "theme": "International energy markets",
+      "theme": "International geopolitics & geoeconomics",
       "title": "Berlin reckons US oil blockade is working in Iran",
       "link": "https://www.rapporteur.com/news/berlin-reckons-us-oil-blockade-is-working-in-iran/",
       "published": "2026-11-29T14:20:05+00:00",
@@ -2107,10 +1981,10 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Iran",
+      "region": "Global",
       "tags": [
-        "Iran oil",
-        "US blockade",
+        "Iran",
+        "oil blockade",
         "sanctions"
       ],
       "duplicate_of": null,
@@ -2131,7 +2005,7 @@
       "region": "Spain",
       "tags": [
         "Spain election",
-        "Sanchez"
+        "Sánchez"
       ],
       "duplicate_of": "ed8c09e82db5"
     },
@@ -2147,11 +2021,12 @@
       "source": "rss",
       "keep": true,
       "importance": 4,
-      "region": "Ukraine",
+      "region": "EU",
       "tags": [
         "Ukraine",
         "Russia",
-        "escalation"
+        "Merz",
+        "shipping strikes"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2167,7 +2042,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Spain",
       "tags": [
         "Spain election",
@@ -2189,9 +2064,9 @@
       "importance": 3,
       "region": "EU",
       "tags": [
-        "AI policy",
+        "AI",
         "robotics",
-        "Commission"
+        "Snabe"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2207,7 +2082,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "EU",
       "tags": [
         "DSA",
@@ -2228,18 +2103,19 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "Spain",
       "tags": [
-        "Spain election",
-        "PSOE"
+        "Sánchez",
+        "PSOE",
+        "resignation"
       ],
       "duplicate_of": "ed8c09e82db5"
     },
     {
       "id": "4714e83507f0",
       "organisation": "Politico Europe",
-      "theme": "International political events",
+      "theme": "European Union",
       "title": "Revealed: Burnham heading for his biggest battle of 2027",
       "link": "https://www.politico.eu/podcast/politics-at-sam-and-annes/revealed-burnham-heading-for-his-biggest-battle-of-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published": "2026-11-30T08:25:22+00:00",
@@ -2265,33 +2141,32 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Spain",
       "tags": [
         "Spain election",
-        "sponsored"
+        "sponsored analysis"
       ],
       "duplicate_of": "ed8c09e82db5"
     },
     {
       "id": "b49d34ef92f6",
       "organisation": "Politico Europe",
-      "theme": "Dutch & DACH finance",
+      "theme": "European Union",
       "title": "SONDAGE EXCLUSIF 2027. Lisnard plus fort que Philippe",
       "link": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "published": "2026-11-30T04:40:08+00:00",
       "summary": "Dans un sondage de Cluster 17 pour POLITICO, le maire de Cannes David Lisnard confirme sa percée automnale et semble mordre sur l'électorat RN.",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "France",
       "tags": [
-        "French politics",
-        "2027 election poll"
+        "French polls",
+        "2027 election"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "bfd8271e1c3e",
@@ -2308,7 +2183,7 @@
       "region": "EU",
       "tags": [
         "rare diseases",
-        "health policy"
+        "policy"
       ],
       "duplicate_of": null
     },
@@ -2323,13 +2198,13 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
-      "region": "Germany",
+      "importance": 3,
+      "region": "Global",
       "tags": [
         "Merz",
         "Pope",
         "AI",
-        "sponsored"
+        "war"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2337,7 +2212,7 @@
     {
       "id": "bf2b7425eb36",
       "organisation": "EUobserver",
-      "theme": "European geopolitics & security",
+      "theme": "International conflict & wars",
       "title": "Ukrainian drones hit 2m targets in less than a year, as Russians deploy 10,000 FPV drones a day (Ukraine Battlefield update, Day 1,740)",
       "link": "https://euobserver.com/252494/ukrainian-drones-hit-2m-targets-in-less-than-a-year-as-russians-deploy-10000-fpv-drones-a-day-ukraine-battlefield-update-day-1740/",
       "published": "2026-11-30T14:21:44+00:00",
@@ -2371,7 +2246,7 @@
       "tags": [
         "pesticides",
         "Omnibus",
-        "Parliament vote"
+        "lobbying"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2388,7 +2263,7 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Europe",
+      "region": "EU",
       "tags": [
         "Russia",
         "escalation",
@@ -2400,26 +2275,27 @@
     {
       "id": "b4ced2806e48",
       "organisation": "EUobserver",
-      "theme": "International political events",
+      "theme": "European Union",
       "title": "Listen: Is human trafficking increasing in Europe?",
       "link": "https://euobserver.com/252430/listen-is-human-trafficking-increasing-in-europe/",
       "published": "2026-11-30T09:53:57+00:00",
       "summary": "A criminal network suspected of trafficking women for sexual exploitation across nine European countries was targeted in two coordinated law enforcement actions on the 5 and 19 November 2026. More than seventy victims and fifty suspects have been identified by the investigators as part of this network suspected of having generated several million euros.",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "EU",
       "tags": [
         "human trafficking",
         "law enforcement"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "e74283b9797d",
       "organisation": "EUobserver",
-      "theme": "International geopolitics & geoeconomics",
+      "theme": "International political events",
       "title": "China and Hong Kong are using Interpol’s red notices for political ends",
       "link": "https://euobserver.com/252404/china-and-hong-kong-are-using-interpols-red-notices-for-political-ends/",
       "published": "2026-11-30T09:39:09+00:00",
@@ -2431,7 +2307,7 @@
       "region": "China",
       "tags": [
         "Interpol",
-        "China",
+        "red notices",
         "human rights"
       ],
       "duplicate_of": null,
@@ -2451,9 +2327,9 @@
       "importance": 3,
       "region": "EU",
       "tags": [
+        "weekly agenda",
         "US tariffs",
-        "EU budget",
-        "Lagarde"
+        "EU budget"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2469,12 +2345,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Spain",
       "tags": [
-        "Spain election",
+        "Spain",
         "Vox",
-        "analysis"
+        "PP"
       ],
       "duplicate_of": "ed8c09e82db5"
     },
@@ -2492,9 +2368,9 @@
       "importance": 3,
       "region": "Slovakia",
       "tags": [
+        "Fico",
         "Ukraine funding",
-        "MFF",
-        "Fico"
+        "MFF"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2511,9 +2387,9 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Romania",
+      "region": "EU",
       "tags": [
-        "event logistics"
+        "event"
       ],
       "duplicate_of": null
     },
@@ -2531,7 +2407,7 @@
       "importance": 1,
       "region": "EU",
       "tags": [
-        "event logistics",
+        "event",
         "conference"
       ],
       "duplicate_of": null
@@ -2548,10 +2424,11 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "China",
+      "region": "EU",
       "tags": [
-        "event logistics",
-        "China-Russia"
+        "event",
+        "China",
+        "Russia"
       ],
       "duplicate_of": null
     },
@@ -2589,7 +2466,7 @@
       "importance": 1,
       "region": "UK",
       "tags": [
-        "client case study"
+        "case study"
       ],
       "duplicate_of": null
     },
@@ -2664,7 +2541,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "US",
       "tags": [
         "crypto",
@@ -2689,8 +2566,7 @@
       "region": "US",
       "tags": [
         "US tech stocks",
-        "AI trade",
-        "markets"
+        "AI trade"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2728,7 +2604,7 @@
       "importance": 1,
       "region": "UK",
       "tags": [
-        "event logistics",
+        "event",
         "Q&A"
       ],
       "duplicate_of": null
@@ -2736,7 +2612,7 @@
     {
       "id": "9b24382ee4ba",
       "organisation": "Financial Times",
-      "theme": "Dutch & DACH finance",
+      "theme": "International political events",
       "title": "Spain’s coalition talks to hinge on far-right immigration demands",
       "link": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
       "published": "2026-11-30T14:10:57+00:00",
@@ -2764,7 +2640,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "Argentina",
       "tags": [
         "LNG",
@@ -2785,12 +2661,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "Iran",
       "tags": [
-        "Iran rial",
-        "US blockade",
-        "currency"
+        "Iran",
+        "rial",
+        "sanctions"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2809,9 +2685,8 @@
       "importance": 3,
       "region": "India",
       "tags": [
-        "India GDP",
-        "growth",
-        "Iran war"
+        "India growth",
+        "GDP"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2819,21 +2694,22 @@
     {
       "id": "42c32fab20cf",
       "organisation": "Financial Times",
-      "theme": "International business",
+      "theme": "Dutch & DACH finance",
       "title": "Shares in Bovis Homes owner plunge as housebuilder races to raise cash",
       "link": "https://www.ft.com/content/665f3045-1136-404e-84db-d09370345cce?syn-25a6b1a6=1",
       "published": "2026-11-30T12:44:42+00:00",
       "summary": "Embattled company plans to raise funds to reduce debt and fund operations as UK house market stagnates",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "UK",
       "tags": [
-        "housebuilder",
-        "company news"
+        "Bovis Homes",
+        "housebuilder"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "0bf0e99fc32b",
@@ -2849,9 +2725,8 @@
       "importance": 2,
       "region": "US",
       "tags": [
-        "Fed",
-        "forward guidance",
-        "opinion"
+        "Federal Reserve",
+        "forward guidance"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2870,9 +2745,8 @@
       "importance": 2,
       "region": "UK",
       "tags": [
-        "UK defence",
         "Ajax",
-        "procurement"
+        "defence procurement"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2892,7 +2766,7 @@
       "region": "US",
       "tags": [
         "US tariffs",
-        "trade war"
+        "trade"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2912,7 +2786,9 @@
       "region": "EU",
       "tags": [
         "far right",
-        "Europe",
+        "Vox",
+        "AfD",
+        "RN",
         "economics"
       ],
       "duplicate_of": null,
@@ -2921,7 +2797,7 @@
     {
       "id": "949fac9898b8",
       "organisation": "Financial Times",
-      "theme": "International political events",
+      "theme": "International business",
       "title": "Adriana Mater, English National Opera — a tough-minded portrayal of war and sexual violence",
       "link": "https://www.ft.com/content/e732cc28-2796-453f-886b-6cceca85503d?syn-25a6b1a6=1",
       "published": "2026-11-30T12:30:04+00:00",
@@ -2932,14 +2808,15 @@
       "importance": 1,
       "region": "UK",
       "tags": [
-        "opera review"
+        "opera",
+        "culture"
       ],
       "duplicate_of": null
     },
     {
       "id": "116172f8bf8d",
       "organisation": "Financial Times",
-      "theme": "International political events",
+      "theme": "International business",
       "title": "My Fair Lady is the triumph of Alan Cumming’s inaugural Pitlochry season",
       "link": "https://www.ft.com/content/3d1ec408-3ce2-43bd-8bc0-1b43df580501",
       "published": "2026-11-30T12:30:04+00:00",
@@ -2950,14 +2827,15 @@
       "importance": 1,
       "region": "UK",
       "tags": [
-        "theatre review"
+        "theatre",
+        "culture"
       ],
       "duplicate_of": null
     },
     {
       "id": "bad0cf789781",
       "organisation": "Financial Times",
-      "theme": "International political events",
+      "theme": "International business",
       "title": "Sindarov takes a 3-2 lead in game five as Gukesh blunders in Geneva",
       "link": "https://www.ft.com/content/4a1739e6-5025-4d60-9aae-dd29a87e1548?syn-25a6b1a6=1",
       "published": "2026-11-30T12:17:23+00:00",
@@ -2983,12 +2861,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Asia",
       "tags": [
-        "air pollution",
         "Indonesia",
-        "public health"
+        "air pollution",
+        "fires"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -2996,7 +2874,7 @@
     {
       "id": "aa6eebf4b6f7",
       "organisation": "Financial Times",
-      "theme": "International geopolitics & geoeconomics",
+      "theme": "International financial systems",
       "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
       "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
       "published": "2026-11-30T12:14:14+00:00",
@@ -3007,8 +2885,9 @@
       "importance": 4,
       "region": "UK",
       "tags": [
-        "sanctions",
         "Iran",
+        "sanctions",
+        "Bank Sepah",
         "banking"
       ],
       "duplicate_of": null,
@@ -3017,7 +2896,7 @@
     {
       "id": "84f4afb392af",
       "organisation": "Financial Times",
-      "theme": "International political events",
+      "theme": "International business",
       "title": "Epic: The Many Lives of Pelé — the man behind the myth",
       "link": "https://www.ft.com/content/77d57455-1328-4c83-a3e9-5f0d5d3a12d6?syn-25a6b1a6=1",
       "published": "2026-11-30T12:00:04+00:00",
@@ -3028,14 +2907,15 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "book review"
+        "book review",
+        "football"
       ],
       "duplicate_of": null
     },
     {
       "id": "3eb2385056db",
       "organisation": "Financial Times",
-      "theme": "International conflict & wars",
+      "theme": "International financial systems",
       "title": "Kyiv plans insurance fund as Ukraine deemed ‘not insurable’",
       "link": "https://www.ft.com/content/01ede88a-966f-4f24-8504-8de8f7e30cb6?syn-25a6b1a6=1",
       "published": "2026-11-30T11:28:10+00:00",
@@ -3048,6 +2928,7 @@
       "tags": [
         "insurance",
         "reconstruction",
+        "Ukraine",
         "investment"
       ],
       "duplicate_of": null,
@@ -3064,13 +2945,14 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 4,
+      "importance": 3,
       "region": "Spain",
       "tags": [
-        "election",
         "Spain",
-        "politics",
-        "markets"
+        "election",
+        "Sánchez",
+        "markets",
+        "US tax"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3127,7 +3009,7 @@
       "tags": [
         "SpaceX",
         "Texas",
-        "regulation",
+        "permits",
         "politics"
       ],
       "duplicate_of": null,
@@ -3145,7 +3027,7 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Egypt",
+      "region": "Africa",
       "tags": [
         "training",
         "AfCFTA"
@@ -3166,8 +3048,8 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "training",
-        "climate and trade"
+        "training course",
+        "climate trade"
       ],
       "duplicate_of": null
     },
@@ -3185,8 +3067,8 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "training",
-        "climate and trade"
+        "training course",
+        "climate trade"
       ],
       "duplicate_of": "bd36c8a41d36"
     },
@@ -3204,7 +3086,7 @@
       "importance": 1,
       "region": "Myanmar",
       "tags": [
-        "training"
+        "training course"
       ],
       "duplicate_of": null
     },
@@ -3222,7 +3104,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "training"
+        "training course"
       ],
       "duplicate_of": null
     },
@@ -3261,7 +3143,7 @@
       "tags": [
         "clean energy",
         "supply chains",
-        "trade"
+        "trade policy"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3280,7 +3162,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "tool overview"
+        "BIS"
       ],
       "duplicate_of": null
     },
@@ -3320,7 +3202,8 @@
       "region": "EU",
       "tags": [
         "global south",
-        "EU relations"
+        "EU relations",
+        "event report"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3339,9 +3222,10 @@
       "importance": 2,
       "region": "Global",
       "tags": [
+        "newsletter",
         "Starlink",
         "Iran",
-        "newsletter"
+        "AI"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3360,7 +3244,8 @@
       "importance": 2,
       "region": "Switzerland",
       "tags": [
-        "physical AI",
+        "AI",
+        "robotics",
         "startup",
         "Zurich"
       ],
@@ -3381,7 +3266,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "book promotion"
+        "book excerpt"
       ],
       "duplicate_of": null
     },
@@ -3397,9 +3282,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3415,9 +3301,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3433,9 +3320,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3451,9 +3339,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3469,9 +3358,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3487,9 +3377,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3505,9 +3396,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3523,9 +3415,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3541,9 +3434,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3559,16 +3453,17 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
     {
       "id": "5f72cf0530b2",
       "organisation": "Wired",
-      "theme": "International business",
+      "theme": "International technology & AI",
       "title": "Trump Media Is in a World of Trouble",
       "link": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
       "published": "2026-11-30T11:00:00+00:00",
@@ -3581,7 +3476,8 @@
       "tags": [
         "Trump Media",
         "debt",
-        "investigations"
+        "investigations",
+        "markets"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3598,9 +3494,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3616,7 +3513,7 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
         "how-to"
       ],
@@ -3634,9 +3531,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3652,9 +3550,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3670,9 +3569,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3688,9 +3588,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3706,9 +3607,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3724,9 +3626,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3742,9 +3645,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3763,7 +3667,8 @@
       "region": "Global",
       "tags": [
         "encryption",
-        "AI privacy"
+        "AI privacy",
+        "LLM"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -3779,11 +3684,11 @@
       "type": "article",
       "source": "rss",
       "keep": false,
-      "importance": 2,
+      "importance": 1,
       "region": "US",
       "tags": [
-        "AI addiction",
-        "culture"
+        "feature",
+        "AI addiction"
       ],
       "duplicate_of": null
     },
@@ -3799,9 +3704,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3817,9 +3723,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3835,9 +3742,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
-        "shopping deals"
+        "deals",
+        "shopping"
       ],
       "duplicate_of": null
     },
@@ -3930,7 +3838,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "consumer review"
+        "consumer product"
       ],
       "duplicate_of": null
     },
@@ -3950,7 +3858,7 @@
       "tags": [
         "OpenAI",
         "Apple",
-        "AI competition"
+        "competition"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4012,7 +3920,7 @@
     {
       "id": "5061806588bf",
       "organisation": "The Verge",
-      "theme": "International technology & AI",
+      "theme": "International technology updates",
       "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
       "published": "2026-11-30T15:03:11+00:00",
@@ -4021,11 +3929,12 @@
       "source": "rss",
       "keep": true,
       "importance": 4,
-      "region": "US",
+      "region": "Global",
       "tags": [
         "Nvidia",
         "export controls",
-        "AI chips"
+        "AI chips",
+        "compliance"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4042,7 +3951,7 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "US",
+      "region": "Global",
       "tags": [
         "interview"
       ],
@@ -4069,7 +3978,7 @@
     {
       "id": "cf14fd61848d",
       "organisation": "The Verge",
-      "theme": "International technology & AI",
+      "theme": "International technology updates",
       "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
       "link": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
       "published": "2026-11-30T14:36:43+00:00",
@@ -4082,7 +3991,8 @@
       "tags": [
         "Nvidia",
         "Congress",
-        "governance"
+        "governance",
+        "AI chips"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4119,7 +4029,7 @@
       "importance": 1,
       "region": "US",
       "tags": [
-        "consumer products"
+        "consumer product"
       ],
       "duplicate_of": null
     },
@@ -4173,7 +4083,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "consumer products"
+        "consumer product"
       ],
       "duplicate_of": null
     },
@@ -4189,7 +4099,7 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "US-China",
+      "region": "US",
       "tags": [
         "US-China tensions",
         "Silicon Valley"
@@ -4231,7 +4141,7 @@
       "tags": [
         "startup",
         "AI",
-        "space"
+        "infrastructure monitoring"
       ],
       "duplicate_of": null
     },
@@ -4246,11 +4156,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "US",
       "tags": [
-        "funding",
-        "semiconductors"
+        "startup",
+        "semiconductors",
+        "funding"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4265,18 +4176,20 @@
       "summary": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "Global",
       "tags": [
-        "platform policy"
+        "Google",
+        "account security"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "d65e012765b4",
       "organisation": "TechCrunch",
-      "theme": "International technology & AI",
+      "theme": "International technology updates",
       "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
       "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
       "published": "2026-11-30T13:47:50+00:00",
@@ -4287,8 +4200,9 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "AWS",
-        "AI productivity"
+        "Amazon",
+        "AI productivity",
+        "competition"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4309,6 +4223,7 @@
       "tags": [
         "India",
         "space",
+        "startup",
         "funding"
       ],
       "duplicate_of": null,
@@ -4325,7 +4240,7 @@
       "type": "article",
       "source": "rss",
       "keep": false,
-      "importance": 1,
+      "importance": 2,
       "region": "Global",
       "tags": [
         "wearables"
@@ -4344,7 +4259,7 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Global",
+      "region": "US",
       "tags": [
         "privacy"
       ],
@@ -4379,12 +4294,14 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
-      "region": "Iran-US",
+      "importance": 4,
+      "region": "Iran",
       "tags": [
         "Starlink",
         "Iran",
-        "sanctions"
+        "US",
+        "military",
+        "tech geopolitics"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4404,7 +4321,8 @@
       "region": "US",
       "tags": [
         "crypto",
-        "Trump-linked"
+        "Trump",
+        "WLFI"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4439,7 +4357,7 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Global",
+      "region": "US",
       "tags": [
         "consumer review"
       ],
@@ -4460,7 +4378,7 @@
       "region": "US",
       "tags": [
         "autonomous vehicles",
-        "AI mobility"
+        "mobility"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4479,9 +4397,9 @@
       "importance": 2,
       "region": "India",
       "tags": [
-        "India",
-        "startups",
-        "AI"
+        "startup",
+        "AI",
+        "funding collapse"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4500,14 +4418,14 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "gift guide"
+        "gifts"
       ],
       "duplicate_of": null
     },
     {
       "id": "526952626701",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought",
       "link": "https://tech.eu/2026/11/30/invest-in-women-taskforce-raises-ps140m-in-new-funding-amid-investment-drought-in-uk-women-founded-startups/",
       "published": "2026-11-30T13:55:00+00:00",
@@ -4520,7 +4438,7 @@
       "tags": [
         "venture funding",
         "gender gap",
-        "UK government"
+        "government"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4528,7 +4446,7 @@
     {
       "id": "5504f3ae27d3",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "Denmark’s EIFO commits €34.2M to help deeptech startups bridge the lab-to-market gap",
       "link": "https://tech.eu/2026/11/30/denmarks-eifo-commits-eur342m-to-help-deeptech-startups-bridge-the-lab-to-market-gap/",
       "published": "2026-11-30T13:49:36+00:00",
@@ -4539,8 +4457,8 @@
       "importance": 2,
       "region": "Denmark",
       "tags": [
-        "deeptech",
-        "state investment"
+        "state investment",
+        "deeptech"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4559,30 +4477,27 @@
       "importance": 1,
       "region": "Finland",
       "tags": [
-        "sponsored",
-        "cloud"
+        "company feature"
       ],
       "duplicate_of": null
     },
     {
       "id": "82ce09f85b3a",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
       "link": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
       "published": "2026-11-30T10:25:00+00:00",
       "summary": "Italian construction technology startup Now Vision has raised €2million in a pre-seed funding round led by Techshop Capital, with participationfrom CDP Venture Capital through CrossConnect, its infrat...",
       "type": "article",
       "source": "rss",
-      "keep": true,
-      "importance": 2,
+      "keep": false,
+      "importance": 1,
       "region": "Italy",
       "tags": [
-        "startup funding",
-        "construction tech"
+        "startup funding"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "f1b0a8b7efe9",
@@ -4608,27 +4523,25 @@
     {
       "id": "d3954d05bbbc",
       "organisation": "Tech.eu",
-      "theme": "Dutch & DACH finance",
+      "theme": "International technology updates",
       "title": "Ex-Adyen staffers get €1.5 Million for payment infrastructure startup",
       "link": "https://tech.eu/2026/11/30/ex-adyen-staffers-get-eur15-million-for-payment-infrastructure-startup/",
       "published": "2026-11-30T10:18:00+00:00",
       "summary": "A Dutch infrastructure fintech founded by former Adyen staffers has raised €1.5 million in a pre-seed round.Briqs is a type of embedded lending fintech, helping payment companies offer financing to me...",
       "type": "article",
       "source": "rss",
-      "keep": true,
-      "importance": 2,
+      "keep": false,
+      "importance": 1,
       "region": "Netherlands",
       "tags": [
-        "fintech",
         "startup funding"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "8f5a2df58a13",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "BugBiome raises £2.5M to advance microbial crop protection solutions",
       "link": "https://tech.eu/2026/11/30/bugbiome-raises-ps25m-to-advance-microbial-crop-protection-solutions/",
       "published": "2026-11-30T10:00:00+00:00",
@@ -4639,14 +4552,14 @@
       "importance": 1,
       "region": "UK",
       "tags": [
-        "agritech funding"
+        "startup funding"
       ],
       "duplicate_of": null
     },
     {
       "id": "734877c6e107",
       "organisation": "Tech.eu",
-      "theme": "International technology & AI",
+      "theme": "International technology updates",
       "title": "Riverlane secures $140M Series D to scale its quantum error correction technology",
       "link": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/",
       "published": "2026-11-30T09:00:00+00:00",
@@ -4666,47 +4579,44 @@
     {
       "id": "b66d48a6ff71",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "EIFO backs Granite with €1.5M to build a more resilient European AI infrastructure",
       "link": "https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/",
       "published": "2026-11-30T08:53:21+00:00",
       "summary": "Danish technology companyGranite has secured a €1.5 million growth loan from the Export and InvestmentFund of Denmark (EIFO) to support the development and European rollout of itsdistributed AI infras...",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "Denmark",
       "tags": [
         "AI infrastructure",
-        "EIFO"
+        "state investment"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "c26b0619074d",
       "organisation": "Tech.eu",
-      "theme": "European business world",
+      "theme": "International technology updates",
       "title": "European tech weekly recap: Over €559M invested across 60+ deals",
       "link": "https://tech.eu/2026/11/30/european-tech-weekly-recap-over-eur559m-invested-across-60-deals/",
       "published": "2026-11-30T08:30:00+00:00",
       "summary": "Last week, we tracked more than 60 tech funding deals worth over €559 million and over 5 exits, M&A transactions, rumours, and related news stories across Europe.📊 The top three industries that ra...",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "Europe",
       "tags": [
-        "VC weekly",
-        "deal flow"
+        "funding roundup"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "b5b9f4583c4f",
       "organisation": "Stratechery",
-      "theme": "International technology & AI",
+      "theme": "International technology updates",
       "title": "Agentic Commerce and Cart Construction",
       "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
       "published": "2026-11-30T11:00:00+00:00",
@@ -4718,7 +4628,8 @@
       "region": "Global",
       "tags": [
         "agentic commerce",
-        "Meta"
+        "Meta",
+        "analysis"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4751,14 +4662,15 @@
       "summary": "Read the full article here The post Lipsky quoted in Reuters on the limitations of Trump’s personalized diplomacy at 3-way summit appeared first on Atlantic Council .",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "US",
       "tags": [
         "Trump diplomacy",
         "commentary"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "99fe15ebdac2",
@@ -4797,7 +4709,7 @@
       "tags": [
         "defence exports",
         "Ukraine",
-        "wartime economy"
+        "wartime"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -4835,7 +4747,7 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Global",
+      "region": "Russia",
       "tags": [
         "Russia",
         "hostages",
@@ -4920,11 +4832,12 @@
       "region": "Global",
       "tags": [
         "COP31",
-        "climate diplomacy",
-        "coalitions"
+        "climate diplomacy"
       ],
       "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_ids": [
+        "079aa30b9dca"
+      ]
     },
     {
       "id": "3c00a898fe15",
@@ -4971,7 +4884,7 @@
     {
       "id": "47976516791d",
       "organisation": "The Diplomat",
-      "theme": "International political events",
+      "theme": "International geopolitics & geoeconomics",
       "title": "What Indonesia’s Choice of ASEAN Secretary-General Will Signal",
       "link": "https://thediplomat.com/2026/11/what-indonesias-choice-of-asean-secretary-general-will-signal/",
       "published": "2026-11-30T01:22:00+00:00",
@@ -4984,7 +4897,7 @@
       "tags": [
         "ASEAN",
         "Indonesia",
-        "regional organisation"
+        "Asia"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5013,7 +4926,7 @@
     {
       "id": "d52cad78cd50",
       "organisation": "ICRC",
-      "theme": "UN & global governance",
+      "theme": "International conflict & wars",
       "title": "ICRC working paper on recommendations for the First Review Conference of the Treaty on the Prohibition of Nuclear Weapons",
       "link": "https://www.icrc.org/en/article/icrc-working-paper-recommendations-first-review-conference-treaty-prohibition-nuclear",
       "published": null,
@@ -5026,7 +4939,7 @@
       "tags": [
         "nuclear weapons",
         "TPNW",
-        "ICRC"
+        "disarmament"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
@@ -5045,10 +4958,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Asia",
+      "region": "China",
       "tags": [
         "IHL",
-        "symposium"
+        "academic"
       ],
       "duplicate_of": null
     },
@@ -5064,9 +4977,8 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Africa",
+      "region": "Nigeria",
       "tags": [
-        "Nigeria",
         "health campaign"
       ],
       "duplicate_of": null
@@ -5081,14 +4993,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
-      "region": "Asia",
+      "region": "Bangladesh",
       "tags": [
-        "Bangladesh",
-        "humanitarian"
+        "humanitarian",
+        "family tracing"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "dea37796c1de",
@@ -5102,10 +5015,9 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Asia",
+      "region": "Bangladesh",
       "tags": [
-        "moot court",
-        "IHL"
+        "moot court"
       ],
       "duplicate_of": null
     },
@@ -5121,7 +5033,7 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Middle East",
+      "region": "Yemen",
       "tags": [
         "Yemen",
         "humanitarian"
@@ -5141,10 +5053,9 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Middle East",
+      "region": "Egypt",
       "tags": [
-        "IHL",
-        "course"
+        "training course"
       ],
       "duplicate_of": null
     },
@@ -5163,7 +5074,6 @@
       "region": "Global",
       "tags": [
         "IHL",
-        "wounded",
         "analysis"
       ],
       "duplicate_of": null,
@@ -5184,8 +5094,8 @@
       "region": "Global",
       "tags": [
         "autonomous weapons",
-        "ICRC",
-        "human control"
+        "IHL",
+        "ICRC"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5200,14 +5110,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
-      "region": "Middle East",
+      "region": "Gaza",
       "tags": [
         "Gaza",
         "humanitarian"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "ebfbdfd63b0a",
@@ -5220,19 +5131,14 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 4,
+      "importance": 3,
       "region": "Global",
       "tags": [
         "autonomous weapons",
-        "regulation",
-        "CCW"
+        "regulation"
       ],
       "duplicate_of": null,
-      "duplicate_ids": [
-        "019554cd082c",
-        "98c553f6b3e8",
-        "42d4afbbb38b"
-      ]
+      "duplicate_ids": []
     },
     {
       "id": "0bdc9e1a5a0b",
@@ -5248,9 +5154,8 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "explosive remnants",
-        "CCW",
-        "statement"
+        "explosive remnants of war",
+        "CCW"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5270,8 +5175,7 @@
       "region": "Global",
       "tags": [
         "landmines",
-        "CCW",
-        "statement"
+        "CCW"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5286,14 +5190,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 1,
-      "region": "Africa",
+      "region": "Mali",
       "tags": [
-        "Mali",
-        "migration"
+        "migration",
+        "humanitarian"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "019554cd082c",
@@ -5306,14 +5211,14 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "Global",
       "tags": [
         "autonomous weapons",
         "CCW",
-        "human control"
+        "review conference"
       ],
-      "duplicate_of": "ebfbdfd63b0a"
+      "duplicate_of": "42d4afbbb38b"
     },
     {
       "id": "00e7144c224f",
@@ -5325,14 +5230,16 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
-      "region": "Africa",
+      "region": "Ethiopia",
       "tags": [
         "Ethiopia",
+        "Oromia",
         "humanitarian"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "441878a240dd",
@@ -5346,11 +5253,10 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Africa",
+      "region": "DR Congo",
       "tags": [
         "Ebola",
-        "DRC",
-        "health"
+        "outbreak"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5367,10 +5273,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Middle East",
+      "region": "Kuwait",
       "tags": [
-        "Kuwait",
-        "dialogue"
+        "dialogue",
+        "ICRC"
       ],
       "duplicate_of": null
     },
@@ -5386,11 +5292,11 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Africa",
+      "region": "Somalia",
       "tags": [
         "Somalia",
         "El Niño",
-        "fighting"
+        "humanitarian"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5411,9 +5317,9 @@
       "tags": [
         "CCW",
         "autonomous weapons",
-        "views"
+        "review conference"
       ],
-      "duplicate_of": "ebfbdfd63b0a"
+      "duplicate_of": "019554cd082c"
     },
     {
       "id": "0b5609c761e9",
@@ -5427,10 +5333,9 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Africa",
+      "region": "Zimbabwe",
       "tags": [
-        "moot court",
-        "IHL"
+        "moot court"
       ],
       "duplicate_of": null
     },
@@ -5446,7 +5351,7 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Middle East",
+      "region": "Yemen",
       "tags": [
         "Yemen",
         "detainees"
@@ -5469,10 +5374,13 @@
       "region": "Global",
       "tags": [
         "autonomous weapons",
-        "ICRC",
-        "CCW"
+        "CCW",
+        "ICRC"
       ],
-      "duplicate_of": "ebfbdfd63b0a"
+      "duplicate_of": null,
+      "duplicate_ids": [
+        "019554cd082c"
+      ]
     },
     {
       "id": "1dec85a01a1e",
@@ -5484,14 +5392,16 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "Africa",
       "tags": [
         "African Union",
-        "ICRC"
+        "ICRC",
+        "cooperation"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "a08ba7564434",
@@ -5505,9 +5415,9 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Asia",
+      "region": "Australia",
       "tags": [
-        "naval law",
+        "naval",
         "training"
       ],
       "duplicate_of": null
@@ -5524,17 +5434,16 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Middle East",
+      "region": "Oman",
       "tags": [
-        "moot court",
-        "IHL"
+        "moot court"
       ],
       "duplicate_of": null
     },
     {
       "id": "5410307414fc",
       "organisation": "ICRC",
-      "theme": "Climate change & resilience",
+      "theme": "International conflict & wars",
       "title": "Protecting the natural environment in armed conflict",
       "link": "https://www.icrc.org/en/article/protecting-natural-environment-armed-conflict",
       "published": null,
@@ -5546,8 +5455,7 @@
       "region": "Global",
       "tags": [
         "environment",
-        "armed conflict",
-        "guidance"
+        "IHL guidance"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5564,11 +5472,12 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Europe",
+      "region": "Russia",
       "tags": [
         "Russia",
         "Belarus",
-        "ICRC figures"
+        "ICRC",
+        "facts and figures"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5583,14 +5492,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "Global",
       "tags": [
         "IHL",
         "states"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "b1e43f035736",
@@ -5602,14 +5512,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 1,
-      "region": "Asia",
+      "region": "Afghanistan",
       "tags": [
         "Afghanistan",
         "women"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "f8eb1c238e8a",
@@ -5625,8 +5536,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "trade fair",
-        "IHL"
+        "defence expo"
       ],
       "duplicate_of": null
     },
@@ -5644,9 +5554,9 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "cyberspace",
         "digital emblem",
-        "humanitarian"
+        "cyber",
+        "IHL"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5654,7 +5564,7 @@
     {
       "id": "7147de38f00e",
       "organisation": "ICRC",
-      "theme": "International conflict & wars",
+      "theme": "Climate change & resilience",
       "title": "Benin: Market gardeners adapt to climate hazards and insecurity by working together",
       "link": "https://www.icrc.org/en/article/benin-supporting-market-gardening-cooperatives-cope-climate-hazards-and-insecurity",
       "published": null,
@@ -5663,10 +5573,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Africa",
+      "region": "Benin",
       "tags": [
-        "Benin",
-        "agriculture"
+        "agriculture",
+        "local"
       ],
       "duplicate_of": null
     },
@@ -5688,8 +5598,7 @@
         "climate finance",
         "conflict"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": "b8015792a8ef"
     },
     {
       "id": "aeb9d97e6dea",
@@ -5720,14 +5629,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 1,
-      "region": "Middle East",
+      "region": "Yemen",
       "tags": [
         "Yemen",
         "medical supplies"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "3cf5e26f8274",
@@ -5740,11 +5650,12 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Global",
       "tags": [
         "nuclear weapons",
-        "UNGA First Committee"
+        "UN General Assembly",
+        "disarmament"
       ],
       "duplicate_of": "d52cad78cd50"
     },
@@ -5759,11 +5670,11 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
-      "region": "Africa",
+      "importance": 3,
+      "region": "Sudan",
       "tags": [
         "Sudan",
-        "aerial attacks",
+        "airstrikes",
         "civilians"
       ],
       "duplicate_of": null,
@@ -5779,14 +5690,16 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
-      "importance": 1,
-      "region": "Europe",
+      "keep": true,
+      "importance": 2,
+      "region": "Ukraine",
       "tags": [
         "prisoners of war",
-        "Ukraine"
+        "Ukraine",
+        "Russia"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "cc3d6c80583d",
@@ -5800,10 +5713,10 @@
       "source": "rss",
       "keep": false,
       "importance": 1,
-      "region": "Middle East",
+      "region": "Egypt",
       "tags": [
-        "Al-Azhar",
-        "IHL"
+        "IHL",
+        "academic dialogue"
       ],
       "duplicate_of": null
     },
@@ -5821,9 +5734,9 @@
       "importance": 4,
       "region": "Ethiopia",
       "tags": [
-        "humanitarian",
+        "Ethiopia",
         "Tigray",
-        "conflict"
+        "humanitarian"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
@@ -5840,15 +5753,14 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": true,
-      "importance": 2,
+      "keep": false,
+      "importance": 1,
       "region": "Ukraine",
       "tags": [
         "POW",
-        "humanitarian"
+        "families"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "a053799d60a5",
@@ -5864,6 +5776,7 @@
       "importance": 3,
       "region": "Yemen",
       "tags": [
+        "Yemen",
         "detainees",
         "release"
       ],
@@ -5911,22 +5824,21 @@
     {
       "id": "e6775f5b9a11",
       "organisation": "ICRC",
-      "theme": "Climate change & resilience",
+      "theme": "International conflict & wars",
       "title": "Nigeria: ICRC-supported health facilities see 18 per cent rise in malnutrition cases",
       "link": "https://www.icrc.org/en/news-release/nigeria-icrc-supported-health-facilities-see-rise-malnutrition-cases",
       "published": null,
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "Nigeria",
       "tags": [
-        "malnutrition",
-        "humanitarian"
+        "nutrition",
+        "health"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "db65de7d0a14",
@@ -5943,8 +5855,8 @@
       "region": "Global",
       "tags": [
         "universal jurisdiction",
-        "IHL",
-        "UN"
+        "UN",
+        "IHL"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -5959,15 +5871,14 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "Ukraine",
       "tags": [
         "Donetsk",
-        "conflict"
+        "feature"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "bfd1b459d7c2",
@@ -5983,8 +5894,8 @@
       "importance": 3,
       "region": "Global",
       "tags": [
-        "disarmament",
         "UN",
+        "disarmament",
         "First Committee"
       ],
       "duplicate_of": null,
@@ -6006,7 +5917,8 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "workshop"
+        "workshop",
+        "missing persons"
       ],
       "duplicate_of": null
     },
@@ -6021,16 +5933,15 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 2,
       "region": "Yemen",
       "tags": [
+        "Yemen",
         "health",
         "fighting"
       ],
       "duplicate_of": null,
-      "duplicate_ids": [
-        "9538b04cf05a"
-      ]
+      "duplicate_ids": []
     },
     {
       "id": "da72f6c75da4",
@@ -6046,7 +5957,8 @@
       "importance": 1,
       "region": "Nigeria",
       "tags": [
-        "feature story"
+        "nutrition",
+        "feature"
       ],
       "duplicate_of": null
     },
@@ -6064,6 +5976,7 @@
       "importance": 4,
       "region": "Middle East",
       "tags": [
+        "Middle East",
         "de-escalation",
         "civilians"
       ],
@@ -6102,9 +6015,9 @@
       "importance": 2,
       "region": "Somalia",
       "tags": [
+        "Somalia",
         "El Nino",
-        "hunger",
-        "floods"
+        "hunger"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6123,7 +6036,7 @@
       "importance": 1,
       "region": "Iran",
       "tags": [
-        "feature story"
+        "feature"
       ],
       "duplicate_of": null
     },
@@ -6142,7 +6055,8 @@
       "region": "Italy",
       "tags": [
         "IHL",
-        "Vatican"
+        "Vatican",
+        "diplomacy"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6150,7 +6064,7 @@
     {
       "id": "0c9dd2a0cfaa",
       "organisation": "ICRC",
-      "theme": "International political events",
+      "theme": "International conflict & wars",
       "title": "Venezuela: Frequently asked questions about our work on detention",
       "link": "https://www.icrc.org/en/article/venezuela-frequently-asked-questions-about-our-work-detention",
       "published": null,
@@ -6161,8 +6075,8 @@
       "importance": 2,
       "region": "Venezuela",
       "tags": [
-        "detention",
-        "FAQ"
+        "Venezuela",
+        "detention"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6181,7 +6095,7 @@
       "importance": 1,
       "region": "Ukraine",
       "tags": [
-        "feature story"
+        "feature"
       ],
       "duplicate_of": null
     },
@@ -6221,7 +6135,7 @@
       "region": "Global",
       "tags": [
         "AI",
-        "decision-support",
+        "decision support",
         "armed conflict"
       ],
       "duplicate_of": null,
@@ -6237,15 +6151,14 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": true,
+      "keep": false,
       "importance": 2,
       "region": "Gaza",
       "tags": [
-        "civilians",
-        "humanitarian"
+        "Gaza",
+        "feature"
       ],
-      "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_of": null
     },
     {
       "id": "5251de069ec9",
@@ -6262,7 +6175,7 @@
       "region": "Global",
       "tags": [
         "autonomous weapons",
-        "FAQ"
+        "AI"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6281,7 +6194,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "awareness"
+        "mental health"
       ],
       "duplicate_of": null
     },
@@ -6299,8 +6212,9 @@
       "importance": 2,
       "region": "Germany",
       "tags": [
+        "Germany",
         "IHL",
-        "diplomacy"
+        "visit"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6320,8 +6234,7 @@
       "region": "Global",
       "tags": [
         "UN",
-        "Sixth Committee",
-        "IHL"
+        "Sixth Committee"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6337,9 +6250,10 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 2,
+      "importance": 3,
       "region": "Israel",
       "tags": [
+        "Israel",
         "occupied territories",
         "civilians"
       ],
@@ -6356,14 +6270,15 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "Egypt",
       "tags": [
         "IHL",
         "regional meeting"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "77e93c31754c",
@@ -6399,8 +6314,8 @@
       "importance": 3,
       "region": "Global",
       "tags": [
-        "disarmament",
         "UN",
+        "disarmament",
         "First Committee"
       ],
       "duplicate_of": "bfd1b459d7c2"
@@ -6408,7 +6323,7 @@
     {
       "id": "9b374d707bdb",
       "organisation": "ICRC",
-      "theme": "European geopolitics & security",
+      "theme": "UN & global governance",
       "title": "ICRC-IFRC joint statement on the occasion of the International Day for the Total Elimination of Nuclear Weapons",
       "link": "https://www.icrc.org/en/statement/icrc-ifrc-joint-statement-occasion-international-day-total-elimination-nuclear-weapons",
       "published": null,
@@ -6439,8 +6354,9 @@
       "importance": 3,
       "region": "Ethiopia",
       "tags": [
-        "evacuation",
-        "Tigray"
+        "Ethiopia",
+        "Tigray",
+        "evacuation"
       ],
       "duplicate_of": "99150a00a968"
     },
@@ -6455,9 +6371,10 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 4,
       "region": "West Bank",
       "tags": [
+        "West Bank",
         "civilians",
         "protection"
       ],
@@ -6479,7 +6396,7 @@
       "region": "Nigeria",
       "tags": [
         "water",
-        "feature story"
+        "feature"
       ],
       "duplicate_of": null
     },
@@ -6522,8 +6439,7 @@
       ],
       "duplicate_of": null,
       "duplicate_ids": [
-        "70cbd21cea76",
-        "c3cae0947d01"
+        "70cbd21cea76"
       ]
     },
     {
@@ -6538,10 +6454,10 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Asia-Pacific",
+      "region": "Asia",
       "tags": [
         "IHL",
-        "regional meeting"
+        "Asia-Pacific"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6579,7 +6495,7 @@
       "importance": 1,
       "region": "Ethiopia",
       "tags": [
-        "feature story"
+        "feature"
       ],
       "duplicate_of": null
     },
@@ -6598,7 +6514,7 @@
       "region": "Colombia",
       "tags": [
         "earthquake",
-        "infrastructure"
+        "reconstruction"
       ],
       "duplicate_of": null
     },
@@ -6617,7 +6533,7 @@
       "region": "Global",
       "tags": [
         "civilians",
-        "protection"
+        "responsibility to protect"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6632,14 +6548,16 @@
       "summary": "",
       "type": "article",
       "source": "rss",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "China",
       "tags": [
+        "China",
         "PLA",
         "dialogue"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "fffef3fd34b9",
@@ -6655,8 +6573,8 @@
       "importance": 1,
       "region": "Jordan",
       "tags": [
-        "MHPSS",
-        "conference"
+        "event",
+        "MHPSS"
       ],
       "duplicate_of": null
     },
@@ -6674,9 +6592,9 @@
       "importance": 2,
       "region": "Africa",
       "tags": [
-        "water",
         "African Union",
-        "detention"
+        "water",
+        "IHL"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6695,15 +6613,16 @@
       "importance": 2,
       "region": "Yemen",
       "tags": [
-        "medical supplies",
-        "humanitarian"
+        "Yemen",
+        "medical supplies"
       ],
-      "duplicate_of": "3a4bfe197285"
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "d03ae99ac768",
       "organisation": "ICRC",
-      "theme": "European geopolitics & security",
+      "theme": "International conflict & wars",
       "title": "Beijing Xiangshan Forum: Upholding humanity amid evolving risks and challenges",
       "link": "https://www.icrc.org/en/statement/speech-13th-xiangshan-forum-icrc-vice-president",
       "published": null,
@@ -6738,7 +6657,8 @@
         "UN Security Council",
         "armed conflict"
       ],
-      "duplicate_of": "01ceab7c9350"
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "03ae925beeaf",
@@ -6754,8 +6674,7 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "cluster munitions",
-        "FAQ"
+        "cluster munitions"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6774,7 +6693,8 @@
       "importance": 2,
       "region": "Armenia",
       "tags": [
-        "operational highlights"
+        "Armenia",
+        "operations"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6810,7 +6730,7 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
+      "importance": 2,
       "region": "Global",
       "tags": [
         "humanitarian",
@@ -6872,8 +6792,8 @@
       "importance": 2,
       "region": "Middle East",
       "tags": [
-        "diplomacy",
-        "humanitarian"
+        "ICRC",
+        "diplomacy"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6892,8 +6812,8 @@
       "importance": 3,
       "region": "Lebanon",
       "tags": [
-        "humanitarian",
-        "conflict"
+        "humanitarian needs",
+        "Lebanon"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6930,10 +6850,10 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Israel/Palestine",
+      "region": "Israel/Occupied Territories",
       "tags": [
-        "detention",
-        "access"
+        "detention access",
+        "ICRC"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6952,8 +6872,8 @@
       "importance": 4,
       "region": "Middle East",
       "tags": [
-        "de-escalation",
-        "hostilities"
+        "escalation",
+        "de-escalation"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6970,9 +6890,10 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Israel/Palestine",
+      "region": "Israel/Occupied Territories",
       "tags": [
-        "humanitarian report"
+        "ICRC",
+        "report"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -6992,8 +6913,8 @@
       "region": "US/China/Middle East",
       "tags": [
         "AI",
-        "national security",
-        "military"
+        "military",
+        "national security"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7012,10 +6933,9 @@
       "importance": 3,
       "region": "US",
       "tags": [
-        "trade",
-        "industrial policy",
+        "Section 232",
         "robotics",
-        "Section 232"
+        "industrial policy"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7034,9 +6954,9 @@
       "importance": 3,
       "region": "EU",
       "tags": [
-        "platform work",
-        "labour",
-        "directive transposition"
+        "platform work directive",
+        "gig workers",
+        "labour"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7077,7 +6997,8 @@
       "region": "Gaza",
       "tags": [
         "Board of Peace",
-        "UNRWA"
+        "UNRWA",
+        "Gaza"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7096,7 +7017,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "library listing"
+        "publication listing"
       ],
       "duplicate_of": null
     },
@@ -7114,7 +7035,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "profile"
+        "staff profile"
       ],
       "duplicate_of": null
     },
@@ -7134,7 +7055,7 @@
       "tags": [
         "JETP",
         "energy transition",
-        "finance"
+        "South Africa"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7151,7 +7072,7 @@
       "source": "rss",
       "keep": true,
       "importance": 2,
-      "region": "Global",
+      "region": "Global/Türkiye",
       "tags": [
         "COP31",
         "disaster risk"
@@ -7175,8 +7096,7 @@
       "tags": [
         "DSA",
         "Meta",
-        "content moderation",
-        "enforcement"
+        "content moderation"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7213,7 +7133,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "research blog"
+        "product blog"
       ],
       "duplicate_of": null
     },
@@ -7246,11 +7166,11 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 2,
-      "region": "US",
+      "importance": 3,
+      "region": "US/Netherlands",
       "tags": [
         "markets",
-        "Democrats"
+        "US politics"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7258,7 +7178,7 @@
     {
       "id": "3b490b446013",
       "organisation": "Het Financieele Dagblad",
-      "theme": "Dutch & DACH finance",
+      "theme": "International geopolitics & geoeconomics",
       "title": "5 min leestijd • Analyse Na chaotische start krijgen heffingen VS meer vaste grond onder de voeten De Amerikaanse importheffingen worden juridisch steeds moeilijker aan te vechten. En met exportbeperkingen zetten de Verenigde Staten de verhoudingen met handelspartners nog meer op scherp.",
       "link": "https://fd.nl/economie/1620898/na-chaotische-start-krijgen-heffingen-vs-meer-vaste-grond-onder-de-voeten",
       "published": null,
@@ -7267,9 +7187,9 @@
       "source": "scraped",
       "keep": true,
       "importance": 4,
-      "region": "US",
+      "region": "US/EU",
       "tags": [
-        "tariffs",
+        "US tariffs",
         "export controls",
         "trade"
       ],
@@ -7308,8 +7228,8 @@
       "importance": 2,
       "region": "Germany",
       "tags": [
-        "markets",
-        "retail"
+        "retail",
+        "markets"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7335,7 +7255,7 @@
     {
       "id": "13db2654e19e",
       "organisation": "Euractiv",
-      "theme": "European geopolitics & security",
+      "theme": "European Union",
       "title": "EU urged to make armed forces AI-native by 2030",
       "link": "https://www.rapporteur.com/news/eu-urged-to-make-armed-forces-ai-native-by-2030/",
       "published": "2026-11-30T14:49:05+00:00",
@@ -7348,7 +7268,7 @@
       "tags": [
         "defence",
         "AI",
-        "recommendations"
+        "military"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7429,10 +7349,10 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Ukraine/NATO",
+      "region": "Ukraine/Europe",
       "tags": [
         "defence",
-        "interview",
+        "Ukraine",
         "military readiness"
       ],
       "duplicate_of": null,
@@ -7449,11 +7369,11 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 4,
+      "importance": 3,
       "region": "Spain",
       "tags": [
         "elections",
-        "far-right",
+        "far right",
         "Vox"
       ],
       "duplicate_of": null,
@@ -7489,13 +7409,15 @@
       "summary": "Date de début: Date de fin:",
       "type": "article",
       "source": "rss",
-      "keep": false,
-      "importance": 1,
+      "keep": true,
+      "importance": 2,
       "region": "EU",
       "tags": [
-        "event listing"
+        "European Council",
+        "briefing"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "192fba26c94a",
@@ -7561,14 +7483,15 @@
       "summary": "",
       "type": "article",
       "source": "scraped",
-      "keep": false,
+      "keep": true,
       "importance": 2,
       "region": "Global",
       "tags": [
         "AI",
-        "contracts"
+        "data governance"
       ],
-      "duplicate_of": null
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "08bb825ee81d",
@@ -7603,7 +7526,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "listicle"
+        "listing"
       ],
       "duplicate_of": null
     },
@@ -7695,7 +7618,7 @@
       "tags": [
         "cyber attack",
         "AI",
-        "public sector"
+        "UK government"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7703,7 +7626,7 @@
     {
       "id": "d60d511ef1be",
       "organisation": "OMFIF",
-      "theme": "European geopolitics & security",
+      "theme": "International financial systems",
       "title": "Europe is budgeting for defence backwards",
       "link": "https://www.omfif.org/2026/11/europe-is-budgeting-for-defence-backwards/",
       "published": "2026-11-30T15:10:24+00:00",
@@ -7711,11 +7634,11 @@
       "type": "article",
       "source": "rss",
       "keep": true,
-      "importance": 3,
-      "region": "Europe",
+      "importance": 2,
+      "region": "EU",
       "tags": [
-        "defence procurement",
-        "industry"
+        "defence spending",
+        "procurement"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7753,8 +7676,7 @@
       "region": "EU",
       "tags": [
         "MFF 2028-2034",
-        "budget",
-        "implementation"
+        "EU budget"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7770,10 +7692,10 @@
       "type": "article",
       "source": "scraped",
       "keep": false,
-      "importance": 2,
+      "importance": 1,
       "region": "Poland",
       "tags": [
-        "publication"
+        "publication listing"
       ],
       "duplicate_of": null
     },
@@ -7791,8 +7713,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "marketing",
-        "cyber monday"
+        "marketing"
       ],
       "duplicate_of": null
     },
@@ -7812,7 +7733,7 @@
       "tags": [
         "Apple",
         "AI",
-        "publishers",
+        "news publishers",
         "licensing"
       ],
       "duplicate_of": null,
@@ -7834,8 +7755,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "marketing",
-        "deals"
+        "marketing"
       ],
       "duplicate_of": null
     },
@@ -7859,7 +7779,9 @@
         "speed limit"
       ],
       "duplicate_of": null,
-      "duplicate_ids": []
+      "duplicate_ids": [
+        "f835f19ea21a"
+      ]
     },
     {
       "id": "b593ddf1cfde",
@@ -7875,8 +7797,7 @@
       "importance": 1,
       "region": "Global",
       "tags": [
-        "consumer app",
-        "music"
+        "consumer"
       ],
       "duplicate_of": null
     },
@@ -7896,7 +7817,7 @@
       "tags": [
         "Apple",
         "AI",
-        "publishers",
+        "news publishers",
         "licensing"
       ],
       "duplicate_of": "82110fbe1c34"
@@ -7913,12 +7834,11 @@
       "source": "rss",
       "keep": true,
       "importance": 3,
-      "region": "Europe, UK",
+      "region": "EU, UK",
       "tags": [
         "China shock",
-        "UK",
-        "EU trade",
-        "imports"
+        "Britain",
+        "EU trade"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7960,7 +7880,7 @@
       "tags": [
         "Russia",
         "war casualties",
-        "budget"
+        "military budget"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -7976,12 +7896,11 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 4,
+      "importance": 3,
       "region": "Yemen",
       "tags": [
         "humanitarian",
         "hunger",
-        "WFP",
         "access"
       ],
       "duplicate_of": null,
@@ -7990,7 +7909,7 @@
     {
       "id": "f19c81f61619",
       "organisation": "ReliefWeb (UN OCHA)",
-      "theme": "International political events",
+      "theme": "International conflict & wars",
       "title": "UNODC Global Report on Trafficking in Persons 2026",
       "link": "https://reliefweb.int/report/world/unodc-global-report-trafficking-persons-2026",
       "published": null,
@@ -8001,8 +7920,8 @@
       "importance": 3,
       "region": "Global",
       "tags": [
-        "trafficking",
         "UNODC",
+        "trafficking",
         "report"
       ],
       "duplicate_of": null,
@@ -8019,7 +7938,7 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 4,
+      "importance": 3,
       "region": "Sudan",
       "tags": [
         "displacement",
@@ -8044,8 +7963,8 @@
       "region": "Global",
       "tags": [
         "HIV",
-        "MSF",
-        "access"
+        "health access",
+        "MSF"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -8065,8 +7984,8 @@
       "region": "Somalia",
       "tags": [
         "floods",
-        "health",
-        "cholera"
+        "cholera",
+        "health"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -8074,7 +7993,7 @@
     {
       "id": "155ff801911b",
       "organisation": "ReliefWeb (UN OCHA)",
-      "theme": "International political events",
+      "theme": "International conflict & wars",
       "title": "One girl marries every three seconds as progress against child marriage stalls",
       "link": "https://reliefweb.int/report/world/one-girl-married-every-three-seconds-world-falls-behind-promise-end-child-marriage",
       "published": null,
@@ -8086,7 +8005,7 @@
       "region": "Global",
       "tags": [
         "child marriage",
-        "human rights"
+        "social"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -8102,7 +8021,7 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 3,
+      "importance": 2,
       "region": "Gaza",
       "tags": [
         "humanitarian",
@@ -8149,8 +8068,7 @@
       "tags": [
         "Ebola",
         "PHEIC",
-        "WHO",
-        "public health"
+        "WHO"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -8177,7 +8095,7 @@
     {
       "id": "7f0ca55c17f2",
       "organisation": "ReliefWeb (UN OCHA)",
-      "theme": "International conflict & wars",
+      "theme": "Climate change & resilience",
       "title": "ReliefWeb at 30: A reliable public good for the humanitarian sector",
       "link": "https://reliefweb.int/blogpost/reliefweb-30-reliable-public-good-humanitarian-sector",
       "published": null,
@@ -8207,15 +8125,14 @@
       "importance": 1,
       "region": "India",
       "tags": [
-        "book chapter",
-        "Tripura"
+        "book chapter"
       ],
       "duplicate_of": null
     },
     {
       "id": "062ffd40a517",
       "organisation": "Peace Research Institute Oslo (PRIO)",
-      "theme": "European geopolitics & security",
+      "theme": "International conflict & wars",
       "title": "PRIO Paper 1989 Felles sikkerhet PRIO Paper",
       "link": "https://www.prio.org/publications/15011",
       "published": null,
@@ -8223,10 +8140,9 @@
       "type": "article",
       "source": "scraped",
       "keep": false,
-      "importance": 2,
+      "importance": 1,
       "region": "Norway",
       "tags": [
-        "security policy",
         "archive"
       ],
       "duplicate_of": null
@@ -8242,11 +8158,11 @@
       "type": "article",
       "source": "scraped",
       "keep": false,
-      "importance": 2,
+      "importance": 1,
       "region": "Global",
       "tags": [
-        "pre-2020 ambition",
-        "UNFCCC"
+        "UNFCCC",
+        "pre-2020"
       ],
       "duplicate_of": null
     },
@@ -8261,18 +8177,17 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 5,
+      "importance": 4,
       "region": "Global",
       "tags": [
         "COP31",
-        "negotiations",
+        "outcomes",
         "Article 6",
-        "Presidency decision"
+        "presidency decision"
       ],
       "duplicate_of": null,
       "duplicate_ids": [
-        "53d1575b1182",
-        "a18b773e6099"
+        "53d1575b1182"
       ]
     },
     {
@@ -8290,8 +8205,8 @@
       "region": "Global",
       "tags": [
         "COP31",
-        "closing plenary",
-        "Stiell"
+        "Stiell",
+        "closing plenary"
       ],
       "duplicate_of": "decb2c976901"
     },
@@ -8313,7 +8228,8 @@
         "negotiations",
         "interview"
       ],
-      "duplicate_of": "decb2c976901"
+      "duplicate_of": null,
+      "duplicate_ids": []
     },
     {
       "id": "c088a649a408",
@@ -8350,7 +8266,7 @@
       "region": "Global",
       "tags": [
         "LDC",
-        "adaptation finance"
+        "adaptation"
       ],
       "duplicate_of": null,
       "duplicate_ids": []
@@ -8366,7 +8282,7 @@
       "type": "article",
       "source": "scraped",
       "keep": true,
-      "importance": 3,
+      "importance": 2,
       "region": "Global",
       "tags": [
         "REDD+",
@@ -8428,8 +8344,291 @@
       "importance": 2,
       "region": "Global",
       "tags": [
-        "open-source model",
-        "document conversion"
+        "model release",
+        "document AI"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "43a698913db4",
+      "organisation": "BDI (Federation of German Industries)",
+      "theme": "Dutch & DACH finance",
+      "title": "Pe­ter Leib­in­ger als BDI-Prä­si­dent wie­der­ge­wählt",
+      "link": "https://bdi.eu/de/articles/presse/peter-leibinger-als-bdi-praesident-wiedergewaehlt",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": true,
+      "importance": 3,
+      "region": "Germany",
+      "tags": [
+        "BDI",
+        "industry",
+        "leadership"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "59e9d952833f",
+      "organisation": "Het Financieele Dagblad",
+      "theme": "Dutch & DACH finance",
+      "title": "16:57 China heeft met zijn zeldzame metalen een geweldig machtsmiddel in handen",
+      "link": "https://fd.nl/financiele-markten/1620122/china-heeft-met-zijn-zeldzame-metalen-een-geweldig-machtsmiddel-in-handen",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": true,
+      "importance": 4,
+      "region": "China, Netherlands",
+      "tags": [
+        "rare earths",
+        "China",
+        "economic security"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "36d9cca143b9",
+      "organisation": "Het Financieele Dagblad",
+      "theme": "Dutch & DACH finance",
+      "title": "16:34 Tekort van €18 mrd aan investeringen in energietransitie",
+      "link": "https://fd.nl/bedrijfsleven/1620983/tekort-van-18-mrd-aan-investeringen-in-energietransitie",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": true,
+      "importance": 3,
+      "region": "Netherlands",
+      "tags": [
+        "energy transition",
+        "investment gap"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "5c3632d81826",
+      "organisation": "WIFO",
+      "theme": "Dutch & DACH finance",
+      "title": "Industrie-, Innovations- und internationale Ökonomie",
+      "link": "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3487",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": true,
+      "importance": 2,
+      "region": "Austria",
+      "tags": [
+        "WIFO",
+        "industry",
+        "economics"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "5fffe9b6790b",
+      "organisation": "Politico Europe",
+      "theme": "European Union",
+      "title": "Unions draw new battle line for Burnham over state workers’ pay",
+      "link": "https://www.politico.eu/article/andy-burnham-union-backlash-over-public-sector-pay-cuts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T15:41:48+00:00",
+      "summary": "The leader of the Prospect union said a real-terms pay cut would mean elements of the U.K. government \"grind to a halt.\"",
+      "type": "article",
+      "source": "rss",
+      "keep": true,
+      "importance": 2,
+      "region": "UK",
+      "tags": [
+        "UK",
+        "public sector pay",
+        "unions"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "beab70316b57",
+      "organisation": "EUobserver",
+      "theme": "European Union",
+      "title": "EU’s ‘conflict of interest’ AI envoy wants tripling of bloc’s computing power by 2030 in new blueprint",
+      "link": "https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint/",
+      "published": "2026-11-30T15:40:48+00:00",
+      "summary": "EU Commission president Ursula von der Leyen said the AI blueprint should act as a \"catalyst\". It calls for increasing the EU's share in computing power from a current level of about five percent to 15 percent by 2030, but its author has faced accusations of a conflict of interest for also chairing German giant Siemens.",
+      "type": "article",
+      "source": "rss",
+      "keep": true,
+      "importance": 4,
+      "region": "EU",
+      "tags": [
+        "AI",
+        "computing power",
+        "blueprint",
+        "conflict of interest"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "dad9ff56a473",
+      "organisation": "Harvard Business Review",
+      "theme": "International business",
+      "title": "Make the Most of Your Vacation When You Can’t Fully Unplug",
+      "link": "https://hbr.org/2024/07/make-the-most-of-your-vacation-when-you-cant-fully-unplug?ab=HP-hero-for-you-2",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": false,
+      "importance": 1,
+      "region": "Global",
+      "tags": [
+        "career"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "31f9ade34862",
+      "organisation": "Wired",
+      "theme": "International technology updates",
+      "title": "The Best Cyber Monday Gaming Deals I’ve Found (2026)",
+      "link": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/",
+      "published": "2026-11-30T15:30:15+00:00",
+      "summary": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far.",
+      "type": "article",
+      "source": "rss",
+      "keep": false,
+      "importance": 1,
+      "region": "Global",
+      "tags": [
+        "marketing"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "f835f19ea21a",
+      "organisation": "TechCrunch",
+      "theme": "International technology & AI",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published": "2026-11-30T15:59:45+00:00",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "type": "article",
+      "source": "rss",
+      "keep": true,
+      "importance": 4,
+      "region": "Global",
+      "tags": [
+        "Anthropic",
+        "AI regulation",
+        "frontier AI",
+        "lobbying"
+      ],
+      "duplicate_of": "bce8acca81d3"
+    },
+    {
+      "id": "1537bfb7e5ee",
+      "organisation": "TechCrunch",
+      "theme": "International technology & AI",
+      "title": "Most adults would quit social media than comply with digital ID age checks",
+      "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "published": "2026-11-30T15:57:46+00:00",
+      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
+      "type": "article",
+      "source": "rss",
+      "keep": true,
+      "importance": 2,
+      "region": "Global",
+      "tags": [
+        "age verification",
+        "digital ID",
+        "social media"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "5ef5a78ad390",
+      "organisation": "TechCrunch",
+      "theme": "International technology & AI",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "published": "2026-11-30T15:45:19+00:00",
+      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "type": "article",
+      "source": "rss",
+      "keep": true,
+      "importance": 3,
+      "region": "China, Malaysia",
+      "tags": [
+        "Nvidia",
+        "export controls",
+        "chips diversion"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "48d0f91ec156",
+      "organisation": "Peace Research Institute Oslo (PRIO)",
+      "theme": "International conflict & wars",
+      "title": "Edited volume 1990 Naval Arms Control Edited volume",
+      "link": "https://www.prio.org/publications/15012",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": false,
+      "importance": 1,
+      "region": "Global",
+      "tags": [
+        "archive",
+        "arms control"
+      ],
+      "duplicate_of": null
+    },
+    {
+      "id": "1440becb8249",
+      "organisation": "Peace Research Institute Oslo (PRIO)",
+      "theme": "International conflict & wars",
+      "title": "News Monday, 30 Nov 2026 Julia Palik presents EMPOW and research on women ex-combatants at UN High-Level Seminar on mediation PRIO Senior Researcher Júlia Palik presented her research on the reintegration of women ex-combatants, and the EMPOW project, at the 15th UN High-Level Seminar on Gender and ",
+      "link": "https://www.prio.org/news/3770",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped",
+      "keep": true,
+      "importance": 2,
+      "region": "Global",
+      "tags": [
+        "UN",
+        "women ex-combatants",
+        "mediation"
+      ],
+      "duplicate_of": null,
+      "duplicate_ids": []
+    },
+    {
+      "id": "7d91839ee55f",
+      "organisation": "Potsdam Institute for Climate Impact Research (PIK)",
+      "theme": "Climate change & resilience",
+      "title": "Highly cited researchers 2026",
+      "link": "https://www.pik-potsdam.de/de/produkte/infothek/pik-instagram/highly-cited-researchers-2026",
+      "published": "2026-11-30T15:15:42+00:00",
+      "summary": "30.11.2026",
+      "type": "article",
+      "source": "rss",
+      "keep": false,
+      "importance": 1,
+      "region": "Global",
+      "tags": [
+        "research listing"
       ],
       "duplicate_of": null
     }

@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "collected_at": "2026-11-30T15:33:51.932838+00:00",
+  "collected_at": "2026-11-30T16:00:33.793586+00:00",
   "sources": 226,
-  "sources_with_errors": 52,
+  "sources_with_errors": 51,
   "items": [
     {
       "id": "036d1fcca1ee",
@@ -4269,6 +4269,160 @@
       "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "published": "2026-11-30T15:10:01+00:00",
       "summary": "",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "43a698913db4",
+      "organisation": "BDI (Federation of German Industries)",
+      "theme": "European business world",
+      "title": "Pe­ter Leib­in­ger als BDI-Prä­si­dent wie­der­ge­wählt",
+      "link": "https://bdi.eu/de/articles/presse/peter-leibinger-als-bdi-praesident-wiedergewaehlt",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "59e9d952833f",
+      "organisation": "Het Financieele Dagblad",
+      "theme": "Dutch & DACH finance",
+      "title": "16:57 China heeft met zijn zeldzame metalen een geweldig machtsmiddel in handen",
+      "link": "https://fd.nl/financiele-markten/1620122/china-heeft-met-zijn-zeldzame-metalen-een-geweldig-machtsmiddel-in-handen",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "36d9cca143b9",
+      "organisation": "Het Financieele Dagblad",
+      "theme": "Dutch & DACH finance",
+      "title": "16:34 Tekort van €18 mrd aan investeringen in energietransitie",
+      "link": "https://fd.nl/bedrijfsleven/1620983/tekort-van-18-mrd-aan-investeringen-in-energietransitie",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "5c3632d81826",
+      "organisation": "WIFO",
+      "theme": "Dutch & DACH finance",
+      "title": "Industrie-, Innovations- und internationale Ökonomie",
+      "link": "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3487",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "5fffe9b6790b",
+      "organisation": "Politico Europe",
+      "theme": "European Union",
+      "title": "Unions draw new battle line for Burnham over state workers’ pay",
+      "link": "https://www.politico.eu/article/andy-burnham-union-backlash-over-public-sector-pay-cuts/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "published": "2026-11-30T15:41:48+00:00",
+      "summary": "The leader of the Prospect union said a real-terms pay cut would mean elements of the U.K. government \"grind to a halt.\"",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "beab70316b57",
+      "organisation": "EUobserver",
+      "theme": "European Union",
+      "title": "EU’s ‘conflict of interest’ AI envoy wants tripling of bloc’s computing power by 2030 in new blueprint",
+      "link": "https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint/",
+      "published": "2026-11-30T15:40:48+00:00",
+      "summary": "EU Commission president Ursula von der Leyen said the AI blueprint should act as a \"catalyst\". It calls for increasing the EU's share in computing power from a current level of about five percent to 15 percent by 2030, but its author has faced accusations of a conflict of interest for also chairing German giant Siemens.",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "dad9ff56a473",
+      "organisation": "Harvard Business Review",
+      "theme": "International business",
+      "title": "Make the Most of Your Vacation When You Can’t Fully Unplug",
+      "link": "https://hbr.org/2024/07/make-the-most-of-your-vacation-when-you-cant-fully-unplug?ab=HP-hero-for-you-2",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "31f9ade34862",
+      "organisation": "Wired",
+      "theme": "International technology updates",
+      "title": "The Best Cyber Monday Gaming Deals I’ve Found (2026)",
+      "link": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/",
+      "published": "2026-11-30T15:30:15+00:00",
+      "summary": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far.",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "f835f19ea21a",
+      "organisation": "TechCrunch",
+      "theme": "International technology updates",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published": "2026-11-30T15:59:45+00:00",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "1537bfb7e5ee",
+      "organisation": "TechCrunch",
+      "theme": "International technology updates",
+      "title": "Most adults would quit social media than comply with digital ID age checks",
+      "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "published": "2026-11-30T15:57:46+00:00",
+      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "5ef5a78ad390",
+      "organisation": "TechCrunch",
+      "theme": "International technology updates",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "published": "2026-11-30T15:45:19+00:00",
+      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "type": "article",
+      "source": "rss"
+    },
+    {
+      "id": "48d0f91ec156",
+      "organisation": "Peace Research Institute Oslo (PRIO)",
+      "theme": "International conflict & wars",
+      "title": "Edited volume 1990 Naval Arms Control Edited volume",
+      "link": "https://www.prio.org/publications/15012",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "1440becb8249",
+      "organisation": "Peace Research Institute Oslo (PRIO)",
+      "theme": "International conflict & wars",
+      "title": "News Monday, 30 Nov 2026 Julia Palik presents EMPOW and research on women ex-combatants at UN High-Level Seminar on mediation PRIO Senior Researcher Júlia Palik presented her research on the reintegration of women ex-combatants, and the EMPOW project, at the 15th UN High-Level Seminar on Gender and ",
+      "link": "https://www.prio.org/news/3770",
+      "published": null,
+      "summary": "",
+      "type": "article",
+      "source": "scraped"
+    },
+    {
+      "id": "7d91839ee55f",
+      "organisation": "Potsdam Institute for Climate Impact Research (PIK)",
+      "theme": "Climate change & resilience",
+      "title": "Highly cited researchers 2026",
+      "link": "https://www.pik-potsdam.de/de/produkte/infothek/pik-instagram/highly-cited-researchers-2026",
+      "published": "2026-11-30T15:15:42+00:00",
+      "summary": "30.11.2026",
       "type": "article",
       "source": "rss"
     }
