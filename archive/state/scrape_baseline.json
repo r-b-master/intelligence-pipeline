@@ -92,6 +92,7 @@
   "European Investment Bank (EIB)": [
     "https://www.eib.org/en/press/all/2026-438-ireland-eib-and-dublin-city-council-announce-eur119-million-housing-partnership",
     "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+    "https://www.eib.org/en/press/all/2026-452-eib-group-joins-pan-european-investment-platform-for-affordable-and-sustainable-housing-and-expands-financing-into-building-acquisitions",
     "https://www.eib.org/en/publications-research/economics/conferences-networks/index"
   ],
   "NATO": [
@@ -125,6 +126,7 @@
     "https://www.nzz.ch/feuilleton/kunstseite-vom-29112026-ld.10075616",
     "https://www.nzz.ch/international/migrationskrise-in-europa-die-wichtigsten-fakten-und-news-ld.1535949",
     "https://www.nzz.ch/international/waffenruhe-im-gazastreifen-guterres-warnt-vor-100-millionen-us-dollar-grosser-finanzierungsluecke-bei-palaestinenserhilfswerk-unrwa-ld.1920307",
+    "https://www.nzz.ch/nzz-am-sonntag/report-und-debatte/das-geheimnis-von-miami-exzellente-zweitklassigkeit-ld.10073465",
     "https://www.nzz.ch/nzz-am-sonntag/report-und-debatte/historische-bilder-unbekannte-geschichten-hinter-denkwuerdigen-fotos-ld.1879296",
     "https://www.nzz.ch/wirtschaft/afrikas-megaprojekte-china-der-westen-und-afrika-selber-ld.10020342",
     "https://www.nzz.ch/zuerich/studie-zu-lokaljournalismus-keine-newswuesten-im-kanton-zuerich-ld.10075650"
@@ -143,6 +145,8 @@
     "https://www.handelsblatt.com/audio/wall-street/wall-street-black-friday-stark-tech-dreht-ist-der-ausverkauf-fuer-2026-beendet/100273851.html",
     "https://www.handelsblatt.com/mobilitaet/motor/auto-neuheiten-2027-diese-neuen-modelle-warten-im-neuen-jahr/100272999.html",
     "https://www.handelsblatt.com/politik/international/co2-grenzausgleich-eu-weitet-abgabe-ab-2028-auf-417-weitere-importgueter-aus/100273995.html",
+    "https://www.handelsblatt.com/politik/international/reisen-deutsche-duerfen-bis-ende-2028-weiter-ohne-visum-nach-china-reisen/100274090.html",
+    "https://www.handelsblatt.com/unternehmen/dienstleister/lufthansa-ufo-flugbegleiter-einigen-sich-auf-tarifvertrag-bis-2029/100274083.html",
     "https://www.handelsblatt.com/unternehmen/industrie/ruestung-quantum-systems-steigt-offenbar-zum-decacorn-auf/100272086.html",
     "https://www.handelsblatt.com/was-bringt-2027-fuer-deutschland-und-die-wirtschaft/100090976.html"
   ],
@@ -260,6 +264,7 @@
     "https://www.wifo.ac.at/aktuelles/news/?filter-research-groups[]=3495",
     "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3487",
     "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3495",
+    "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3505",
     "https://www.wifo.ac.at/forschung/projekte/?filter-research-groups[]=3651",
     "https://www.wifo.ac.at/news/100-jahre-wifo-festakt-im-parlament-beleuchtet-anfaenge-und-gegenwart/",
     "https://www.wifo.ac.at/news/unabhaengiges-expertentum-und-meinungsfreiheit/",
@@ -662,6 +667,7 @@
     "https://www.diis.dk/en/research/all-one-allied-responses-to-the-911-terrorist-attack",
     "https://www.diis.dk/en/research/arctic-research-cooperation-set-to-deteriorate-further",
     "https://www.diis.dk/en/research/congos-regional-war-circulation",
+    "https://www.diis.dk/en/research/critical-infrastructure-protection-satellite-dependency-and-timing-resilience-in-denmark",
     "https://www.diis.dk/en/research/innovations-in-civic-sustainable-agriculture-through-co-creation",
     "https://www.diis.dk/en/research/key-elements-and-activities-of-disaster-mitigation",
     "https://www.diis.dk/en/research/key-elements-and-activities-of-disaster-preparedness",
@@ -740,6 +746,7 @@
     "https://reliefweb.int/report/democratic-republic-congo/public-health-emergency-international-concern-pheic-epidemic-ebola-bundibugyo-virus-disease-democratic-republic-congo-temporary-recommendations-november-2026",
     "https://reliefweb.int/report/mozambique/mozambique-activates-early-action-strong-el-nino-threatens-food-security-12-million-people",
     "https://reliefweb.int/report/occupied-palestinian-territory/gaza-basic-winter-survival-items-out-reach-families-nrc",
+    "https://reliefweb.int/report/philippines/philippines-typhoons-tino-and-uwan-dref-final-report-mdrph057",
     "https://reliefweb.int/report/somalia/flash-floods-cut-families-healthcare-mudug-somalia",
     "https://reliefweb.int/report/sudan/over-380000-displaced-sudans-kordofan-violence-forces-thousands-more-flee",
     "https://reliefweb.int/report/tonga/national-disaster-risk-management-office-drought-situation-report-7",
@@ -835,7 +842,11 @@
   "Peace Research Institute Oslo (PRIO)": [
     "https://www.prio.org/news/3770",
     "https://www.prio.org/publications/14969",
+    "https://www.prio.org/publications/14971",
     "https://www.prio.org/publications/14973",
+    "https://www.prio.org/publications/14986",
+    "https://www.prio.org/publications/14991",
+    "https://www.prio.org/publications/14993",
     "https://www.prio.org/publications/14996",
     "https://www.prio.org/publications/14997",
     "https://www.prio.org/publications/14998",
@@ -1100,12 +1111,17 @@
     "https://www.iseas.edu.sg/frontpage-featured/southeast-asia-climate-outlook-2026-survey-report/",
     "https://www.iseas.edu.sg/frontpage-featured/the-state-of-southeast-asia-2026-survey-report/",
     "https://www.iseas.edu.sg/media/event-highlights/hybrid-seminar-on-redistribution-without-institutional-reform-the-political-economy-of-ethnic-wealth-redistribution-in-malaysia-1970-2024/",
+    "https://www.iseas.edu.sg/media/latest-news/aries-arugay-on-cna938-rewind-rodrigo-dutertes-icc-trial-justice-philippine-politics-and-the-2028-elections/",
     "https://www.iseas.edu.sg/media/latest-news/iseas-in-the-news-regional-outlook-forum-2026/",
     "https://www.iseas.edu.sg/media/latest-news/james-chai-quoted-by-wall-street-journal-a-game-changing-move-just-gave-america-the-edge-over-china-in-ai/",
     "https://www.iseas.edu.sg/media/latest-news/jayant-menon-quoted-by-bbc-so-are-these-new-tariffs-likely-to-stand/",
     "https://www.iseas.edu.sg/media/latest-news/jayant-menon-quoted-by-scmp-china-slams-us-tariff-proposals-but-analysts-say-trade-talks-remain-on-track/",
+    "https://www.iseas.edu.sg/media/latest-news/jayant-menon-quoted-by-scmp-why-singapore-is-talking-tough-on-us-tariffs/",
+    "https://www.iseas.edu.sg/media/latest-news/ng-chee-khern-quoted-by-lianhe-zaobao-%e9%bb%84%e5%bf%97%e5%8b%a4%ef%bc%9a%e5%ae%81%e5%8f%af%e6%89%bf%e6%8b%85%e4%b8%80%e5%ae%9a%e5%85%b3%e7%a8%8e%e4%bb%a3%e4%bb%b7-%e6%96%b0%e5%8a%a0%e5%9d%a1/",
+    "https://www.iseas.edu.sg/media/latest-news/nguyen-khac-giang-quoted-by-fortune-asian-markets-shrug-off-trumps-tariff-threats-even-as-vietnam-and-others-rush-to-negotiate-u-s-deals/",
     "https://www.iseas.edu.sg/media/latest-news/sharon-seah-quoted-by-scmp-why-us-china-rivalry-narrows-southeast-asias-trade-and-foreign-policy-options/",
     "https://www.iseas.edu.sg/media/latest-news/stephen-olson-quoted-by-asia-times-huangs-comeback-wont-ease-southeast-asias-data-center-crunch/",
+    "https://www.iseas.edu.sg/media/latest-news/tricia-yeoh-quoted-by-the-edge-rare-earths-and-malaysias-bargaining-power/",
     "https://www.iseas.edu.sg/media/photo-gallery/regional-outlook-forum-2025-resilience-amid-global-winds-of-change-2/",
     "https://www.iseas.edu.sg/media/photo-gallery/regional-outlook-forum-2026-confronting-chaos-the-future-of-international-order-in-southeast-asia/",
     "https://www.iseas.edu.sg/media/photo-gallery/tun-dato-sir-cheng-lock-tan-ma-scholarship-30th-anniversary-reception-28-july-2025/",
@@ -1242,6 +1258,7 @@
     "https://www.icmpd.org/news/icmpd-tuerkiye-hosts-cop31-panel-on-inclusive-green-transition-that-is-accessible-to-all",
     "https://www.icmpd.org/news/scop-project-supports-joint-thematic-assessment-of-cross-border-risks-in-moldova",
     "https://www.icmpd.org/news/strengthening-human-rights-awareness-in-border-accommodation-practices-in-moldova",
+    "https://www.icmpd.org/news/training-on-facial-features-to-detect-impostors-marks-a-step-forward-in-combating-identity-fraud",
     "https://www.icmpd.org/news/vienna-migration-conference-2026-advancing-migration-cooperation-in-policymaking-and-projects-across-europe-asia-and-africa"
   ],
   "EFRAG": [
@@ -1258,6 +1275,7 @@
     "https://www.efrag.org/en/news-and-calendar/news/efrag-publishes-final-comment-letter-on-the-iasbs-exposure-draft-on-risk-mitigation-accounting",
     "https://www.efrag.org/en/news-and-calendar/news/efrag-sr-teg-meeting-30-november-2026",
     "https://www.efrag.org/en/news-and-calendar/news/efrag-srb-physical-meeting-27-november-2026",
+    "https://www.efrag.org/en/news-and-calendar/news/save-the-date-webinar-discover-the-new-vs-digital-template-and-xbrl-converter-features-and-live",
     "https://www.efrag.org/en/publications-sustainability-reporting",
     "https://www.efrag.org/en/sustainability-reporting/about-sustainability-reporting"
   ]
