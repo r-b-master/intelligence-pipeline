@@ -1,0 +1,41 @@
+Daily briefing — Wed 02 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] EU deal extends carbon border levy to finished goods; suspension only a 'last resort'. (Euractiv: https://www.rapporteur.com/news/eu-makes-carbon-tariff-suspension-last-resort-option/)
+2. [84] NATO foreign ministers to address Russia's hostile actions on 1 December, Rutte says. (NATO: https://nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers)
+3. [84] Germany charges two over alleged Russian plot to kill Ukraine drone supplier. (Politico Europe: https://www.politico.eu/article/germany-charges-2-over-alleged-russian-plot-drone-supplier-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+4. [84] EU governments and MEPs agree lighter packaging rules for small cross-border sellers. (Euractiv: https://www.rapporteur.com/news/eu-eases-packaging-rules-for-small-cross-border-sellers/)
+5. [84] EU emergency cap targets surging Chinese hybrid car imports, ING says. (ING Think: https://think.ing.com/articles/eu-brake-on-chinese-hybrid-influx-is-no-reason-for-car-makers-to-slow-down/)
+
+EU POLICY AND TRADE
+• Budget fight intensifies: Fitto tells 'frugal' states to drop cohesion cuts; Kallas defends higher 'Global Europe' spending.
+• Member states want more oversight of semiconductor supply chains; MEPs move to loosen industrial pollution 'best available techniques' safeguards.
+• EU–China trade ties deteriorate; analysts see Beijing's self-reliance aimed at making others dependent.
+Sources: Jacques Delors Institute (https://institutdelors.eu/medias/donner-moins-dargent-a-leurope-la-proposition-de-marine-le-pen-est-elle-realiste/) · ING Think (https://think.ing.com/opinions/europes-pitch-book-downplaying-the-drama-over-the-blocs-trillion-euro-budget/) · Euractiv (https://www.rapporteur.com/news/spain-election-pp-vows-to-form-stable-government/)
+
+SECURITY AND WAR
+• Russian strikes killed at least five in Kyiv and damaged the UK embassy; Russia faces a severe fuel crisis.
+• Finland, Poland and the Baltic states left the mine ban treaty citing Russia; the UN urged them to return.
+• Suspicious substance probed at RAF Molesworth, the latest incident at UK sites shared with US forces.
+Sources: Financial Times (https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1) · Politico Europe (https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · EUobserver (https://euobserver.com/252783/russian-shrapnel-hits-uk-embassy-in-kyiv-as-russia-suffers-its-potentially-worst-yet-fuel-crisis-ukraine-battlefield-update-day-1741/) · Euractiv (https://www.rapporteur.com/news/un-chief-urges-countries-quitting-mine-ban-treaty-to-return/)
+
+ENERGY AND CLIMATE
+• Macron says he will announce eight new EPR reactors within days; EU studies a strategic gas reserve.
+• Chemical industry lobbies over the EU carbon market (ETS); BNEF says energy security now rivals transition on the agenda.
+Sources: Politico Europe (https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Jacques Delors Institute (https://institutdelors.eu/medias/gaz-la-piste-dune-reserve-strategique-a-letude-pour-anticiper-de-futures-crises/) · BloombergNEF (https://about.bnef.com/insights/data-centers/security-and-transition-a-shared-energy-agenda/)
+
+TECHNOLOGY AND AI
+• EU ministers push cloud sovereignty; Council weighs applying copyright rules to AI models trained abroad.
+• Nvidia's Huang denies export violations before Congress; tighter US AI export curbs unsettle Asian markets.
+Sources: Euractiv (https://www.rapporteur.com/news/eu-ministers-step-up-call-for-european-cloud-sovereignty/) · Politico Europe (https://www.politico.eu/article/5-choses-a-retenir-de-notre-entretien-avec-emmanuel-macron-sur-lia-et-la-tech/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Ars Technica (https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/) · The Verge (https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill)
+
+BUSINESS AND MARKETS
+• Ford to end car production at Cologne in June 2028, adding pressure on German automotive manufacturing.
+• UniCredit's takeover of Commerzbank is broadly welcomed; US 10-year yield back above 5% on Fed tightening risk.
+Sources: Handelsblatt (https://www.handelsblatt.com/audio/today/podcast-handelsblatt-today-ford-baut-bald-keine-autos-mehr-in-deutschland-blackrocks-anlagestrategie-fuer-2027/100274221.html) · Euractiv (https://www.rapporteur.com/news/ford-to-end-car-production-in-germany-in-june-2028-union/) · Het Financieele Dagblad (https://fd.nl/bedrijfsleven/1620309/hoe-unicredit-ceo-orcel-coba-wist-te-schaken-en-uiteindelijk-toch-velen-blij-zijn-met-de-overname) · ING Think (https://think.ing.com/articles/rates-spark-benign-inflation-not-stopping-bearish-mood/)
+
+POLITICS
+• Spain's Feijóo set to become PM with far-right support; Slovakia passes 'No School, No Benefits' law.
+Sources: Financial Times (https://www.ft.com/content/6a749eb1-3abe-4aeb-91ea-098fa0120eae?syn-25a6b1a6=1) · Amnesty International (https://www.amnesty.org/en/latest/news/2026/12/slovakia-president-must-veto-discriminatory-law-that-puts-childrens-essential-social-support-at-risk/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
