@@ -24,6 +24,34 @@ and government align or collide. I care most about:
 - Data for public good: open data, new datasets and statistics on society.
 - Public sector innovation and organisational change in government.
 
+## Consultancies, advisers and investors (the advisory & strategy themes)
+I also follow the firms that advise, analyse and invest — consultancies, political-risk and
+public-affairs advisers, economic and market-research bureaus, banks' and asset managers'
+research, hedge funds and private equity — mainly in Europe, from global names to national
+niche firms (Netherlands and Germany in particular).
+
+### What these firms think
+- New flagship reports, outlooks, surveys and indices (e.g. CEO surveys, Top Risks,
+  geopolitical outlooks, economic forecasts, trust barometers, FDI confidence).
+- Their views on geopolitics, Europe's economy, regulation, markets, energy, technology
+  and AI, and what they advise clients to do about it.
+- Non-market strategy: how firms advise clients on politics, regulation, sanctions,
+  economic security, public affairs and reputation.
+
+### What these firms do
+- Mergers, acquisitions, spin-offs, new practices or offices in Europe, exits from markets.
+- Senior leadership changes, partner moves, high-profile hires (especially from government).
+- Big client mandates, government and EU contracts, public-sector work.
+- Regulatory trouble: audit failures, fines, conflicts of interest, investigations, bans.
+- How AI and restructuring are changing consulting and advisory work (layoffs, new models).
+- Major fund raises, deals and portfolio moves by private equity and hedge funds that
+  signal where capital is going in Europe.
+
+For these firms, also treat as irrelevant: job adverts and recruiting marketing, event registration notices, award self-promotion,
+sponsorships, generic marketing and webinars, local office anniversaries, minor client
+case studies, routine fund performance updates, and news where the firm is only quoted
+in passing about something unrelated.
+
 Treat as IRRELEVANT: job vacancies, event logistics and registration notices,
 internal staff news, award ceremonies, generic marketing, cookie/privacy notices,
 and routine items with no policy, market or geopolitical significance.

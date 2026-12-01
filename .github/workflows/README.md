@@ -1,6 +1,7 @@
 # Intelligence Pipeline
 
-A daily briefing on international affairs, built from ~279 organisations in 23 themes.
+A daily briefing on international affairs and on Europe's consultancies, advisers and
+investors, built from ~426 organisations in 19 themes.
 
 **Collect → Sleuth → Brief → Archive**, every morning, automatically, on GitHub Actions.
 
@@ -9,7 +10,7 @@ A daily briefing on international affairs, built from ~279 organisations in 23 t
 | What | Where |
 |---|---|
 | Today's full briefing (headlines, ranking, all stories) | `archive/latest.md` |
-| The short email edition (max 500 words) | `archive/email/YYYY/MM/YYYY-MM-DD.txt` |
+| The email edition (max 1,300 words) | `archive/email/YYYY/MM/YYYY-MM-DD.txt` |
 | Every past briefing | `archive/digests/YYYY/MM/YYYY-MM-DD.md` |
 | Everything collected (raw, unfiltered, compressed) | `archive/raw/YYYY/MM/YYYY-MM-DD.json.gz` |
 | Every item with AI tags, scores, duplicates (compressed) | `archive/processed/YYYY/MM/YYYY-MM-DD.json.gz` |
@@ -21,6 +22,7 @@ A daily briefing on international affairs, built from ~279 organisations in 23 t
 - `config/feeds.csv` — the organisations. Add a row to follow a new one. If you know a
   feed URL, paste it in `feed_url`; otherwise leave it empty and the script finds it.
   Put `core` in the `priority` column for sources that should win ties in the digest.
+  `news_fallback` per row (e.g. `no_feed`) overrides settings.json for that source.
   `feed_url` can hold several feeds separated by `|`. `news_query` overrides the Google
   News search for an organisation (e.g. `"OHCHR" OR "UN human rights office"`).
 - `config/settings.json` — `news_fallback`: `"on_error"` follows a source through Google
@@ -59,7 +61,7 @@ Without `ANTHROPIC_API_KEY` the run only collects — a cheap way to test the fe
    Links are attached by the code from the original feeds, never written by the AI.
 4. **Archive** (`pipeline/publish.py`) — saves all files above, adds one row per story
    to the Google Sheet, and emails a short edition: Top 5 plus bullet summaries per main
-   theme with sources linked below, capped at 500 words (`EMAIL_WORD_LIMIT`). Themes that
+   theme with sources linked below, capped at 1,300 words (`EMAIL_WORD_LIMIT`). Themes that
    don't fit are named at the bottom, with a link to the full briefing.
 
 Paywalled sites (FT, The Economist, Handelsblatt…) only provide headlines and teasers.

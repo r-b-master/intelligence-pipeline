@@ -9,6 +9,7 @@ and emails the briefing.
 """
 import html
 import json
+import re
 import os
 import smtplib
 from email.mime.multipart import MIMEMultipart
@@ -124,8 +125,8 @@ def render_html(date, digest, by_id, stats) -> str:
     return "<div style='font-family:Arial,sans-serif;max-width:720px'>" + "".join(parts) + "</div>"
 
 
-EMAIL_WORD_LIMIT = 500
-MAX_SOURCES_PER_THEME = 4
+EMAIL_WORD_LIMIT = 1300
+MAX_SOURCES_PER_THEME = 6
 
 
 def _full_briefing_url() -> str:
@@ -196,20 +197,34 @@ def render_email(date, email, by_id):
         base += _words(t["text"]) + 1 + (_words(src[0]["organisation"]) if src else 0)
     kept, used, dropped = [], base, []
     for theme, t_lines, h, w in blocks:
-        if used + w <= EMAIL_WORD_LIMIT - 12:   # room for the "Also in…" line
-            kept.append((t_lines, h))
+        if used + w <= EMAIL_WORD_LIMIT - 25:   # room for the "Also in…" line
+            kept.append((theme, t_lines, h))
             used += w
         else:
             dropped.append(theme)
-    if dropped:
-        more = "Also in the full briefing: " + ", ".join(dropped)
-        foot_t.insert(0, more)
-        foot_h.insert(0, f"<p style='font-size:12px;color:#666'>{e(more)}</p>")
-        used += _words(more)
 
-    text = "\n".join(head_t + [l for t_lines, _ in kept for l in t_lines] + foot_t)
-    body = ("<div style='font-family:Arial,sans-serif;max-width:640px;font-size:14px;line-height:1.45'>"
-            + "".join(head_h) + "".join(h for _, h in kept) + "".join(foot_h) + "</div>")
+    def build():
+        f_t, f_h = list(foot_t), list(foot_h)
+        if dropped:
+            named = ", ".join(dropped[:5])
+            more = "Also in the full briefing: " + named + (
+                f" and {len(dropped) - 5} more themes" if len(dropped) > 5 else "")
+            f_t.insert(0, more)
+            f_h.insert(0, f"<p style='font-size:12px;color:#666'>{e(more)}</p>")
+        t = "\n".join(head_t + [l for _, t_lines, _ in kept for l in t_lines] + f_t)
+        b = ("<div style='font-family:Arial,sans-serif;max-width:640px;font-size:14px;line-height:1.45'>"
+             + "".join(head_h) + "".join(h for _, _, h in kept) + "".join(f_h) + "</div>")
+        return t, b
+
+    # final check on the finished text (links don't count as words)
+    def visible_words(t):
+        return _words(re.sub(r"\(?https?://\S+\)?", "", t))
+
+    text, body = build()
+    while kept and visible_words(text) > EMAIL_WORD_LIMIT:
+        dropped.insert(0, kept.pop()[0])
+        text, body = build()
+    used = visible_words(text)
     return text, body, used
 
 

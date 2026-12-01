@@ -262,14 +262,16 @@ def run() -> dict:
 
     def work(org):
         feed = feeds.get(org["organisation"])
+        # a row's own news_fallback (feeds.csv) overrides the setting in settings.json
+        mode = (org.get("news_fallback") or "").strip() or NEWS_FALLBACK
         try:
             if feed:
                 return org, feed, "RSS found", read_feeds(org, feed)
-            if NEWS_FALLBACK == "no_feed":
+            if mode == "no_feed":
                 return via_news(org, "no own feed")
             return org, None, "Scraped (no feed)", scrape_page(org, baseline)
         except Exception as exc:  # one broken source must not stop the run
-            if NEWS_FALLBACK:
+            if mode:
                 try:
                     return via_news(org, f"own site failed: {type(exc).__name__}")
                 except Exception:

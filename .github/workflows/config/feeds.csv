@@ -1,280 +1,427 @@
-theme,organisation,website,feed_url,priority,news_language,news_query
-European business world,BusinessEurope,businesseurope.eu,,,,
-European business world,Eurochambres,eurochambres.eu,,,,
-European business world,European Round Table for Industry (ERT),ert.eu,,,,
-European business world,AmCham EU,amchameu.eu,,,,
-European business world,SMEunited,smeunited.eu,,,,
-European business world,Invest Europe,investeurope.eu,,,,
-European business world,Sifted,sifted.eu,,,,
-European business world,Atomico,atomico.com,,,,
-European business world,BDI (Federation of German Industries),bdi.eu,,,,
-European business world,MEDEF,medef.com,,,fr:FR,
-European business world,VNO-NCW,vno-ncw.nl,,,,
-European business world,Confindustria,confindustria.it,,,,
-European business world,Eurofound,eurofound.europa.eu,,,,
-European business world,European Investment Bank (EIB),eib.org,,,,
-European business world,European Commission – DG GROW,single-market-economy.ec.europa.eu,,,,
-Dutch & DACH finance,De Nederlandsche Bank (DNB),dnb.nl,https://www.dnb.nl/nl/rss/16451/6882,,,
-Dutch & DACH finance,AFM,afm.nl,,,,
-Dutch & DACH finance,CPB Netherlands Bureau for Economic Policy Analysis,cpb.nl,,,,
-Dutch & DACH finance,Het Financieele Dagblad,fd.nl,,,,
-Dutch & DACH finance,ING Think,think.ing.com,,,,
-Dutch & DACH finance,Deutsche Bundesbank,bundesbank.de,,,,
-Dutch & DACH finance,BaFin,bafin.de,https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml?nn=150166,,,
-Dutch & DACH finance,ifo Institute,ifo.de,,,,
-Dutch & DACH finance,Handelsblatt,handelsblatt.com,,,,
-Dutch & DACH finance,Oesterreichische Nationalbank (OeNB),oenb.at,,,,
-Dutch & DACH finance,WIFO,wifo.ac.at,,,,
-Dutch & DACH finance,Swiss National Bank (SNB),snb.ch,,,,
-Dutch & DACH finance,FINMA,finma.ch,,,,
-Dutch & DACH finance,KOF Swiss Economic Institute,kof.ethz.ch,,,,
-Dutch & DACH finance,Neue Zürcher Zeitung (NZZ),nzz.ch,,,,
-European geopolitics & security,NATO,nato.int,,,,
-European geopolitics & security,EU Institute for Security Studies (EUISS),iss.europa.eu,,,,
-European geopolitics & security,IISS,iiss.org,,,,
-European geopolitics & security,RUSI,rusi.org,,,,
-European geopolitics & security,Clingendael,clingendael.org,,,nl:NL,
-European geopolitics & security,The Hague Centre for Strategic Studies (HCSS),hcss.nl,,,,
-European geopolitics & security,SWP – German Institute for International and Security Affairs,swp-berlin.org,,,,
-European geopolitics & security,DGAP – German Council on Foreign Relations,dgap.org,,,,
-European geopolitics & security,IFRI,ifri.org,,,,
-European geopolitics & security,Carnegie Europe,carnegieendowment.org/europe,,,,
-European geopolitics & security,Centre for European Reform (CER),cer.eu,,,,
-European geopolitics & security,European Defence Agency (EDA),eda.europa.eu,,,,
-European geopolitics & security,OSCE,osce.org,,,,
-European geopolitics & security,Munich Security Conference,securityconference.org,,,,
-European geopolitics & security,European Leadership Network (ELN),europeanleadershipnetwork.org,,,,
-European Union,European Commission – Press Corner,ec.europa.eu/commission/presscorner,,,,
-European Union,European Parliament,europarl.europa.eu,,,,
-European Union,Council of the EU,consilium.europa.eu,https://www.consilium.europa.eu/en/rss/pressreleases.ashx,,,
-European Union,Court of Justice of the EU (CJEU),curia.europa.eu,,,,
-European Union,EUR-Lex,eur-lex.europa.eu,,,,
-European Union,European Central Bank (ECB),ecb.europa.eu,,,,
-European Union,Eurostat,ec.europa.eu/eurostat,,,,
-European Union,European Parliamentary Research Service (EPRS),epthinktank.eu,,,,
-European Union,Euractiv,euractiv.com,,,,
-European Union,Politico Europe,politico.eu,,,,
-European Union,EUobserver,euobserver.com,,,,
-European Union,European Policy Centre (EPC),epc.eu,,,,
-European Union,CEPS,ceps.eu,,,,
-European Union,Jacques Delors Institute,institutdelors.eu,,,,
-European Union,Bruegel,bruegel.org,,,,
-International business,WTO,wto.org,,,,
-International business,UNCTAD,unctad.org,,,,
-International business,International Chamber of Commerce (ICC),iccwbo.org,,,,
-International business,OECD,oecd.org,,,,
-International business,World Economic Forum,weforum.org,,,,
-International business,Harvard Business Review,hbr.org,,,,
-International business,McKinsey Global Institute,mckinsey.com/mgi,,,,
-International business,Financial Times,ft.com,,,,
-International business,The Economist,economist.com,https://www.economist.com/europe/rss.xml | https://www.economist.com/international/rss.xml | https://www.economist.com/finance-and-economics/rss.xml | https://www.economist.com/business/rss.xml | https://www.economist.com/leaders/rss.xml,,,
-International business,Reuters Business,reuters.com/business,,,,site:reuters.com Europe business
-International business,Peterson Institute for International Economics (PIIE),piie.com,,,,
-International business,Global Trade Alert,globaltradealert.org,,,,
-International business,fDi Intelligence,fdiintelligence.com,,,,
-International business,International Trade Centre (ITC),intracen.org,,,,
-International business,Nikkei Asia,asia.nikkei.com,,,,
-International energy markets,International Energy Agency (IEA),iea.org,,,,
-International energy markets,IRENA,irena.org,https://www.irena.org/iapi/rssfeed/News | https://www.irena.org/iapi/rssfeed/Publications,,,
-International energy markets,OPEC,opec.org,,,,
-International energy markets,US Energy Information Administration (EIA),eia.gov,,,,
-International energy markets,Oxford Institute for Energy Studies,oxfordenergy.org,,,,
-International energy markets,Ember,ember-energy.org,,,,
-International energy markets,ACER,acer.europa.eu,,,,
-International energy markets,ENTSO-E,entsoe.eu,,,,
-International energy markets,ENTSOG,entsog.eu,,,,
-International energy markets,Center on Global Energy Policy (Columbia),energypolicy.columbia.edu,,,,
-International energy markets,Energy Institute,energyinst.org,,,,"""Energy Institute"" ""Statistical Review"""
-International energy markets,S&P Global Commodity Insights,spglobal.com/commodityinsights,https://www.spglobal.com/energy/en/rss/natural-gas,,,
-International energy markets,Argus Media,argusmedia.com,,,,
-International energy markets,Clean Energy Wire,cleanenergywire.org,,,,
-International energy markets,BloombergNEF,about.bnef.com,,,,
-International financial systems,IMF,imf.org,,,,
-International financial systems,World Bank,worldbank.org,,,,
-International financial systems,Bank for International Settlements (BIS),bis.org,,,,
-International financial systems,Financial Stability Board (FSB),fsb.org,,,,
-International financial systems,New Development Bank (BRICS),ndb.int,,,,
-International financial systems,Asian Infrastructure Investment Bank (AIIB),aiib.org,,,,
-International financial systems,African Development Bank (AfDB),afdb.org,https://www.afdb.org/en/news-and-events/rss,,,
-International financial systems,Asian Development Bank (ADB),adb.org,,,,
-International financial systems,Inter-American Development Bank (IDB),iadb.org,,,,
-International financial systems,EBRD,ebrd.com,,,,
-International financial systems,Institute of International Finance (IIF),iif.com,,,,
-International financial systems,Center for Global Development (CGD),cgdev.org,,,,
-International financial systems,ODI Global,odi.org,,,,
-International financial systems,OMFIF,omfif.org,,,,
-International financial systems,Bretton Woods Project,brettonwoodsproject.org,,,,
-European foreign policy,European External Action Service (EEAS),eeas.europa.eu,,,,
-European foreign policy,European Council on Foreign Relations (ECFR),ecfr.eu,,,,
-European foreign policy,Egmont Institute,egmontinstitute.be,,,,
-European foreign policy,Chatham House,chathamhouse.org,https://www.chathamhouse.org/path/83/feed.xml,,,
-European foreign policy,Istituto Affari Internazionali (IAI),iai.it,,,it:IT,
-European foreign policy,ISPI,ispionline.it,,,it:IT,
-European foreign policy,Elcano Royal Institute,realinstitutoelcano.org,,,es:ES,
-European foreign policy,Polish Institute of International Affairs (PISM),pism.pl,,,,
-European foreign policy,Finnish Institute of International Affairs (FIIA),fiia.fi,,,,
-European foreign policy,Swedish Institute of International Affairs (UI),ui.se,,,,
-European foreign policy,Danish Institute for International Studies (DIIS),diis.dk,,,,
-European foreign policy,Austrian Institute for International Affairs (oiip),oiip.ac.at,,,,
-European foreign policy,German Marshall Fund (GMF),gmfus.org,,,,
-European foreign policy,Friends of Europe,friendsofeurope.org,,,,
-European foreign policy,Norwegian Institute of International Affairs (NUPI),nupi.no,,,,
-International technology updates,MIT Technology Review,technologyreview.com,,,,
-International technology updates,Wired,wired.com,,,,
-International technology updates,Ars Technica,arstechnica.com,,,,
-International technology updates,The Verge,theverge.com,,,,
-International technology updates,Rest of World,restofworld.org,,,,
-International technology updates,IEEE Spectrum,spectrum.ieee.org,,,,
-International technology updates,Nature News,nature.com/news,,,,
-International technology updates,TechCrunch,techcrunch.com,,,,
-International technology updates,Tech.eu,tech.eu,https://tech.eu/feed/,,,
-International technology updates,Stratechery,stratechery.com,,,,
-International technology updates,ITU,itu.int,,,,
-International technology updates,Australian Strategic Policy Institute (ASPI),aspi.org.au,https://www.aspi.org.au/feed/,,,
-International technology updates,SEMI,semi.org,,,,"""SEMI"" semiconductor industry association"
-International technology updates,European Patent Office (EPO),epo.org,,,,
-International technology updates,WIPO,wipo.int,,,,
-International geopolitics & geoeconomics,CSIS,csis.org,,,,
-International geopolitics & geoeconomics,Brookings Institution,brookings.edu,,,,
-International geopolitics & geoeconomics,Council on Foreign Relations (CFR),cfr.org,,,,
-International geopolitics & geoeconomics,Atlantic Council (GeoEconomics Center),atlanticcouncil.org,,,,
-International geopolitics & geoeconomics,Foreign Affairs,foreignaffairs.com,,,,
-International geopolitics & geoeconomics,Foreign Policy,foreignpolicy.com,,,,
-International geopolitics & geoeconomics,Lowy Institute,lowyinstitute.org,,,,
-International geopolitics & geoeconomics,Observer Research Foundation (ORF),orfonline.org,,,,
-International geopolitics & geoeconomics,MERICS,merics.org,,,,
-International geopolitics & geoeconomics,Rhodium Group,rhg.com,,,,
-International geopolitics & geoeconomics,Eurasia Group,eurasiagroup.net,,,,
-International geopolitics & geoeconomics,Kiel Institute for the World Economy,ifw-kiel.de,,,,
-International geopolitics & geoeconomics,Hinrich Foundation,hinrichfoundation.com,,,,
-International geopolitics & geoeconomics,The Diplomat,thediplomat.com,,,,
-International geopolitics & geoeconomics,South African Institute of International Affairs (SAIIA),saiia.org.za,,,,
-International conflict & wars,International Crisis Group,crisisgroup.org,https://www.crisisgroup.org/rss,,,
-International conflict & wars,ACLED,acleddata.com,,,,
-International conflict & wars,SIPRI,sipri.org,,,,
-International conflict & wars,Institute for the Study of War (ISW),understandingwar.org,,,,
-International conflict & wars,Uppsala Conflict Data Program (UCDP),ucdp.uu.se,,,,
-International conflict & wars,ICRC,icrc.org,,,,
-International conflict & wars,ReliefWeb (UN OCHA),reliefweb.int,,,,
-International conflict & wars,War on the Rocks,warontherocks.com,,,,
-International conflict & wars,Small Arms Survey,smallarmssurvey.org,,,,
-International conflict & wars,Bellingcat,bellingcat.com,,,,
-International conflict & wars,Geneva Centre for Security Policy (GCSP),gcsp.ch,,,,
-International conflict & wars,Peace Research Institute Oslo (PRIO),prio.org,,,,
-International conflict & wars,Berghof Foundation,berghof-foundation.org,,,,
-International conflict & wars,Conflict Armament Research,conflictarm.com,,,,
-International conflict & wars,Global Centre for the Responsibility to Protect,globalr2p.org,,,,
-International political events,Human Rights Watch,hrw.org,,,,
-International political events,Amnesty International,amnesty.org,,,,
-International political events,International IDEA,idea.int,,,,
-International political events,Freedom House,freedomhouse.org,,,,
-International political events,V-Dem Institute,v-dem.net,,,,
-International political events,IFES,ifes.org,,,,"""International Foundation for Electoral Systems"""
-International political events,ElectionGuide (IFES),electionguide.org,,,,
-International political events,OSCE ODIHR,osce.org/odihr,,,,
-International political events,CIVICUS,civicus.org,,,,
-International political events,UN Human Rights Office (OHCHR),ohchr.org,,,,"""OHCHR"" OR ""UN human rights office"""
-International political events,Council of Europe,coe.int,,,,
-International political events,Transparency International,transparency.org,,,,
-International political events,Reporters Without Borders (RSF),rsf.org,,,,
-International political events,openDemocracy,opendemocracy.net,,,,
-International political events,Access Now,accessnow.org,,,,
-UN & global governance,UN News,news.un.org,,,,
-UN & global governance,Security Council Report,securitycouncilreport.org,,,,
-UN & global governance,UNDP,undp.org,,,,
-UN & global governance,UNHCR,unhcr.org,,,,
-UN & global governance,UNESCO,unesco.org,,,,
-UN & global governance,WHO,who.int,,,,
-UN & global governance,ILO,ilo.org,,,,
-UN & global governance,UNICEF,unicef.org,,,,
-UN & global governance,UN Global Compact,unglobalcompact.org,,,,
-UN & global governance,PassBlue,passblue.com,,,,
-UN & global governance,International Peace Institute (IPI),ipinst.org,,,,
-UN & global governance,United Nations University (UNU),unu.edu,,,,
-UN & global governance,Stimson Center,stimson.org,,,,
-UN & global governance,Geneva Graduate Institute – Global Governance Centre,graduateinstitute.ch,,,,
-UN & global governance,Devex,devex.com,,,,
-Climate change & resilience,IPCC,ipcc.ch,https://www.ipcc.ch/feed/,,,
-Climate change & resilience,UNFCCC,unfccc.int,,,,
-Climate change & resilience,UNEP,unep.org,,,,
-Climate change & resilience,Carbon Brief,carbonbrief.org,,,,
-Climate change & resilience,World Resources Institute (WRI),wri.org,,,,
-Climate change & resilience,Climate Action Tracker,climateactiontracker.org,,,,
-Climate change & resilience,Potsdam Institute for Climate Impact Research (PIK),pik-potsdam.de,,,,
-Climate change & resilience,European Environment Agency (EEA),eea.europa.eu,,,,
-Climate change & resilience,Copernicus Climate Change Service,climate.copernicus.eu,,,,
-Climate change & resilience,Global Center on Adaptation (GCA),gca.org,,,,
-Climate change & resilience,E3G,e3g.org,,,,
-Climate change & resilience,IISD (Earth Negotiations Bulletin),iisd.org,,,,"""IISD"" OR ""Earth Negotiations Bulletin"""
-Climate change & resilience,Grantham Research Institute (LSE),lse.ac.uk/granthaminstitute,,,,
-Climate change & resilience,Climate Policy Initiative,climatepolicyinitiative.org,,,,
-Climate change & resilience,UNDRR / PreventionWeb,undrr.org,,,,
-Climate change & resilience,Deltares,deltares.nl,,,,
-International technology & AI,OECD.AI Policy Observatory,oecd.ai,,,,
-International technology & AI,Stanford HAI,hai.stanford.edu,,,,
-International technology & AI,AI Now Institute,ainowinstitute.org,,,,
-International technology & AI,Ada Lovelace Institute,adalovelaceinstitute.org,,,,
-International technology & AI,Epoch AI,epoch.ai,,,,
-International technology & AI,CSET (Georgetown),cset.georgetown.edu,,,,
-International technology & AI,EU AI Act Newsletter (Future of Life Institute),artificialintelligenceact.eu,,,,
-International technology & AI,European Commission – AI Office,digital-strategy.ec.europa.eu,,,,
-International technology & AI,The Batch (DeepLearning.AI),deeplearning.ai/the-batch,,,,"""DeepLearning.AI"""
-International technology & AI,Centre for the Governance of AI (GovAI),governance.ai,,,,
-International technology & AI,AlgorithmWatch,algorithmwatch.org,,,,
-International technology & AI,UK AI Security Institute,aisi.gov.uk,,,,
-International technology & AI,Partnership on AI,partnershiponai.org,,,,
-International technology & AI,interface (formerly SNV),interface-eu.org,,,,
-International technology & AI,Hugging Face Blog,huggingface.co/blog,,,,
-Asia–Europe & Global South,Asia-Europe Foundation (ASEF),asef.org,,,,
-Asia–Europe & Global South,ASEAN Secretariat,asean.org,,,,
-Asia–Europe & Global South,African Union,au.int,,,,
-Asia–Europe & Global South,Gateway House,gatewayhouse.in,,,,
-Asia–Europe & Global South,ICRIER,icrier.org,,,,
-Asia–Europe & Global South,Institute for Security Studies (ISS Africa),issafrica.org,,,,
-Asia–Europe & Global South,South African Reserve Bank,resbank.co.za,,,,
-Asia–Europe & Global South,European Think-tanks Group (ETTG),ettg.eu,,,,
-Asia–Europe & Global South,ISEAS–Yusof Ishak Institute,iseas.edu.sg,,,,
-Asia–Europe & Global South,ECDPM,ecdpm.org,,,,
-Dutch government & policy,Rijksoverheid,rijksoverheid.nl,,,,
-Dutch government & policy,Tweede Kamer,tweedekamer.nl,,,,
-Dutch government & policy,WRR (Scientific Council for Government Policy),wrr.nl,,,,
-Dutch government & policy,SER (Social and Economic Council),ser.nl,,,,
-Dutch government & policy,PBL Netherlands Environmental Assessment Agency,pbl.nl,,,,
-Dutch government & policy,SCP Netherlands Institute for Social Research,scp.nl,,,,
-Dutch government & policy,CBS Statistics Netherlands,cbs.nl,,,,
-Dutch government & policy,Raad van State,raadvanstate.nl,,,,
-Cities & local governance,VNG (Association of Netherlands Municipalities),vng.nl,,,,
-Cities & local governance,Eurocities,eurocities.eu,,,,
-Cities & local governance,European Committee of the Regions,cor.europa.eu,,,,
-Cities & local governance,"OECD Centre for Entrepreneurship, SMEs, Regions and Cities",oecd.org/cfe,,,,"""OECD"" (cities OR regions OR SMEs)"
-Cities & local governance,Platform31,platform31.nl,,,,
-Cities & local governance,Gemeente Utrecht,utrecht.nl,,,,
-Migration & social cohesion,Migration Policy Institute (MPI),migrationpolicy.org,,,,
-Migration & social cohesion,ICMPD,icmpd.org,,,,
-Migration & social cohesion,IOM,iom.int,https://www.iom.int/press-room/news/rss.xml,,,
-Migration & social cohesion,Migration Policy Group,migpolgroup.com,,,,
-Migration & social cohesion,EU Fundamental Rights Agency (FRA),fra.europa.eu,,,,
-Migration & social cohesion,Movisie,movisie.nl,,,,
-Migration & social cohesion,Kennisplatform Inclusief Samenleven (KIS),kis.nl,,,,
-Responsible business & ESG,EFRAG,efrag.org,,,,
-Responsible business & ESG,IFRS Foundation (ISSB),ifrs.org,,,,
-Responsible business & ESG,ESMA,esma.europa.eu,,,,
-Responsible business & ESG,OECD Responsible Business Conduct,mneguidelines.oecd.org,,,,"""OECD"" (""due diligence"" OR ""responsible business"")"
-Responsible business & ESG,Business & Human Rights Resource Centre,business-humanrights.org,https://www.business-humanrights.org/en/feeds/latest-news/3/,,,
-Responsible business & ESG,Shift,shiftproject.org,,,,
-Responsible business & ESG,World Benchmarking Alliance,worldbenchmarkingalliance.org,,,,
-Culture & creative economy,Culture Action Europe,cultureactioneurope.org,,,,
-Culture & creative economy,EUNIC,eunicglobal.eu,,,,
-Culture & creative economy,Creative Europe (European Commission),culture.ec.europa.eu,,,,
-Culture & creative economy,KEA European Affairs,keanet.eu,,,,
-Culture & creative economy,Creative Industries Fund NL,stimuleringsfonds.nl,,,,
-Culture & creative economy,ASEF culture360,culture360.asef.org,,,,
-Data for public good,Our World in Data,ourworldindata.org,,,,
-Data for public good,data.europa.eu,data.europa.eu,,,,
-Data for public good,UN SDG Data (UN Statistics Division),unstats.un.org/sdgs,,,,
-Data for public good,The GovLab,thegovlab.org,,,,
-Data for public good,Open Data Institute,theodi.org,,,,
-Public sector innovation,OECD Observatory of Public Sector Innovation (OPSI),oecd-opsi.org,,,,
-Public sector innovation,Apolitical,apolitical.co,,,,
-Public sector innovation,Nesta,nesta.org.uk,,,,
-Public sector innovation,Bertelsmann Stiftung,bertelsmann-stiftung.de,,,,
+theme,organisation,website,feed_url,priority,news_language,news_query,news_fallback
+European business & finance,BusinessEurope,businesseurope.eu,,,,,
+European business & finance,Eurochambres,eurochambres.eu,,,,,
+European business & finance,European Round Table for Industry (ERT),ert.eu,,,,,
+European business & finance,AmCham EU,amchameu.eu,,,,,
+European business & finance,SMEunited,smeunited.eu,,,,,
+European business & finance,Invest Europe,investeurope.eu,,,,,
+European business & finance,Sifted,sifted.eu,,,,,
+European business & finance,Atomico,atomico.com,,,,,
+European business & finance,BDI (Federation of German Industries),bdi.eu,,,,,
+European business & finance,MEDEF,medef.com,,,fr:FR,,
+European business & finance,VNO-NCW,vno-ncw.nl,,,,,
+European business & finance,Confindustria,confindustria.it,,,,,
+European business & finance,Eurofound,eurofound.europa.eu,,,,,
+European business & finance,European Investment Bank (EIB),eib.org,,,,,
+European business & finance,European Commission – DG GROW,single-market-economy.ec.europa.eu,,,,,
+European business & finance,De Nederlandsche Bank (DNB),dnb.nl,https://www.dnb.nl/nl/rss/16451/6882,,,,
+European business & finance,AFM,afm.nl,,,,,
+European business & finance,CPB Netherlands Bureau for Economic Policy Analysis,cpb.nl,,,,,
+European business & finance,Het Financieele Dagblad,fd.nl,,,,,
+European business & finance,ING Think,think.ing.com,,,,,
+European business & finance,Deutsche Bundesbank,bundesbank.de,,,,,
+European business & finance,BaFin,bafin.de,https://www.bafin.de/DE/service/rss/_function/RSS_Massnahmen.xml?nn=150166,,,,
+European business & finance,ifo Institute,ifo.de,,,,,
+European business & finance,Handelsblatt,handelsblatt.com,,,,,
+European business & finance,Oesterreichische Nationalbank (OeNB),oenb.at,,,,,
+European business & finance,WIFO,wifo.ac.at,,,,,
+European business & finance,Swiss National Bank (SNB),snb.ch,,,,,
+European business & finance,FINMA,finma.ch,,,,,
+European business & finance,KOF Swiss Economic Institute,kof.ethz.ch,,,,,
+European business & finance,Neue Zürcher Zeitung (NZZ),nzz.ch,,,,,
+European affairs,NATO,nato.int,,,,,
+European affairs,EU Institute for Security Studies (EUISS),iss.europa.eu,,,,,
+European affairs,IISS,iiss.org,,,,,
+European affairs,RUSI,rusi.org,,,,,
+European affairs,Clingendael,clingendael.org,,,nl:NL,,
+European affairs,The Hague Centre for Strategic Studies (HCSS),hcss.nl,,,,,
+European affairs,SWP – German Institute for International and Security Affairs,swp-berlin.org,,,,,
+European affairs,DGAP – German Council on Foreign Relations,dgap.org,,,,,
+European affairs,IFRI,ifri.org,,,,,
+European affairs,Carnegie Europe,carnegieendowment.org/europe,,,,,
+European affairs,Centre for European Reform (CER),cer.eu,,,,,
+European affairs,European Defence Agency (EDA),eda.europa.eu,,,,,
+European affairs,OSCE,osce.org,,,,,
+European affairs,Munich Security Conference,securityconference.org,,,,,
+European affairs,European Leadership Network (ELN),europeanleadershipnetwork.org,,,,,
+European affairs,European Commission – Press Corner,ec.europa.eu/commission/presscorner,,,,,
+European affairs,European Parliament,europarl.europa.eu,,,,,
+European affairs,Council of the EU,consilium.europa.eu,https://www.consilium.europa.eu/en/rss/pressreleases.ashx,,,,
+European affairs,Court of Justice of the EU (CJEU),curia.europa.eu,,,,,
+European affairs,EUR-Lex,eur-lex.europa.eu,,,,,
+European affairs,European Central Bank (ECB),ecb.europa.eu,,,,,
+European affairs,Eurostat,ec.europa.eu/eurostat,,,,,
+European affairs,European Parliamentary Research Service (EPRS),epthinktank.eu,,,,,
+European affairs,Euractiv,euractiv.com,,,,,
+European affairs,Politico Europe,politico.eu,,,,,
+European affairs,EUobserver,euobserver.com,,,,,
+European affairs,European Policy Centre (EPC),epc.eu,,,,,
+European affairs,CEPS,ceps.eu,,,,,
+European affairs,Jacques Delors Institute,institutdelors.eu,,,,,
+European affairs,Bruegel,bruegel.org,,,,,
+European affairs,European External Action Service (EEAS),eeas.europa.eu,,,,,
+European affairs,European Council on Foreign Relations (ECFR),ecfr.eu,,,,,
+European affairs,Egmont Institute,egmontinstitute.be,,,,,
+European affairs,Chatham House,chathamhouse.org,https://www.chathamhouse.org/path/83/feed.xml,,,,
+European affairs,Istituto Affari Internazionali (IAI),iai.it,,,it:IT,,
+European affairs,ISPI,ispionline.it,,,it:IT,,
+European affairs,Elcano Royal Institute,realinstitutoelcano.org,,,es:ES,,
+European affairs,Polish Institute of International Affairs (PISM),pism.pl,,,,,
+European affairs,Finnish Institute of International Affairs (FIIA),fiia.fi,,,,,
+European affairs,Swedish Institute of International Affairs (UI),ui.se,,,,,
+European affairs,Danish Institute for International Studies (DIIS),diis.dk,,,,,
+European affairs,Austrian Institute for International Affairs (oiip),oiip.ac.at,,,,,
+European affairs,German Marshall Fund (GMF),gmfus.org,,,,,
+European affairs,Friends of Europe,friendsofeurope.org,,,,,
+European affairs,Norwegian Institute of International Affairs (NUPI),nupi.no,,,,,
+European affairs,Rijksoverheid,rijksoverheid.nl,,,,,
+European affairs,Tweede Kamer,tweedekamer.nl,,,,,
+European affairs,WRR (Scientific Council for Government Policy),wrr.nl,,,,,
+European affairs,SER (Social and Economic Council),ser.nl,,,,,
+European affairs,PBL Netherlands Environmental Assessment Agency,pbl.nl,,,,,
+European affairs,SCP Netherlands Institute for Social Research,scp.nl,,,,,
+European affairs,CBS Statistics Netherlands,cbs.nl,,,,,
+European affairs,Raad van State,raadvanstate.nl,,,,,
+International business affairs,WTO,wto.org,,,,,
+International business affairs,UNCTAD,unctad.org,,,,,
+International business affairs,International Chamber of Commerce (ICC),iccwbo.org,,,,,
+International business affairs,OECD,oecd.org,,,,,
+International business affairs,World Economic Forum,weforum.org,,,,,
+International business affairs,Harvard Business Review,hbr.org,,,,,
+International business affairs,McKinsey Global Institute,mckinsey.com/mgi,,,,,
+International business affairs,Financial Times,ft.com,,,,,
+International business affairs,The Economist,economist.com,https://www.economist.com/europe/rss.xml | https://www.economist.com/international/rss.xml | https://www.economist.com/finance-and-economics/rss.xml | https://www.economist.com/business/rss.xml | https://www.economist.com/leaders/rss.xml,,,,
+International business affairs,Reuters Business,reuters.com/business,,,,site:reuters.com Europe business,
+International business affairs,Peterson Institute for International Economics (PIIE),piie.com,,,,,
+International business affairs,Global Trade Alert,globaltradealert.org,,,,,
+International business affairs,fDi Intelligence,fdiintelligence.com,,,,,
+International business affairs,International Trade Centre (ITC),intracen.org,,,,,
+International business affairs,Nikkei Asia,asia.nikkei.com,,,,,
+International business affairs,International Energy Agency (IEA),iea.org,,,,,
+International business affairs,IRENA,irena.org,https://www.irena.org/iapi/rssfeed/News | https://www.irena.org/iapi/rssfeed/Publications,,,,
+International business affairs,OPEC,opec.org,,,,,
+International business affairs,US Energy Information Administration (EIA),eia.gov,,,,,
+International business affairs,Oxford Institute for Energy Studies,oxfordenergy.org,,,,,
+International business affairs,Ember,ember-energy.org,,,,,
+International business affairs,ACER,acer.europa.eu,,,,,
+International business affairs,ENTSO-E,entsoe.eu,,,,,
+International business affairs,ENTSOG,entsog.eu,,,,,
+International business affairs,Center on Global Energy Policy (Columbia),energypolicy.columbia.edu,,,,,
+International business affairs,Energy Institute,energyinst.org,,,,"""Energy Institute"" ""Statistical Review""",
+International business affairs,S&P Global Commodity Insights,spglobal.com/commodityinsights,https://www.spglobal.com/energy/en/rss/natural-gas,,,,
+International business affairs,Argus Media,argusmedia.com,,,,,
+International business affairs,Clean Energy Wire,cleanenergywire.org,,,,,
+International business affairs,BloombergNEF,about.bnef.com,,,,,
+International business affairs,IMF,imf.org,,,,,
+International business affairs,World Bank,worldbank.org,,,,,
+International business affairs,Bank for International Settlements (BIS),bis.org,,,,,
+International business affairs,Financial Stability Board (FSB),fsb.org,,,,,
+International business affairs,New Development Bank (BRICS),ndb.int,,,,,
+International business affairs,Asian Infrastructure Investment Bank (AIIB),aiib.org,,,,,
+International business affairs,African Development Bank (AfDB),afdb.org,https://www.afdb.org/en/news-and-events/rss,,,,
+International business affairs,Asian Development Bank (ADB),adb.org,,,,,
+International business affairs,Inter-American Development Bank (IDB),iadb.org,,,,,
+International business affairs,EBRD,ebrd.com,,,,,
+International business affairs,Institute of International Finance (IIF),iif.com,,,,,
+International business affairs,Center for Global Development (CGD),cgdev.org,,,,,
+International business affairs,ODI Global,odi.org,,,,,
+International business affairs,OMFIF,omfif.org,,,,,
+International business affairs,Bretton Woods Project,brettonwoodsproject.org,,,,,
+International business affairs,EFRAG,efrag.org,,,,,
+International business affairs,IFRS Foundation (ISSB),ifrs.org,,,,,
+International business affairs,ESMA,esma.europa.eu,,,,,
+International business affairs,OECD Responsible Business Conduct,mneguidelines.oecd.org,,,,"""OECD"" (""due diligence"" OR ""responsible business"")",
+International business affairs,Business & Human Rights Resource Centre,business-humanrights.org,https://www.business-humanrights.org/en/feeds/latest-news/3/,,,,
+International business affairs,Shift,shiftproject.org,,,,,
+International business affairs,World Benchmarking Alliance,worldbenchmarkingalliance.org,,,,,
+International political affairs,CSIS,csis.org,,,,,
+International political affairs,Brookings Institution,brookings.edu,,,,,
+International political affairs,Council on Foreign Relations (CFR),cfr.org,,,,,
+International political affairs,Atlantic Council (GeoEconomics Center),atlanticcouncil.org,,,,,
+International political affairs,Foreign Affairs,foreignaffairs.com,,,,,
+International political affairs,Foreign Policy,foreignpolicy.com,,,,,
+International political affairs,Lowy Institute,lowyinstitute.org,,,,,
+International political affairs,Observer Research Foundation (ORF),orfonline.org,,,,,
+International political affairs,MERICS,merics.org,,,,,
+International political affairs,Rhodium Group,rhg.com,,,,,
+International political affairs,Eurasia Group,eurasiagroup.net,,,,,
+International political affairs,Kiel Institute for the World Economy,ifw-kiel.de,,,,,
+International political affairs,Hinrich Foundation,hinrichfoundation.com,,,,,
+International political affairs,The Diplomat,thediplomat.com,,,,,
+International political affairs,South African Institute of International Affairs (SAIIA),saiia.org.za,,,,,
+International political affairs,International Crisis Group,crisisgroup.org,https://www.crisisgroup.org/rss,,,,
+International political affairs,ACLED,acleddata.com,,,,,
+International political affairs,SIPRI,sipri.org,,,,,
+International political affairs,Institute for the Study of War (ISW),understandingwar.org,,,,,
+International political affairs,Uppsala Conflict Data Program (UCDP),ucdp.uu.se,,,,,
+International political affairs,ICRC,icrc.org,,,,,
+International political affairs,ReliefWeb (UN OCHA),reliefweb.int,,,,,
+International political affairs,War on the Rocks,warontherocks.com,,,,,
+International political affairs,Small Arms Survey,smallarmssurvey.org,,,,,
+International political affairs,Bellingcat,bellingcat.com,,,,,
+International political affairs,Geneva Centre for Security Policy (GCSP),gcsp.ch,,,,,
+International political affairs,Peace Research Institute Oslo (PRIO),prio.org,,,,,
+International political affairs,Berghof Foundation,berghof-foundation.org,,,,,
+International political affairs,Conflict Armament Research,conflictarm.com,,,,,
+International political affairs,Global Centre for the Responsibility to Protect,globalr2p.org,,,,,
+International political affairs,Human Rights Watch,hrw.org,,,,,
+International political affairs,Amnesty International,amnesty.org,,,,,
+International political affairs,International IDEA,idea.int,,,,,
+International political affairs,Freedom House,freedomhouse.org,,,,,
+International political affairs,V-Dem Institute,v-dem.net,,,,,
+International political affairs,IFES,ifes.org,,,,"""International Foundation for Electoral Systems""",
+International political affairs,ElectionGuide (IFES),electionguide.org,,,,,
+International political affairs,OSCE ODIHR,osce.org/odihr,,,,,
+International political affairs,CIVICUS,civicus.org,,,,,
+International political affairs,UN Human Rights Office (OHCHR),ohchr.org,,,,"""OHCHR"" OR ""UN human rights office""",
+International political affairs,Council of Europe,coe.int,,,,,
+International political affairs,Transparency International,transparency.org,,,,,
+International political affairs,Reporters Without Borders (RSF),rsf.org,,,,,
+International political affairs,openDemocracy,opendemocracy.net,,,,,
+International political affairs,Access Now,accessnow.org,,,,,
+International political affairs,UN News,news.un.org,,,,,
+International political affairs,Security Council Report,securitycouncilreport.org,,,,,
+International political affairs,UNDP,undp.org,,,,,
+International political affairs,UNHCR,unhcr.org,,,,,
+International political affairs,UNESCO,unesco.org,,,,,
+International political affairs,WHO,who.int,,,,,
+International political affairs,ILO,ilo.org,,,,,
+International political affairs,UNICEF,unicef.org,,,,,
+International political affairs,UN Global Compact,unglobalcompact.org,,,,,
+International political affairs,PassBlue,passblue.com,,,,,
+International political affairs,International Peace Institute (IPI),ipinst.org,,,,,
+International political affairs,United Nations University (UNU),unu.edu,,,,,
+International political affairs,Stimson Center,stimson.org,,,,,
+International political affairs,Geneva Graduate Institute – Global Governance Centre,graduateinstitute.ch,,,,,
+International political affairs,Devex,devex.com,,,,,
+International political affairs,IPCC,ipcc.ch,https://www.ipcc.ch/feed/,,,,
+International political affairs,UNFCCC,unfccc.int,,,,,
+International political affairs,UNEP,unep.org,,,,,
+International political affairs,Carbon Brief,carbonbrief.org,,,,,
+International political affairs,World Resources Institute (WRI),wri.org,,,,,
+International political affairs,Climate Action Tracker,climateactiontracker.org,,,,,
+International political affairs,Potsdam Institute for Climate Impact Research (PIK),pik-potsdam.de,,,,,
+International political affairs,European Environment Agency (EEA),eea.europa.eu,,,,,
+International political affairs,Copernicus Climate Change Service,climate.copernicus.eu,,,,,
+International political affairs,Global Center on Adaptation (GCA),gca.org,,,,,
+International political affairs,E3G,e3g.org,,,,,
+International political affairs,IISD (Earth Negotiations Bulletin),iisd.org,,,,"""IISD"" OR ""Earth Negotiations Bulletin""",
+International political affairs,Grantham Research Institute (LSE),lse.ac.uk/granthaminstitute,,,,,
+International political affairs,Climate Policy Initiative,climatepolicyinitiative.org,,,,,
+International political affairs,UNDRR / PreventionWeb,undrr.org,,,,,
+International political affairs,Deltares,deltares.nl,,,,,
+International political affairs,Asia-Europe Foundation (ASEF),asef.org,,,,,
+International political affairs,ASEAN Secretariat,asean.org,,,,,
+International political affairs,African Union,au.int,,,,,
+International political affairs,Gateway House,gatewayhouse.in,,,,,
+International political affairs,ICRIER,icrier.org,,,,,
+International political affairs,Institute for Security Studies (ISS Africa),issafrica.org,,,,,
+International political affairs,South African Reserve Bank,resbank.co.za,,,,,
+International political affairs,European Think-tanks Group (ETTG),ettg.eu,,,,,
+International political affairs,ISEAS–Yusof Ishak Institute,iseas.edu.sg,,,,,
+International political affairs,ECDPM,ecdpm.org,,,,,
+Technology & AI,MIT Technology Review,technologyreview.com,,,,,
+Technology & AI,Wired,wired.com,,,,,
+Technology & AI,Ars Technica,arstechnica.com,,,,,
+Technology & AI,The Verge,theverge.com,,,,,
+Technology & AI,Rest of World,restofworld.org,,,,,
+Technology & AI,IEEE Spectrum,spectrum.ieee.org,,,,,
+Technology & AI,Nature News,nature.com/news,,,,,
+Technology & AI,TechCrunch,techcrunch.com,,,,,
+Technology & AI,Tech.eu,tech.eu,https://tech.eu/feed/,,,,
+Technology & AI,Stratechery,stratechery.com,,,,,
+Technology & AI,ITU,itu.int,,,,,
+Technology & AI,Australian Strategic Policy Institute (ASPI),aspi.org.au,https://www.aspi.org.au/feed/,,,,
+Technology & AI,SEMI,semi.org,,,,"""SEMI"" semiconductor industry association",
+Technology & AI,European Patent Office (EPO),epo.org,,,,,
+Technology & AI,WIPO,wipo.int,,,,,
+Technology & AI,OECD.AI Policy Observatory,oecd.ai,,,,,
+Technology & AI,Stanford HAI,hai.stanford.edu,,,,,
+Technology & AI,AI Now Institute,ainowinstitute.org,,,,,
+Technology & AI,Ada Lovelace Institute,adalovelaceinstitute.org,,,,,
+Technology & AI,Epoch AI,epoch.ai,,,,,
+Technology & AI,CSET (Georgetown),cset.georgetown.edu,,,,,
+Technology & AI,EU AI Act Newsletter (Future of Life Institute),artificialintelligenceact.eu,,,,,
+Technology & AI,European Commission – AI Office,digital-strategy.ec.europa.eu,,,,,
+Technology & AI,The Batch (DeepLearning.AI),deeplearning.ai/the-batch,,,,"""DeepLearning.AI""",
+Technology & AI,Centre for the Governance of AI (GovAI),governance.ai,,,,,
+Technology & AI,AlgorithmWatch,algorithmwatch.org,,,,,
+Technology & AI,UK AI Security Institute,aisi.gov.uk,,,,,
+Technology & AI,Partnership on AI,partnershiponai.org,,,,,
+Technology & AI,interface (formerly SNV),interface-eu.org,,,,,
+Technology & AI,Hugging Face Blog,huggingface.co/blog,,,,,
+Technology & AI,Our World in Data,ourworldindata.org,,,,,
+Technology & AI,data.europa.eu,data.europa.eu,,,,,
+Technology & AI,UN SDG Data (UN Statistics Division),unstats.un.org/sdgs,,,,,
+Technology & AI,The GovLab,thegovlab.org,,,,,
+Technology & AI,Open Data Institute,theodi.org,,,,,
+Cities & local governance,VNG (Association of Netherlands Municipalities),vng.nl,,,,,
+Cities & local governance,Eurocities,eurocities.eu,,,,,
+Cities & local governance,European Committee of the Regions,cor.europa.eu,,,,,
+Cities & local governance,"OECD Centre for Entrepreneurship, SMEs, Regions and Cities",oecd.org/cfe,,,,"""OECD"" (cities OR regions OR SMEs)",
+Cities & local governance,Platform31,platform31.nl,,,,,
+Cities & local governance,Gemeente Utrecht,utrecht.nl,,,,,
+Migration & social cohesion,Migration Policy Institute (MPI),migrationpolicy.org,,,,,
+Migration & social cohesion,ICMPD,icmpd.org,,,,,
+Migration & social cohesion,IOM,iom.int,https://www.iom.int/press-room/news/rss.xml,,,,
+Migration & social cohesion,Migration Policy Group,migpolgroup.com,,,,,
+Migration & social cohesion,EU Fundamental Rights Agency (FRA),fra.europa.eu,,,,,
+Migration & social cohesion,Movisie,movisie.nl,,,,,
+Migration & social cohesion,Kennisplatform Inclusief Samenleven (KIS),kis.nl,,,,,
+Culture & creative economy,Culture Action Europe,cultureactioneurope.org,,,,,
+Culture & creative economy,EUNIC,eunicglobal.eu,,,,,
+Culture & creative economy,Creative Europe (European Commission),culture.ec.europa.eu,,,,,
+Culture & creative economy,KEA European Affairs,keanet.eu,,,,,
+Culture & creative economy,Creative Industries Fund NL,stimuleringsfonds.nl,,,,,
+Culture & creative economy,ASEF culture360,culture360.asef.org,,,,,
+Public sector innovation,OECD Observatory of Public Sector Innovation (OPSI),oecd-opsi.org,,,,,
+Public sector innovation,Apolitical,apolitical.co,,,,,
+Public sector innovation,Nesta,nesta.org.uk,,,,,
+Public sector innovation,Bertelsmann Stiftung,bertelsmann-stiftung.de,,,,,
+Big Four & professional services,Deloitte,deloitte.com,,core,,,no_feed
+Big Four & professional services,PwC,pwc.com,,core,,,no_feed
+Big Four & professional services,EY,ey.com,,core,,,no_feed
+Big Four & professional services,KPMG,kpmg.com,,core,,,no_feed
+Big Four & professional services,Accenture,accenture.com,,,,,no_feed
+Big Four & professional services,Capgemini Invent,capgemini.com,,,,,no_feed
+Big Four & professional services,BDO,bdo.global,,,,,no_feed
+Big Four & professional services,Grant Thornton,grantthornton.global,,,,,no_feed
+Big Four & professional services,Forvis Mazars,forvismazars.com,,,,,no_feed
+Big Four & professional services,RSM,rsm.global,,,,,no_feed
+Big Four & professional services,Baker Tilly,bakertilly.global,,,,,no_feed
+Big Four & professional services,Sia Partners,sia-partners.com,,,fr:FR,,no_feed
+Big Four & professional services,Wavestone,wavestone.com,,,fr:FR,,no_feed
+Big Four & professional services,AlixPartners,alixpartners.com,,,,,no_feed
+Big Four & professional services,Alvarez & Marsal,alvarezandmarsal.com,,,,,no_feed
+Strategy consulting,McKinsey & Company,mckinsey.com,,core,,,no_feed
+Strategy consulting,Boston Consulting Group (BCG),bcg.com,,core,,,no_feed
+Strategy consulting,Bain & Company,bain.com,,,,,no_feed
+Strategy consulting,Roland Berger,rolandberger.com,,core,,,no_feed
+Strategy consulting,Oliver Wyman,oliverwyman.com,,,,,no_feed
+Strategy consulting,Kearney,kearney.com,,,,,no_feed
+Strategy consulting,Arthur D. Little,adlittle.com,,,,,no_feed
+Strategy consulting,Strategy& (PwC),strategyand.pwc.com,,,,,no_feed
+Strategy consulting,L.E.K. Consulting,lek.com,,,,,no_feed
+Strategy consulting,Simon-Kucher,simon-kucher.com,,,de:DE,,no_feed
+Strategy consulting,Horváth,horvath-partners.com,,,de:DE,,no_feed
+Strategy consulting,Kienbaum,kienbaum.com,,,de:DE,,no_feed
+Strategy consulting,Porsche Consulting,porsche-consulting.com,,,de:DE,,no_feed
+Strategy consulting,The European House – Ambrosetti,ambrosetti.eu,,,it:IT,,no_feed
+Strategy consulting,Implement Consulting Group,implementconsultinggroup.com,,,da:DK,,no_feed
+Political risk & geopolitical advisory,Control Risks,controlrisks.com,,core,,,no_feed
+Political risk & geopolitical advisory,Oxford Analytica,oxan.com,,,,,no_feed
+Political risk & geopolitical advisory,Verisk Maplecroft,maplecroft.com,,,,,no_feed
+Political risk & geopolitical advisory,Global Counsel,global-counsel.com,,core,,,no_feed
+Political risk & geopolitical advisory,Flint Global,flint-global.com,,,,,no_feed
+Political risk & geopolitical advisory,Teneo,teneo.com,,core,,,no_feed
+Political risk & geopolitical advisory,Rasmussen Global,rasmussenglobal.com,,,da:DK,,no_feed
+Political risk & geopolitical advisory,Polityka Insight,politykainsight.pl,,,pl:PL,,no_feed
+Political risk & geopolitical advisory,Hakluyt,hakluyt.com,,,,,no_feed
+Political risk & geopolitical advisory,Economist Intelligence Unit (EIU),eiu.com,,core,,,no_feed
+Political risk & geopolitical advisory,Fitch Solutions (BMI),fitchsolutions.com,,,,,no_feed
+Political risk & geopolitical advisory,S-RM,s-rminform.com,,,,,no_feed
+Political risk & geopolitical advisory,Sibylline,sibylline.co.uk,,,,,no_feed
+Political risk & geopolitical advisory,Dragonfly,dragonflyintelligence.com,,,,,no_feed
+Political risk & geopolitical advisory,Lazard (Geopolitical Advisory),lazard.com,,,,,no_feed
+Public affairs & strategic communications,FTI Consulting,fticonsulting.com,,,,,no_feed
+Public affairs & strategic communications,Brunswick Group,brunswickgroup.com,,,,,no_feed
+Public affairs & strategic communications,Kekst CNC,kekstcnc.com,,,,,no_feed
+Public affairs & strategic communications,FleishmanHillard EU,fleishmanhillard.eu,,,,,no_feed
+Public affairs & strategic communications,Weber Shandwick,webershandwick.com,,,,,no_feed
+Public affairs & strategic communications,APCO Worldwide,apcoworldwide.com,,,,,no_feed
+Public affairs & strategic communications,Kreab,kreab.com,,,,,no_feed
+Public affairs & strategic communications,Hanover Communications,hanovercomms.com,,,,,no_feed
+Public affairs & strategic communications,Rud Pedersen Public Affairs,rudpedersen.com,,,da:DK,,no_feed
+Public affairs & strategic communications,Edelman,edelman.com,,,,,no_feed
+Public affairs & strategic communications,Interel,interelgroup.com,,,,,no_feed
+Public affairs & strategic communications,FIPRA,fipra.com,,,,,no_feed
+Public affairs & strategic communications,Grayling,grayling.com,,,,,no_feed
+Public affairs & strategic communications,Instinctif Partners,instinctif.com,,,,,no_feed
+Public affairs & strategic communications,EPPA,eppa.com,,,,,no_feed
+Public sector & policy consulting,Berenschot,berenschot.nl,,core,nl:NL,,no_feed
+Public sector & policy consulting,Andersson Elffers Felix (AEF),aef.nl,,,nl:NL,,no_feed
+Public sector & policy consulting,Twynstra Gudde,twynstragudde.nl,,,nl:NL,,no_feed
+Public sector & policy consulting,Ecorys,ecorys.com,,,,,no_feed
+Public sector & policy consulting,Rebel Group,rebelgroup.com,,,nl:NL,,no_feed
+Public sector & policy consulting,KWINK groep,kwinkgroep.nl,,,nl:NL,,no_feed
+Public sector & policy consulting,Panteia,panteia.nl,,,nl:NL,,no_feed
+Public sector & policy consulting,Prognos,prognos.com,,,de:DE,,no_feed
+Public sector & policy consulting,PD – Partnerschaft Deutschland,pd-g.de,,,de:DE,,no_feed
+Public sector & policy consulting,Ramboll Management Consulting,ramboll.com,,,,,no_feed
+Public sector & policy consulting,Technopolis Group,technopolis-group.com,,,,,no_feed
+Public sector & policy consulting,PA Consulting,paconsulting.com,,,,,no_feed
+Public sector & policy consulting,Civitta,civitta.com,,,en:GB,,no_feed
+Public sector & policy consulting,Milieu Consulting,milieu.be,,,,,no_feed
+Public sector & policy consulting,t33,t33.it,,,it:IT,,no_feed
+Economic consulting & macro research,Oxford Economics,oxfordeconomics.com,,core,,,no_feed
+Economic consulting & macro research,Capital Economics,capitaleconomics.com,,core,,,no_feed
+Economic consulting & macro research,Frontier Economics,frontier-economics.com,,,,,no_feed
+Economic consulting & macro research,Oxera,oxera.com,,,,,no_feed
+Economic consulting & macro research,Copenhagen Economics,copenhageneconomics.com,,,,,no_feed
+Economic consulting & macro research,Compass Lexecon,compasslexecon.com,,,,,no_feed
+Economic consulting & macro research,NERA Economic Consulting,nera.com,,,,,no_feed
+Economic consulting & macro research,Cambridge Econometrics,camecon.com,,,,,no_feed
+Economic consulting & macro research,SEO Amsterdam Economics,seo.nl,,,nl:NL,,no_feed
+Economic consulting & macro research,Pantheon Macroeconomics,pantheonmacro.com,,,,,no_feed
+Economic consulting & macro research,TS Lombard,tslombard.com,,,,,no_feed
+Economic consulting & macro research,Europe Economics,europe-economics.com,,,,,no_feed
+Economic consulting & macro research,BAK Economics,bak-economics.com,,,de:CH,,no_feed
+Economic consulting & macro research,wiiw (Vienna Institute for International Economic Studies),wiiw.ac.at,,,,,no_feed
+Economic consulting & macro research,Fathom Consulting,fathom-consulting.com,,,,,no_feed
+"Market intelligence, analytics & polling",Gartner,gartner.com,,,,,no_feed
+"Market intelligence, analytics & polling",IDC,idc.com,,,,,no_feed
+"Market intelligence, analytics & polling",Forrester,forrester.com,,,,,no_feed
+"Market intelligence, analytics & polling",Euromonitor International,euromonitor.com,,,,,no_feed
+"Market intelligence, analytics & polling",GlobalData,globaldata.com,,,,,no_feed
+"Market intelligence, analytics & polling",Statista,statista.com,,,,,no_feed
+"Market intelligence, analytics & polling",Ipsos,ipsos.com,,,,,no_feed
+"Market intelligence, analytics & polling",Kantar,kantar.com,,,,,no_feed
+"Market intelligence, analytics & polling",YouGov,yougov.com,,,,,no_feed
+"Market intelligence, analytics & polling",Verian (formerly Kantar Public),veriangroup.com,,,,,no_feed
+"Market intelligence, analytics & polling",GfK (NIQ),gfk.com,,,,,no_feed
+"Market intelligence, analytics & polling",Ifop,ifop.com,,,fr:FR,,no_feed
+"Market intelligence, analytics & polling",Infratest dimap,infratest-dimap.de,,,de:DE,,no_feed
+"Market intelligence, analytics & polling",I&O Research,ioresearch.nl,,,nl:NL,,no_feed
+"Market intelligence, analytics & polling",Sustainalytics,sustainalytics.com,,,,,no_feed
+Bank research & asset managers,Goldman Sachs Insights,goldmansachs.com/insights,,,,,no_feed
+Bank research & asset managers,Morgan Stanley Ideas,morganstanley.com/ideas,,,,,no_feed
+Bank research & asset managers,UBS Chief Investment Office,ubs.com,,,,,no_feed
+Bank research & asset managers,Deutsche Bank Research,dbresearch.com,,,,,no_feed
+Bank research & asset managers,BNP Paribas Economic Research,economic-research.bnpparibas.com,,,,,no_feed
+Bank research & asset managers,Rabobank RaboResearch,rabobank.com,,,,,no_feed
+Bank research & asset managers,ABN AMRO Group Economics,abnamro.com,,,,,no_feed
+Bank research & asset managers,Commerzbank Research,commerzbank.com,,,,,no_feed
+Bank research & asset managers,Allianz Research,allianz.com,,,,,no_feed
+Bank research & asset managers,Amundi Research Center,research-center.amundi.com,,,,,no_feed
+Bank research & asset managers,BlackRock Investment Institute,blackrock.com,,core,,,no_feed
+Bank research & asset managers,Robeco,robeco.com,,,,,no_feed
+Bank research & asset managers,Schroders,schroders.com,,,,,no_feed
+Bank research & asset managers,Pictet Asset Management,am.pictet,,,,,no_feed
+Bank research & asset managers,Lombard Odier,lombardodier.com,,,,,no_feed
+Hedge funds & alternative investors,Bridgewater Associates,bridgewater.com,,,,,no_feed
+Hedge funds & alternative investors,Man Group (Man Institute),man.com,,,,,no_feed
+Hedge funds & alternative investors,AQR Capital Management,aqr.com,,,,,no_feed
+Hedge funds & alternative investors,Winton,winton.com,,,,,no_feed
+Hedge funds & alternative investors,Brevan Howard,brevanhoward.com,,,,,no_feed
+Hedge funds & alternative investors,Marshall Wace,mwam.com,,,,,no_feed
+Hedge funds & alternative investors,Ruffer,ruffer.co.uk,,,,,no_feed
+Hedge funds & alternative investors,RBC BlueBay Asset Management,rbcbluebay.com,,,,,no_feed
+Hedge funds & alternative investors,Elliott Management,elliottmgmt.com,,,,,no_feed
+Hedge funds & alternative investors,Citadel,citadel.com,,,,,no_feed
+Hedge funds & alternative investors,AIMA,aima.org,,,,,no_feed
+Hedge funds & alternative investors,Preqin,preqin.com,,,,,no_feed
+Hedge funds & alternative investors,With Intelligence,withintelligence.com,,,,,no_feed
+Private equity & venture capital,KKR,kkr.com,,,,,no_feed
+Private equity & venture capital,Blackstone,blackstone.com,,,,,no_feed
+Private equity & venture capital,CVC Capital Partners,cvc.com,,,,,no_feed
+Private equity & venture capital,EQT,eqtgroup.com,,,,,no_feed
+Private equity & venture capital,Ardian,ardian.com,,,,,no_feed
+Private equity & venture capital,Permira,permira.com,,,,,no_feed
+Private equity & venture capital,Partners Group,partnersgroup.com,,,,,no_feed
+Private equity & venture capital,Apollo Global Management,apollo.com,,,,,no_feed
+Private equity & venture capital,Carlyle,carlyle.com,,,,,no_feed
+Private equity & venture capital,Index Ventures,indexventures.com,,,,,no_feed
+Private equity & venture capital,Balderton Capital,balderton.com,,,,,no_feed
+Private equity & venture capital,Northzone,northzone.com,,,,,no_feed
+Private equity & venture capital,Dealroom.co,dealroom.co,,,,,no_feed
+Private equity & venture capital,PitchBook,pitchbook.com,,,,,no_feed

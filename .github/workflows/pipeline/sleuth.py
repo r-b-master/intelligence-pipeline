@@ -178,8 +178,10 @@ def triage(items: list) -> list:
 
 # ---------- stage 3: digest (one writer call per theme) ----------
 
-STORIES_PER_THEME = 5     # most stories any theme gets in the morning digest
-ITEMS_PER_THEME = 60      # most kept items sent to the writer for one theme
+STORIES_PER_THEME = 5     # most stories a theme gets in the full briefing...
+BIG_THEME_STORIES = 8     # ...or this many when the theme has a lot of material today
+BIG_THEME_ITEMS = 40      # kept items from which a theme counts as big
+ITEMS_PER_THEME = 120     # most kept items sent to the writer for one theme
 
 DIGEST_SYSTEM = """You write one section of a daily intelligence briefing for a busy reader.
 Style: fast, legible, neutral, factual. No hype, no opinion, no filler.
@@ -253,6 +255,7 @@ def _fallback_section(items: list) -> list:
 
 
 def _write_section(client, system, theme, items) -> dict:
+    n_stories = BIG_THEME_STORIES if len(items) >= BIG_THEME_ITEMS else STORIES_PER_THEME
     items = sorted(items, key=lambda i: (-(i.get("score") or 0),
                                          i.get("priority") != "core"))[:ITEMS_PER_THEME]
     compact = [{"id": i["id"], "org": i["organisation"], "priority": i.get("priority") or "",
@@ -261,13 +264,13 @@ def _write_section(client, system, theme, items) -> dict:
                 "type": i["type"]} for i in items]
     try:
         data = _ask_tool(client, DIGEST_MODEL, system,
-                         THEME_PROMPT.format(theme=theme, n=STORIES_PER_THEME,
+                         THEME_PROMPT.format(theme=theme, n=n_stories,
                                              items=json.dumps(compact, ensure_ascii=False)),
                          THEME_TOOL)
-        stories = data.get("stories", [])[:STORIES_PER_THEME]
+        stories = data.get("stories", [])[:n_stories]
     except Exception as exc:
         print(f"[sleuth] WARNING: writer failed for '{theme}' ({exc}); plain list used")
-        stories = _fallback_section(items)
+        stories = _fallback_section(items)[:n_stories]
     return {"theme": theme, "stories": stories}
 
 
@@ -349,16 +352,16 @@ def run(raw: dict) -> dict:
 
 # ---------- email edition (max ~500 words) ----------
 
-EMAIL_WORD_LIMIT = 500
+EMAIL_WORD_LIMIT = 1300
 
 EMAIL_PROMPT = """Below are today's briefing stories, numbered, with theme, ranking score
 (0-100) and summary. Write the SHORT EMAIL EDITION of the briefing.
 
 Rules:
-- top: 5 one-sentence summaries (max 15 words each) of the highest-ranked stories,
+- top: 5 one-sentence summaries (max 20 words each) of the highest-ranked stories,
   in score order. Give each its story number.
 - themes: pick the main themes of the day (those with the highest-scoring stories),
-  most important first. For each, 1-3 bullet points (max 22 words each). Each bullet
+  most important first. For each, 1-4 bullet points (max 30 words each). Each bullet
   summarises a big story, or combines closely related stories. No headlines, no
   repetition of the top 5 wording. Give the story numbers each bullet draws on.
 - All text together must stay under {budget} words. Leave out minor themes.
@@ -442,7 +445,7 @@ def email_edition(digest: dict) -> dict:
     themes = []
     for th in data.get("themes", []):
         bullets = []
-        for b in th.get("bullets", [])[:3]:
+        for b in th.get("bullets", [])[:4]:
             ids, score = resolve(b.get("stories", []))
             bullets.append({"text": b["text"], "ids": ids, "score": score})
         if bullets:
