@@ -1,0 +1,40 @@
+Daily briefing — Tue 01 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] EU extends carbon border levy to 417 more imported goods from 2028. (Handelsblatt: https://www.handelsblatt.com/politik/international/co2-grenzausgleich-eu-weitet-abgabe-ab-2028-auf-417-weitere-importgueter-aus/100273995.html)
+2. [91] Europe pushes to drop US Match Act amid fears of US grip on ASML. (Het Financieele Dagblad: https://fd.nl/politiek/1620968/match-act-moet-van-tafel-europa-vreest-amerikaanse-greep-op-asml)
+3. [84] Brussels warns Washington: export controls on chipmaking gear to China must be agreed, not imposed. (Euractiv: https://www.rapporteur.com/news/brussels-warns-us-against-curbing-eu-chipmaking-exports-to-china/)
+4. [84] Von der Leyen personally joins talks to secure EU budget deal by year-end. (Financial Times: https://www.ft.com/content/475794c9-b5db-4b45-994a-93624d2d7c20?syn-25a6b1a6=1)
+5. [84] EU grids package faces last hurdle as supergrid centralised planning meets resistance. (Euractiv: https://www.rapporteur.com/news/voltage-grids-package-faces-its-final-hurdle/)
+
+ECONOMIC SECURITY AND TECH
+• US warns firms China is riskier while preserving trade truce; China's new outbound investment and robotics export rules test Western supply chains.
+• Germany plans a standalone Investment Review Act and Ordinance to consolidate investment screening.
+• ESMA to launch EU-wide supervisory action on AI use in investment services; FT flags AI as financial-stability risk.
+Sources: Politico Europe (https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · The Diplomat (https://thediplomat.com/2026/12/chinas-new-outbound-investment-rules-put-europes-industrial-strategy-to-the-test/) · Ars Technica (https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/) · BDI (Federation of German Industries) (https://bdi.eu/de/publications/bdi-stellungnahme-investitionspruefungsgesetz)
+
+EUROPEAN SECURITY AND DEFENCE
+• Kubilius says defence procurement revision comes in February; SAFE loan requests reportedly reach €10bn; UK eyes European defence bank funding.
+• Denmark blames Russian services for foiled assassination plot; analysts question Europe's response to hybrid threats.
+Sources: Euractiv (https://www.rapporteur.com/news/exclusive-defence-procurement-text-wont-be-too-strict-kubilius-says/) · Financial Times (https://www.ft.com/content/d4e89302-3df1-4495-8e41-786714fd12dd?syn-25a6b1a6=1) · EU Institute for Security Studies (EUISS) (https://www.iss.europa.eu/publications/commentary/can-europes-new-emergency-security-protocol-deliver-credible-response)
+
+EU POLITICS AND REGULATION
+• Committee finds AfD's EU party breached EU values, putting its funding at risk.
+• Commission delays tougher CO2 estimates for hybrid cars until 2030.
+Sources: Euractiv (https://www.rapporteur.com/news/afd-faces-eu-funding-ban/) · EUobserver (https://euobserver.com/252674/eu-commission-delays-tougher-co2-estimates-for-hybrid-cars-in-christmas-present-to-automakers/)
+
+ENERGY AND CLIMATE
+• ENTSO-E deploys flow-based capacity allocation across Central and Northern Europe; Italy grants Snam €330m for two floating LNG terminals.
+• Spain's right-wing election win puts climate and energy policy in question.
+Sources: ENTSO-E (/news/2026/11/30/new-european-capacity-allocation-system-will-support-more-efficient-electricity-markets/) · Global Trade Alert (https://globaltradealert.org/state-act/102056-italy-eur-330-million-grants-to-snam-for-two-floating-liquefied-natural-gas-terminals) · Carbon Brief (https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy) · Council on Foreign Relations (CFR) (https://www.cfr.org/articles/conservatives-claim-victory-in-spains-elections)
+
+MACRO AND CENTRAL BANKS
+• Eurozone inflation eased to 3.7% in November; Dutch inflation fell to 3.0% but ING expects a rise.
+• OMFIF urges incoming ECB leadership to review bond-purchase options.
+Sources: Financial Times (https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1) · Eurostat (https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap) · ING Think (https://think.ing.com/articles/rates-spark-can-core-cpi-stabilise/) · OMFIF (https://www.omfif.org/2026/11/new-ecb-leadership-must-review-bond-purchase-options/)
+
+GERMAN INDUSTRY
+• Ford expected to end Cologne car production from mid-2028, cutting about 2,300 jobs.
+Sources: Financial Times (https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
