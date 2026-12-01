@@ -12,13 +12,14 @@ import datetime as dt
 import hashlib
 import re
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote_plus, urljoin, urlparse
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-from .common import ARCHIVE, CONFIG, archive_file, read_json, today, write_json
+from .common import (ARCHIVE, CONFIG, NEWS_FALLBACK, NEWS_LANGUAGE, archive_file,
+                     read_json, today, write_json)
 
 HEADERS = {
     "User-Agent": (
@@ -125,6 +126,16 @@ def discover_feed(website: str):
     return None
 
 
+def news_feed_url(name: str, language: str = "", query: str = "") -> str:
+    """Google News search feed for an organisation: recent news mentioning it by name.
+    Used when an organisation has no feed of its own (settings.json: news_fallback)."""
+    search = re.sub(r"\s*\(.*?\)", "", name).strip()      # "Strategy& (PwC)" -> "Strategy&"
+    lang, country = (language or NEWS_LANGUAGE).split(":")
+    query = quote_plus(f'{query or chr(34) + search + chr(34)} when:2d')
+    return (f"https://news.google.com/rss/search?q={query}"
+            f"&hl={lang}&gl={country}&ceid={country}:{lang.split('-')[0]}")
+
+
 # ---------- feed + scrape readers ----------
 
 def read_feed(org: dict, feed_url: str, cutoff: dt.datetime) -> list:
@@ -229,13 +240,40 @@ def run() -> dict:
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=LOOKBACK_HOURS)
     status_rows = []
 
+    def via_news(org, why):
+        news = news_feed_url(org["organisation"], (org.get("news_language") or "").strip(),
+                             (org.get("news_query") or "").strip())
+        items = read_feed(org, news, cutoff)
+        for i in items:
+            i["source"] = "google-news"
+        return org, news, f"Google News ({why})", items
+
+    def read_feeds(org, feed):
+        """feed_url may hold several feeds separated by '|'. Works if at least one does."""
+        items, errors = [], []
+        for url in [u.strip() for u in feed.split("|") if u.strip()]:
+            try:
+                items += read_feed(org, url, cutoff)
+            except Exception as exc:
+                errors.append(exc)
+        if errors and len(errors) == len([u for u in feed.split("|") if u.strip()]):
+            raise errors[0]
+        return items
+
     def work(org):
         feed = feeds.get(org["organisation"])
         try:
             if feed:
-                return org, feed, "RSS found", read_feed(org, feed, cutoff)
+                return org, feed, "RSS found", read_feeds(org, feed)
+            if NEWS_FALLBACK == "no_feed":
+                return via_news(org, "no own feed")
             return org, None, "Scraped (no feed)", scrape_page(org, baseline)
         except Exception as exc:  # one broken source must not stop the run
+            if NEWS_FALLBACK:
+                try:
+                    return via_news(org, f"own site failed: {type(exc).__name__}")
+                except Exception:
+                    pass
             return org, feed, f"Error: {type(exc).__name__}", []
 
     all_items = []

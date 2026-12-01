@@ -19,7 +19,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import anthropic
 
-from .common import CONFIG, DIGEST_MODEL, THEMES, TRIAGE_MODEL
+from .common import (CONFIG, DIGEST_MODEL, RANK_WEIGHTS, THEMES, TRIAGE_MODEL,
+                     importance_from_score, rank_score)
 
 BATCH_SIZE = 50           # items per triage call (small = short, reliable answers)
 MAX_TOKENS = 16000
@@ -59,18 +60,29 @@ def _interests() -> str:
     return (CONFIG / "interests.md").read_text(encoding="utf-8")
 
 
+def _ranking_rules() -> str:
+    return (CONFIG / "ranking.md").read_text(encoding="utf-8")
+
+
 # ---------- stage 2: triage ----------
 
 TRIAGE_SYSTEM = """You are a meticulous intelligence analyst screening a daily feed of items
 from international organisations, think tanks, institutions and media.
-Judge each item strictly against the reader's interests below.
+Judge each item strictly against the reader's interests below, and score it
+on the three ranking criteria below.
 
 {interests}
+
+{ranking}
 """
 
 TRIAGE_PROMPT = """Screen every item below and record one judgement per item.
-- keep=false for anything irrelevant per the reader's interests, or importance 1.
+- keep=false for anything irrelevant per the reader's interests.
+- urgency, europe, value: score 1-5 using the ranking criteria. Be strict and use the
+  whole scale; most items are 2-3, a 5 is rare.
 - duplicate_of: the id of an EARLIER item in this list about the same story, else null.
+- title_en: the item's title in English (translate it if it is in Dutch, German or any
+  other language; copy it unchanged if it is already English).
 
 ITEMS:
 {items}
@@ -89,13 +101,16 @@ TRIAGE_TOOL = {
                     "properties": {
                         "id": {"type": "string"},
                         "keep": {"type": "boolean"},
-                        "importance": {"type": "integer", "minimum": 1, "maximum": 5},
+                        "urgency": {"type": "integer", "minimum": 1, "maximum": 5},
+                        "europe": {"type": "integer", "minimum": 1, "maximum": 5},
+                        "value": {"type": "integer", "minimum": 1, "maximum": 5},
                         "theme": {"type": "string", "enum": THEMES},
                         "region": {"type": "string", "description": "e.g. EU, Global, Netherlands"},
                         "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
                         "duplicate_of": {"type": ["string", "null"]},
+                        "title_en": {"type": "string", "description": "title in English"},
                     },
-                    "required": ["id", "keep", "importance", "theme"],
+                    "required": ["id", "keep", "urgency", "europe", "value", "theme", "title_en"],
                 },
             }
         },
@@ -115,7 +130,7 @@ def _triage_batch(client, system, batch) -> list:
 
 def triage(items: list) -> list:
     client = _client()
-    system = TRIAGE_SYSTEM.format(interests=_interests())
+    system = TRIAGE_SYSTEM.format(interests=_interests(), ranking=_ranking_rules())
     by_id = {i["id"]: i for i in items}
     results = {}
 
@@ -141,14 +156,19 @@ def triage(items: list) -> list:
         if r is None:   # never judged: kept in the archive, left out of the digest
             judged.append({**item, "keep": False, "triage_failed": True})
             continue
+        scores = {k: r.get(k) or 1 for k in RANK_WEIGHTS}
+        score = rank_score(scores)
         judged.append({
             **item,
             "keep": bool(r.get("keep")),
-            "importance": r.get("importance"),
+            "scores": scores,
+            "score": score,
+            "importance": importance_from_score(score),
             "theme": r.get("theme") if r.get("theme") in THEMES else item["theme"],
             "region": r.get("region"),
             "tags": r.get("tags") or [],
             "duplicate_of": r.get("duplicate_of"),
+            "title_en": r.get("title_en") or item["title"],
         })
     kept = sum(1 for j in judged if j.get("keep"))
     failed = sum(1 for j in judged if j.get("triage_failed"))
@@ -163,6 +183,9 @@ ITEMS_PER_THEME = 60      # most kept items sent to the writer for one theme
 
 DIGEST_SYSTEM = """You write one section of a daily intelligence briefing for a busy reader.
 Style: fast, legible, neutral, factual. No hype, no opinion, no filler.
+Always write in English. Many sources are in Dutch, German, French or other languages:
+translate their content faithfully; keep official names (laws, bodies) recognisable,
+e.g. "Tweede Kamer (Dutch House of Representatives)".
 
 {interests}
 """
@@ -171,8 +194,8 @@ THEME_PROMPT = """Today's screened items for the theme "{theme}" (already filter
 1. Merge items that cover the same story (across organisations) into ONE story.
 2. For each story write a short headline and 1-2 bullet points (max ~30 words each)
    saying what happened and why it matters.
-3. Return at most {n} stories, most important first. When stories are equally
-   important, prefer those from sources marked priority "core".
+3. Return at most {n} stories. Each item has a ranking score (0-100); favour the
+   highest-scoring stories. When scores are close, prefer sources marked priority "core".
 Never invent facts beyond the items. Refer to sources only by item ids.
 
 ITEMS:
@@ -190,16 +213,17 @@ THEME_TOOL = {
             "properties": {
                 "headline": {"type": "string"},
                 "bullets": {"type": "array", "items": {"type": "string"}},
-                "importance": {"type": "integer", "minimum": 1, "maximum": 5},
                 "ids": ID_LIST,
             },
-            "required": ["headline", "bullets", "importance", "ids"]}}},
+            "required": ["headline", "bullets", "ids"]}}},
         "required": ["stories"],
     },
 }
 
 TOP_PROMPT = """Here are all stories in today's briefing, numbered.
 Pick the 3-5 most important developments of the day and write one line for each.
+Use the scores as a guide, weighing urgency, relevance to Europe and value for
+international business, strategy and public policy.
 
 STORIES:
 {stories}
@@ -222,18 +246,19 @@ TOP_TOOL = {
 
 def _fallback_section(items: list) -> list:
     """If the writer fails for a theme, still list its most important items."""
-    return [{"headline": i["title"],
+    return [{"headline": i.get("title_en") or i["title"],
              "bullets": [i["summary"][:200]] if i["summary"] else [],
-             "importance": i.get("importance") or 2, "ids": [i["id"]]}
+             "ids": [i["id"]]}
             for i in items[:STORIES_PER_THEME]]
 
 
 def _write_section(client, system, theme, items) -> dict:
-    items = sorted(items, key=lambda i: (-(i.get("importance") or 0),
+    items = sorted(items, key=lambda i: (-(i.get("score") or 0),
                                          i.get("priority") != "core"))[:ITEMS_PER_THEME]
     compact = [{"id": i["id"], "org": i["organisation"], "priority": i.get("priority") or "",
-                "importance": i.get("importance"), "title": i["title"],
-                "summary": i["summary"][:400], "type": i["type"]} for i in items]
+                "score": i.get("score"), "title": i.get("title_en") or i["title"],
+                "original_title": i["title"], "summary": i["summary"][:400],
+                "type": i["type"]} for i in items]
     try:
         data = _ask_tool(client, DIGEST_MODEL, system,
                          THEME_PROMPT.format(theme=theme, n=STORIES_PER_THEME,
@@ -243,8 +268,19 @@ def _write_section(client, system, theme, items) -> dict:
     except Exception as exc:
         print(f"[sleuth] WARNING: writer failed for '{theme}' ({exc}); plain list used")
         stories = _fallback_section(items)
-    stories.sort(key=lambda s: -(s.get("importance") or 0))
     return {"theme": theme, "stories": stories}
+
+
+def _score_story(story: dict, by_id: dict) -> None:
+    """A story's score = the best score of each criterion across its source items."""
+    ids = []
+    for i in story.get("ids", []):
+        ids += [i] + by_id.get(i, {}).get("duplicate_ids", [])
+    items = [by_id[i] for i in ids if i in by_id and by_id[i].get("scores")]
+    scores = {k: max([it["scores"][k] for it in items] or [1]) for k in RANK_WEIGHTS}
+    story["scores"] = scores
+    story["score"] = rank_score(scores)
+    story["importance"] = importance_from_score(story["score"])
 
 
 def digest(kept: list) -> dict:
@@ -257,10 +293,16 @@ def digest(kept: list) -> dict:
     with ThreadPoolExecutor(max_workers=4) as pool:
         sections = list(pool.map(lambda t: _write_section(client, system, t, by_theme[t]), themes))
 
+    by_id = {i["id"]: i for i in kept}
+    for section in sections:
+        for story in section["stories"]:
+            _score_story(story, by_id)
+        section["stories"].sort(key=lambda st: -st["score"])
+
     numbered = [(s["theme"], st) for s in sections for st in s["stories"]]
     top_lines = []
     if numbered:
-        listing = "\n".join(f"{n}. [{t}] (importance {st.get('importance')}) {st['headline']}"
+        listing = "\n".join(f"{n}. [{t}] (score {st.get('score')}) {st['headline']}"
                              for n, (t, st) in enumerate(numbered))
         try:
             data = _ask_tool(client, DIGEST_MODEL, system,
@@ -271,8 +313,10 @@ def digest(kept: list) -> dict:
                     top_lines.append({"text": line["text"], "ids": numbered[n][1]["ids"]})
         except Exception as exc:
             print(f"[sleuth] WARNING: top lines failed ({exc})")
+    ranking = sorted(({"theme": t, **st} for t, st in numbered),
+                     key=lambda st: -st["score"])[:10]
     print(f"[sleuth] wrote {len(numbered)} stories across {len(sections)} themes")
-    return {"top_lines": top_lines, "sections": sections}
+    return {"top_lines": top_lines, "ranking": ranking, "sections": sections}
 
 
 def run(raw: dict) -> dict:
@@ -286,7 +330,7 @@ def run(raw: dict) -> dict:
         unique.append(item)
 
     if not unique:
-        return {"items": [], "digest": {"top_lines": [], "sections": []}}
+        return {"items": [], "digest": {"top_lines": [], "ranking": [], "sections": []}}
 
     judged = triage(unique)
     kept = [j for j in judged if j.get("keep") and not j.get("duplicate_of")]
@@ -298,5 +342,109 @@ def run(raw: dict) -> dict:
     for k in kept:
         k["duplicate_ids"] = dupes.get(k["id"], [])
 
-    result = digest(kept) if kept else {"top_lines": [], "sections": []}
+    result = digest(kept) if kept else {"top_lines": [], "ranking": [], "sections": []}
+    result["email"] = email_edition(result)
     return {"items": judged, "digest": result}
+
+
+# ---------- email edition (max ~500 words) ----------
+
+EMAIL_WORD_LIMIT = 500
+
+EMAIL_PROMPT = """Below are today's briefing stories, numbered, with theme, ranking score
+(0-100) and summary. Write the SHORT EMAIL EDITION of the briefing.
+
+Rules:
+- top: 5 one-sentence summaries (max 15 words each) of the highest-ranked stories,
+  in score order. Give each its story number.
+- themes: pick the main themes of the day (those with the highest-scoring stories),
+  most important first. For each, 1-3 bullet points (max 22 words each). Each bullet
+  summarises a big story, or combines closely related stories. No headlines, no
+  repetition of the top 5 wording. Give the story numbers each bullet draws on.
+- All text together must stay under {budget} words. Leave out minor themes.
+- English, neutral, factual. Never invent facts beyond the stories.
+
+STORIES:
+{stories}
+"""
+
+EMAIL_TOOL = {
+    "name": "write_email_edition",
+    "description": "Write the short email edition of the briefing.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "top": {"type": "array", "items": {
+                "type": "object",
+                "properties": {"text": {"type": "string"}, "story": {"type": "integer"}},
+                "required": ["text", "story"]}},
+            "themes": {"type": "array", "items": {
+                "type": "object",
+                "properties": {
+                    "theme": {"type": "string"},
+                    "bullets": {"type": "array", "items": {
+                        "type": "object",
+                        "properties": {"text": {"type": "string"},
+                                       "stories": {"type": "array", "items": {"type": "integer"}}},
+                        "required": ["text", "stories"]}}},
+                "required": ["theme", "bullets"]}},
+        },
+        "required": ["top", "themes"],
+    },
+}
+
+
+def _email_fallback(numbered: list) -> dict:
+    """Without the AI: top 5 by score, then the best story per theme."""
+    ranked = sorted(range(len(numbered)), key=lambda n: -numbered[n][1].get("score", 0))
+    top = [{"text": numbered[n][1]["headline"], "story": n} for n in ranked[:5]]
+    themes, seen = [], set()
+    for n in ranked[5:]:
+        theme, st = numbered[n]
+        if theme in seen or not st.get("bullets"):
+            continue
+        seen.add(theme)
+        themes.append({"theme": theme, "bullets": [{"text": st["bullets"][0], "stories": [n]}]})
+    return {"top": top, "themes": themes}
+
+
+def email_edition(digest: dict) -> dict:
+    """Short version for the email. Story references are resolved to source ids here,
+    so the publisher can link sources without trusting the AI with URLs."""
+    numbered = [(s["theme"], st) for s in digest.get("sections", []) for st in s["stories"]]
+    if not numbered:
+        return {"top": [], "themes": []}
+    listing = "\n".join(
+        f"{n}. [{t}] (score {st.get('score')}) {st['headline']} — {' '.join(st.get('bullets', []))}"
+        for n, (t, st) in enumerate(numbered))
+    try:
+        data = _ask_tool(_client(), DIGEST_MODEL,
+                         DIGEST_SYSTEM.format(interests=_interests()),
+                         EMAIL_PROMPT.format(budget=EMAIL_WORD_LIMIT - 120, stories=listing),
+                         EMAIL_TOOL)
+    except Exception as exc:
+        print(f"[sleuth] WARNING: email edition failed ({exc}); using a simple version")
+        data = _email_fallback(numbered)
+
+    def resolve(ns):
+        ids, score = [], 0
+        for n in ns:
+            if isinstance(n, int) and 0 <= n < len(numbered):
+                ids += numbered[n][1].get("ids", [])
+                score = max(score, numbered[n][1].get("score", 0))
+        return ids, score
+
+    top = []
+    for t in data.get("top", [])[:5]:
+        ids, score = resolve([t.get("story")])
+        if ids:
+            top.append({"text": t["text"], "ids": ids, "score": score})
+    themes = []
+    for th in data.get("themes", []):
+        bullets = []
+        for b in th.get("bullets", [])[:3]:
+            ids, score = resolve(b.get("stories", []))
+            bullets.append({"text": b["text"], "ids": ids, "score": score})
+        if bullets:
+            themes.append({"theme": th.get("theme", ""), "bullets": bullets})
+    return {"top": top, "themes": themes}
