@@ -1,0 +1,42 @@
+Daily briefing — Thu 03 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] EU AI Act ban on nudification apps takes effect; enforcement doubts persist. (European Commission – AI Office: https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply)
+2. [92] EU interior ministers seek deal on migrant solidarity pool Thursday. (EUobserver: https://euobserver.com/253146/eu-home-affairs-ministers-bid-for-pact-on-migrant-sharing-and-financing/)
+3. [91] Council and Parliament reach provisional deal on TEN-E grids regulation. (ENTSO-E: /news/2026/12/02/eu-grids-package-entso-e-statement-on-ten-e-provisional-agreement/)
+4. [84] NATO foreign ministers meet on Ukraine support and hybrid threats. (NATO: https://nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine)
+5. [84] NATO allies divided over responding to Russian hybrid warfare and missiles. (EUobserver: https://euobserver.com/253298/nato-split-over-polish-plan-to-shoot-down-russian-missiles-while-they-are-still-in-ukrainian-airspace/)
+
+EUROPEAN SECURITY AND WAR
+• Allies are €3bn short of the €70bn Ukraine funding goal; Poland's missile shoot-down plan raises legal and escalation doubts.
+• Estonia closed its Russian border; a wargame showed NATO's eastern flank stretched thin. Pistorius visited the Lithuania brigade.
+• Russian strikes damaged the German embassy in Kyiv and destroyed the first Dnipro bridge.
+Sources: NATO (https://nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine) · Euractiv (https://www.rapporteur.com/news/russian-hybrid-threats-top-nato-ministers-agenda/) · Politico Europe (https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · EUobserver (https://euobserver.com/253298/nato-split-over-polish-plan-to-shoot-down-russian-missiles-while-they-are-still-in-ukrainian-airspace/)
+
+ENERGY AND CLIMATE
+• Commission to drop gas storage target as stocks are barely two-thirds full; BNEF sees EU storage at 21% by end-March.
+• EU energy security package includes grid-equipment stockpiling; military mobility deal targeted for 9 December trilogue.
+• Lawmakers agreed a four-year strategic grid plan; MEPs back faster ETS decarbonisation than the Commission proposed.
+Sources: Euractiv (https://www.rapporteur.com/news/brussels-eyes-scrapping-gas-storage-mandate-amid-cold-snap/) · EUobserver (https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter/) · BloombergNEF (https://about.bnef.com/insights/data-centers/china-data-center-market-power-growth/) · Norwegian Institute of International Affairs (NUPI) (https://www.nupi.no/publikasjoner/cristin-pub/europe-s-diversification-paradox-growing-us-and-russian-gas-import-shares-in-2026)
+
+EU LAW AND ECONOMIC POLICY
+• General Court ruled in Ineos and Dow cases against the Commission; outcomes not detailed.
+• Ireland withdrew support for an EU digital tax; MEP Ferber opposes Berlin's bid to exempt Deutsche Börse from EU supervision.
+• Nine states want €12.1bn of unused SAFE defence loans; only €3.2bn would go to Ukraine.
+Sources: Court of Justice of the EU (CJEU) (https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) · Euractiv (https://www.rapporteur.com/news/ireland-pulls-plug-on-eu-digital-tax/)
+
+TECHNOLOGY AND AI
+• Nvidia's Huang admitted in closed-door testimony that chips were diverted to China; US tech stocks fell.
+• Brussels set out a fusion strategy with distinct regulation but no new funding; AI watermarking lacks detection tools.
+Sources: TechCrunch (https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) · The Verge (https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview) · Financial Times (https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1) · MIT Technology Review (https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/)
+
+FINANCE AND MARKETS
+• Dutch FSC urges financial and operational resilience; FINMA lists eight main risks for Swiss finance.
+• BlackRock plans a UK pensions superfund; eurozone unemployment rose to 6.6%; USD/JPY passed 160.
+Sources: AFM (https://www.afm.nl/nl-nl/sector/actueel/2026/dec1/pb-fsc-1) · FINMA (https://www.finma.ch/de/news/2026/12/20261202-mm-risikomonitor/) · Financial Times (https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1) · ING Think (https://think.ing.com/snaps/eurozone-unemployment-is-on-the-rise/)
+
+MIGRATION
+• Five EU countries chose Rwanda for a return hub; a former Belgian ambassador disputes it is safe.
+Sources: EUobserver (https://euobserver.com/252713/interview-migrants-deported-to-rwanda-risk-worse-conditions-than-at-home-genocide-era-belgian-diplomat-warns/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
