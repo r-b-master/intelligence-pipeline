@@ -1,0 +1,43 @@
+Daily briefing — Fri 04 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [84] Russian strikes on Ukrainian civilians intensify; German embassy in Kyiv damaged. (Atlantic Council (GeoEconomics Center): https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/)
+2. [84] US-led consortium buying Lukoil's foreign assets; ECFR says Europe can still intervene. (European Council on Foreign Relations (ECFR): https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/)
+3. [84] EU 2028–2034 budget talks strained by Franco-German tension, Ukraine debt costs, digital levy fight. (Jacques Delors Institute: https://institutdelors.eu/medias/la-tension-entre-francia-y-alemania-frena-el-acuerdo-presupuestario-de-la-ue/)
+4. [84] Most EU states choose paying over hosting migrants under Migration Pact solidarity pool. (EUobserver: https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism/)
+5. [75] AfD could win first state premiership through CDU defectors, Euractiv reports. (Euractiv: https://www.rapporteur.com/news/afd-seeks-power-through-backdoor-deal-with-cdu-defectors/)
+
+EUROPEAN SECURITY AND RUSSIA
+• EU agreed to restrict Russian tourist visas; Lithuania urges the Commission to table the overdue Russian oil ban.
+• EU defence budget warning after NATO ministers met; NATO adds energy firms to infrastructure security network.
+• Von der Leyen's intelligence cell started work despite Kallas's objections.
+Sources: Euractiv (https://www.rapporteur.com/news/france-pledges-substantial-reduction-in-russian-visas/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/)
+
+EU POLICY AND REGULATION
+• Commission says Meta 'failed to learn' from scam ads, pointing to possible Digital Services Act enforcement.
+• Only four member states met the 2 December platform-work directive deadline.
+• Parliament and Council head for clash over the €20–40bn EU AI chip plant.
+Sources: EUobserver (https://euobserver.com/253372/eu-commission-says-meta-failed-to-learn-from-years-of-scam-ads-on-instagram-and-facebook/) · Euractiv (https://www.rapporteur.com/news/meta-faces-eu-scrutiny-over-scam-ads-on-facebook-and-instagram/)
+
+MIGRATION
+• EPP set to formalise break with centre left on migration, enabling alternative majorities in Parliament.
+• UNHCR undecided on monitoring role in planned German-backed Rwanda return hub.
+Sources: Politico Europe (https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · EUobserver (https://euobserver.com/253530/no-decision-on-un-refugee-agency-role-in-rwanda-return-hub/)
+
+GEOECONOMICS AND TRADE
+• US congressional chip export-control push threatens European semiconductor firms.
+• MERICS expects EU-China tensions to rise in 2027 without runaway escalation.
+• Germany takes over approval of Israeli bond sales in the EU after Ireland and Luxembourg stopped.
+Sources: Politico Europe (https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · TechCrunch (https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) · Foreign Policy (https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/) · Financial Times (https://www.ft.com/content/37d70292-9f11-40a1-b698-1cb25ae45e73?syn-25a6b1a6=1)
+
+ENERGY AND CLIMATE
+• US renews threats over IMO shipping carbon levy; talks likely inconclusive.
+• ENTSO-E backs stronger EU Energy Security Framework; Macron wants eight more nuclear reactors.
+Sources: Financial Times (https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1) · ENTSO-E (/news/2026/12/03/from-preparedness-to-resilience-entso-e-welcomes-stronger-eu-energy-security-framework/) · Neue Zürcher Zeitung (NZZ) (https://www.nzz.ch/wirtschaft/kernenergie-in-frankreich-acht-neue-atomkraftwerke-sind-geplant-ld.10082053)
+
+MARKETS AND ECONOMY
+• French spreads tightened below 130bp; ING warns political uncertainty could curb the rally. RBI hiked rates 50bp.
+• Aikido reaches $4bn valuation, Europe's most valuable cybersecurity startup.
+Sources: ING Think (https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/) · Financial Times (https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1) · TechCrunch (https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
