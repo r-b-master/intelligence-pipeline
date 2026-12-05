@@ -1,0 +1,35 @@
+Daily briefing — Sat 05 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] Commission plans export curbs on critical minerals and scrap metal under Circular Economy Act. (Politico Europe: https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+2. [91] Dutch PM calls US MATCH Act on chip export controls "exceptionally unwise". (Politico Europe: https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+3. [91] Dutch cabinet sends letter to US over legislation that could hit ASML. (Het Financieele Dagblad: https://fd.nl/politiek/1621627/kabinet-stuurt-vs-brief-over-wet-die-asml-zou-raken)
+4. [84] EU releases €1.8bn for Ukrainian air defence; allies pledge action on Russia's shadow fleet. (Euractiv: https://www.rapporteur.com/news/eu-releases-e1-8bn-to-bolster-ukraines-air-defences/)
+5. [84] EU seeks role in Ukraine talks; Russia cites 'fake' Burnham–Macron call to reject it. (Politico Europe: https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+UKRAINE, RUSSIA AND EUROPEAN SECURITY
+• Kallas says recent Russian strikes on civilians may be war crimes; NATO's incoming military chief warns of the most dangerous period in decades.
+• MI6 chief Metreweli calls Russian Kaliningrad-plot claims fake and warns of AI-enabled 'cognitive warfare'; EU condemns the Russian propaganda.
+• Debate continues over using €290bn in frozen Russian assets for a Ukraine Fund.
+Sources: Euractiv (https://www.rapporteur.com/news/recent-russia-attacks-on-ukraine-could-be-war-crimes-eu/) · EUobserver (https://euobserver.com/253770/ukrainians-find-a-formula-for-advancing-in-the-kill-zone-as-more-than-2000-russians-soldiers-a-day-killed-in-november-ukraine-battlefield-update-day-1744/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/) · Politico Europe (https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+GULF CONFLICT AND ENERGY
+• IEA calls the Hormuz crisis the largest energy shock in history, accelerating electrification; OeNB finds oil shocks hurt more at higher prices.
+• A US F-16 was lost near Iran and the pilot rescued; Iran reportedly escalated attacks on shipping and Gulf targets.
+Sources: Carbon Brief (https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification) · Oesterreichische Nationalbank (OeNB) (https://www.oenb.at/daten-und-forschung/publikationen/publikationsreihen/policy-brief/2026/policy-brief-2026-13.html) · Financial Times (https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1) · Euractiv (https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/)
+
+EU INDUSTRIAL AND DIGITAL POLICY
+• Renault warns some EVs will fail 'Made in Europe' content rules planned from 2028, and accuses Paris of a 'stab in the back'.
+• Commission opens Digital Services Act evaluation; draft Product Act reportedly softens duties for online marketplaces.
+Sources: Financial Times (https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1) · European Commission – AI Office (https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation) · Euractiv (https://www.rapporteur.com/news/new-eu-product-law-draft-softens-obligations-for-online-marketplaces/)
+
+CLIMATE POLICY
+• EU emissions trading reform is in disarray after Renew's negotiator left; IMO shipping net-zero deal collapsed after US intervention.
+Sources: Euractiv (https://www.rapporteur.com/news/carbon-pricing-reform-in-chaos-as-conservatives-squabble/) · WIFO (https://www.wifo.ac.at/publication/463286/) · World Resources Institute (WRI) (https://www.wri.org/news/statement-another-delay-imo-leaves-shipping-industry-without-certainty-it-needs)
+
+MARKETS AND CENTRAL BANKS
+• ING sees a Fed hike next week as all but certain; RBI raised rates 50bp; SNB seen holding at 0%.
+• Lagarde intends to accept the World Economic Forum chair role.
+Sources: ING Think (https://think.ing.com/opinions/think-ahead-an-optimist-guide-to-us-inflation-in-six-charts/) · Politico Europe (https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
