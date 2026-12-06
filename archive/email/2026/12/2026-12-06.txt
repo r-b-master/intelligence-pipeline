@@ -1,0 +1,32 @@
+Daily briefing — Sun 06 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [84] Europe outlines Russia sanctions-easing path; Lavrov rejects Ukrainian NATO membership "never". (Politico Europe: https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+2. [75] EU capitals weigh new car category softening 2035 combustion-engine ban. (Euractiv: https://www.rapporteur.com/news/capitals-consider-further-rollback-of-eus-petrol-diesel-car-ban/)
+3. [75] Burnham shows Labour MPs private polls backing UK–EU reset. (Financial Times: https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1)
+4. [66] Dollar rebounds on AI boom and reversed US rate expectations. (Financial Times: https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1)
+5. [66] US senators press Nvidia's Huang on AI chip diversion to China. (Council on Foreign Relations (CFR): https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling)
+
+GEOPOLITICS & CONFLICT
+• France denies planning a Kaliningrad blockade, calling the claim Putin's propaganda; EBRD says Ukraine's anti-corruption bodies are working.
+• Israel says a strike killed Hamas military chief Nafez Sabih; US Democrats vow to block funding for Trump's Iran war.
+• A US official says China tested a new type of space weapon.
+Sources: Euractiv (https://www.rapporteur.com/news/french-minister-weighs-in-on-putins-propaganda-over-kaliningrad/) · Politico Europe (https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Financial Times (https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1) · Ars Technica (https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
+
+TECHNOLOGY & AI
+• OpenAI and Anthropic report separately finding weaknesses in internet cryptography mathematics and disclosed them to the US government.
+• Nvidia faces scrutiny: Huang's closed-door testimony was evasive, and TSMC and SK Hynix seek to reduce reliance on it.
+• UK business secretary rejects legally required independent testing of frontier AI models before release.
+Sources: The Verge (https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) · TechCrunch (https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) · Financial Times (https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1)
+
+EUROPE: POLITICS AND INDUSTRY
+• Slovenia voted on tax cuts for the wealthy; Le Pen is to meet Meloni.
+• Ford's German retreat and China's EV rise strain the German auto model; German exports are forecast at a 2026 record.
+Sources: Euractiv (https://www.rapporteur.com/news/slovenians-vote-in-referendum-over-tax-cuts-for-the-rich/) · Financial Times (https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1) · Politico Europe (https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Handelsblatt (https://www.handelsblatt.com/politik/konjunktur/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275408.html)
+
+GLOBAL GOVERNANCE
+• Security Council deadlock stalls selection of the next UN Secretary-General.
+• Armed groups' attacks in eastern DR Congo are derailing the Ebola Bundibugyo response.
+Sources: UN News (https://news.un.org/en/story/2026/12/1168937)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
