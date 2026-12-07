@@ -1,0 +1,38 @@
+Daily briefing — Mon 07 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] EU Parliament's emissions trading vote at risk after EPP group split. (EUobserver: https://euobserver.com/253776/chaos-feared-in-eu-parliament-vote-on-emissions-trading-following-split-in-centre-right-epp-group/)
+2. [91] Commission overhauls merger guidelines to favour European champions, says Ribera. (Euractiv: https://www.rapporteur.com/news/eu-overhauls-merger-rules-to-favour-european-champions/)
+3. [91] Incoming ECB president Hernández de Cos pledges decisive action on bond turmoil. (Financial Times: https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1)
+4. [84] EU ready for Ukraine peace talks; Russia must move next. (Politico Europe: https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+5. [84] Estonia's border closure and shadow fleet highlight limits of Europe's response to Russian hybrid pressure. (RUSI: https://www.rusi.org/explore-our-research/publications/commentary/estonias-border-closure-and-limits-europes-reactive-approach)
+
+EU POLICY AND MARKETS
+• ETS reform splits the EPP ahead of Monday's vote; the European Round Table for Industry has published a reaction paper on post-2030 ETS.
+• Commission keeps SAFE defence-loan window open, saying 30 November was not binding; Ireland reportedly seeks about €600m.
+Sources: EUobserver (https://euobserver.com/253776/chaos-feared-in-eu-parliament-vote-on-emissions-trading-following-split-in-centre-right-epp-group/) · Euractiv (https://www.rapporteur.com/news/voltage-crunch-week-for-cars-and-carbon/) · European Round Table for Industry (ERT) (https://ert.eu/documents/ert-reaction-paper-to-the-eu-ets-post-2030-proposal/)
+
+UKRAINE, RUSSIA AND SECURITY
+• Netherlands donates a further €350 million to PURL; Kyiv's growing strike capacity makes the winter energy campaign two-sided.
+• SIPRI: 85 of the top 100 arms firms grew revenues, a record; European arms firms' revenue rose 13%.
+• HCSS examines nuclear deterrence amid US uncertainty; Rutte says AI could break NATO encryption sooner than feared.
+Sources: Politico Europe (https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Rijksoverheid (https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/bijdrage-van-euro-350-miljoen-voor-oekraine) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/) · SIPRI (https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth)
+
+GERMANY, EUROPE AND FINANCE
+• BDI expects a fifth straight fall in German output (-1.5%); factory orders fell an unexpected 3.1% in October.
+• Saxony-Anhalt election could bring the AfD to power; the outcome is in the balance.
+• ING expects a 25bp Fed hike on 9 December; RBNZ also seen hiking 25bp.
+Sources: BDI (Federation of German Industries) (https://bdi.eu/de/publications/industriebericht-dezember-2026) · Euractiv (https://www.rapporteur.com/news/german-factory-orders-unexpectedly-slump-in-october/) · ING Think (https://think.ing.com/articles/fed-returns-to-hiking-and-will-signal-more-for-2027/)
+
+TRADE, ENERGY AND TECHNOLOGY
+• Trading partners jointly criticise EU decisions on pesticides, fishing imports and made-in-Europe policies; companies urge caution on China diversification.
+• Hydrogen pipeline fire shut Rotterdam port, ahead of the EU's hydrogen strategy overhaul.
+• EU weighs workplace rules on AI and employee 'brain data'; ban on AI 'nudification' images is in force but may be hard to enforce.
+Sources: Financial Times (https://www.ft.com/content/3ccae962-d8cd-4c13-9e2b-90077e9fce5a?syn-25a6b1a6=1) · Euractiv (https://www.rapporteur.com/news/companies-urge-caution-on-eus-anti-china-diversification-push/) · Politico Europe (https://www.politico.eu/article/interdiction-de-denuder-avec-lia-pourquoi-la-loi-europeenne-nest-pas-si-simple-a-appliquer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+MIGRATION AND POLITICS
+• EU interior ministers agreed the 2027 solidarity pool under the Migration Pact; Poland remains exempt.
+• Slovenian voters rejected Janša's tax and healthcare reform, with nearly 59% against.
+Sources: Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/porozumienie-w-sprawie-migracyjnej-puli-solidarnosciowej-na-2027-r) · Euractiv (https://www.rapporteur.com/news/slovenians-reject-contested-tax-healthcare-reform/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
