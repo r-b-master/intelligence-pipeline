@@ -1,0 +1,38 @@
+Daily briefing — Tue 08 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Commission designates AWS and Azure as first DMA cloud gatekeepers; six months to comply. (European Commission – AI Office: https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)
+2. [100] EU capitals set to drop flight carbon charge in ETS reform; committee advances file. (Financial Times: https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1)
+3. [91] EU states race to settle 'Made in Europe' and car emissions files. (EUobserver: https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead/)
+4. [91] France and Brussels provisionally agree state aid for six new nuclear reactors. (Euractiv: https://www.rapporteur.com/news/france-plans-more-nuclear-plants-after-eu-state-aid-deal/)
+5. [84] Lecornu invokes Article 49.3 for French budget; OAT–Bund spread narrows to 125bp. (Politico Europe: https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+EU POLICY AND BUDGET
+• Costa reportedly considers dropping ETS-based revenue from the next EU budget proposal; Poland and Italy oppose. Greece seeks to redirect cohesion funds to energy bills.
+• Council advances tobacco tax, digital social security wallet and medical devices files; medical devices recertification dispute goes to trilogue.
+• Draft Quality Jobs Act would allow brain-scan fatigue monitoring of workers but not productivity tracking.
+Sources: Euractiv (https://www.rapporteur.com/news/exclusive-costa-floats-dropping-ets-tax-from-new-eu-budget/) · EUobserver (https://euobserver.com/254108/digital-wallets-for-social-security-get-the-green-light-from-eu-labour-ministers/) · Politico Europe (https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+EUROPEAN SECURITY AND UKRAINE
+• AfD's Ulrich Siegmund elected Saxony-Anhalt premier, the first far-right German state premier since the Second World War.
+• Estonia's defence minister warns NATO air defence stocks could last only a week against Russian strikes; Denmark shifts spending toward drones.
+• Ukraine and Poland detained 42 people working for Russian intelligence; Finland sends €341 million in military aid.
+Sources: ING Think (https://think.ing.com/articles/historic-day-in-german-politics-as-the-afd-wins-premiership-in-saxony-anhalt/) · Handelsblatt (https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html) · Euractiv (https://www.rapporteur.com/news/merz-warns-of-profound-turning-point-as-afd-takes-power/) · Financial Times (https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1)
+
+TECHNOLOGY AND AI
+• Competition chief Ribera says more antitrust probes into AI agents are coming.
+• Nvidia faces scrutiny over chip diversion and export-control compliance; shares fell nearly 9%.
+Sources: Euractiv (https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/) · Wired (https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/) · Nikkei Asia (https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2) · TechCrunch (https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+
+FINANCE AND ECONOMY
+• ECB nominee Hernández de Cos backs joint EU debt for common projects while stressing fiscal discipline.
+• German industrial output fell sharply in October, weakening the resilience narrative; AMLA named institutions provisionally eligible for direct supervision.
+Sources: EUobserver (https://euobserver.com/254146/next-ecb-chief-backs-joint-debt-for-eu-projects-tells-debt-laden-member-states-to-fix-their-own-finances/) · Euractiv (https://www.rapporteur.com/news/curbing-europes-public-debt-absolutely-critical-warns-next-ecb-chief/) · ING Think (https://think.ing.com/snaps/german-industrial-production-oct26/) · AFM (https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-voorlopige-amla-partijen)
+
+GEOPOLITICS AND CONFLICT
+• Xi tells Tusk China–Europe differences are 'temporary' as European leaders visit Beijing.
+• Iran claims capture of a US drone boat near Hormuz; Security Council meets on Iran's nuclear programme.
+• EU lists 19 strategic foreign mining projects needing €16.6bn, mostly from private investors.
+Sources: Euractiv (https://www.rapporteur.com/news/xi-tells-polish-pm-that-china-europe-differences-are-temporary/) · Ars Technica (https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/) · Foreign Policy (https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/) · UN News (https://news.un.org/en/story/2026/12/1168949)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
