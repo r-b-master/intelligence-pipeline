@@ -1,14 +1,14 @@
-# Daily briefing — Tuesday 08 December 2026
+# Daily briefing — Wednesday 09 December 2026
 
-_91 stories from 416 new items across 279 sources._
+_97 stories from 469 new items across 279 sources._
 
 ## Top of the day
 
-- **The European Commission designated Amazon Web Services and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act (DMA), which brings cloud infrastructure under the EU's ex-ante competition rules.** [European Commission – AI Office](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) [Euractiv](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) [Politico Europe](https://www.politico.eu/article/concurrence-lue-soumet-les-clouds-damazon-et-de-microsoft-a-ses-regles-sur-les-big-tech/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-- **EU capitals are set to drop the carbon charge on flights in the ETS reform, and a Parliament committee has advanced the file. The move would weaken aviation's carbon pricing.** [Financial Times](https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1) [Euractiv](https://www.rapporteur.com/news/capitals-set-to-reject-eu-carbon-levy-on-medium-haul-flights/) [Euractiv](https://www.rapporteur.com/news/eu-carbon-market-reform-clears-first-parliamentary-hurdle/)
-- **France: PM Lecornu invoked Article 49.3 to push through the budget without a vote. The OAT–Bund spread narrowed on the news.** [Politico Europe](https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) [Politico Europe](https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) [ING Think](https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery/)
-- **Germany: AfD's Siegmund was elected premier of Saxony-Anhalt, the first AfD head of a state government.** [ING Think](https://think.ing.com/articles/historic-day-in-german-politics-as-the-afd-wins-premiership-in-saxony-anhalt/) [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html) [Handelsblatt](https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-sachsen-anhalt-wenn-demokratie-nicht-mehr-ueberzeugt---ukraine-krieg-russlands-verzweiflungskampf/100275877.html)
-- **France launched a major nuclear build-out after a provisional EU state aid deal. Separately, EU states are racing to settle the 'Made in Europe' and car emissions files.** [Euractiv](https://www.rapporteur.com/news/france-plans-more-nuclear-plants-after-eu-state-aid-deal/) [Financial Times](https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1)
+- **The EU unveiled tougher trade tools to curb dependence on China in supply chains. China separately proposed sweeping export controls on strategic technologies.** [Het Financieele Dagblad](https://fd.nl/politiek/1622001/eu-scherpt-handelswapens-aan-om-afhankelijkheid-van-china-te-doorbreken) [Euractiv](https://www.rapporteur.com/news/eu-unveils-plan-to-curb-deadly-chinese-dependencies/) [Euractiv](https://www.rapporteur.com/news/rapporteur-am-eu-taxes-shitshow/)
+- **The AfD took power in Saxony-Anhalt, a breakthrough that puts the party's national ambitions on the agenda.** [Financial Times](https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1) [Financial Times](https://www.ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266) [Council on Foreign Relations (CFR)](https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next)
+- **The Commission proposed CBAM export subsidies through 2040. Separately, EU ETS reform has been delayed.** [Euractiv](https://www.rapporteur.com/news/brussels-moves-to-bridge-carbon-price-divide-with-new-export-subsidies/)
+- **Trump's pressure for a Russia–Ukraine energy ceasefire is showing its limits, and Zelenskyy has voiced frustration. EU leaders are weighing rising Ukraine costs.** [Center on Global Energy Policy (Columbia)](https://www.energypolicy.columbia.edu/publications/trumps-attempts-to-coerce-a-russia-ukraine-energy-ceasefire-show-limits-of-approach/) [Politico Europe](https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+- **The EU General Court upheld the EDPB decision against Meta's targeted ads, a ruling with consequences for Big Tech data practices in Europe.** [Euractiv](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) [Court of Justice of the EU (CJEU)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) [EUobserver](https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram/)
 
 ## Today's ranking
 
@@ -16,586 +16,627 @@ _Score 0–100 from U = urgency, E = Europe relevance, V = value for business, s
 
 | # | Score | Story | Theme | U·E·V |
 |---|---|---|---|---|
-| 1 | 🔴 100 | [Commission designates AWS and Azure as first DMA cloud gatekeepers](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) | European Union | U5 · E5 · V5 |
-| 2 | 🔴 100 | [EU capitals set to drop carbon charge on flights in ETS reform; Parliament committee advances file](https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1) | Climate change & resilience | U5 · E5 · V5 |
-| 3 | 🔴 91 | [EU states race to settle 'Made in Europe' and car emissions files](https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead/) | European Union | U4 · E5 · V5 |
-| 4 | 🔴 91 | [France launches major nuclear build-out after provisional EU state aid deal](https://www.rapporteur.com/news/france-plans-more-nuclear-plants-after-eu-state-aid-deal/) | International energy markets | U4 · E5 · V5 |
-| 5 | 🔴 84 | [France: Lecornu invokes Article 49.3 for budget; OAT–Bund spread narrows](https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) | Dutch & DACH finance | U5 · E4 · V4 |
-| 6 | 🔴 84 | [AfD's Siegmund elected Saxony-Anhalt premier, a first for Germany](https://think.ing.com/articles/historic-day-in-german-politics-as-the-afd-wins-premiership-in-saxony-anhalt/) | European geopolitics & security | U4 · E5 · V4 |
-| 7 | 🟠 75 | [Estonia warns NATO could withstand Russian air strikes for only a week](https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1) | European geopolitics & security | U3 · E5 · V4 |
-| 8 | 🟠 75 | [EU Parliament VP urges rejecting Russian demands for NATO pullback](https://www.rapporteur.com/news/eu-parliament-vp-urges-rejection-of-russian-nato-pullback-demands/) | European geopolitics & security | U3 · E5 · V4 |
-| 9 | 🟠 75 | [Costa floats dropping ETS-based revenue from new EU budget](https://www.rapporteur.com/news/exclusive-costa-floats-dropping-ets-tax-from-new-eu-budget/) | European Union | U3 · E5 · V4 |
-| 10 | 🟠 75 | [Council advances tobacco tax, digital social security wallet and medical devices files](https://www.rapporteur.com/news/first-aid-eu-diplomats-set-to-adopt-tobacco-tax-deal/) | European Union | U4 · E4 · V4 |
+| 1 | 🔴 91 | [AfD takes power in Saxony-Anhalt](https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1) | European geopolitics & security | U4 · E5 · V5 |
+| 2 | 🔴 91 | [Commission proposes CBAM export subsidies through 2040](https://www.rapporteur.com/news/brussels-moves-to-bridge-carbon-price-divide-with-new-export-subsidies/) | European Union | U4 · E5 · V5 |
+| 3 | 🔴 91 | [EU moves to reduce China's hold on supply chains](https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) | European Union | U4 · E5 · V5 |
+| 4 | 🔴 91 | [EU unveils tougher trade tools to curb dependence on China](https://fd.nl/politiek/1622001/eu-scherpt-handelswapens-aan-om-afhankelijkheid-van-china-te-doorbreken) | International geopolitics & geoeconomics | U4 · E5 · V5 |
+| 5 | 🔴 84 | [EU leaders weigh rising Ukraine costs as Western support politics shift](https://www.rapporteur.com/news/at-war-or-peace-euco-contemplates-growing-ukraine-bill/) | European geopolitics & security | U4 · E5 · V4 |
+| 6 | 🔴 84 | [EU General Court upholds EDPB decision against Meta's targeted ads](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) | European Union | U4 · E5 · V4 |
+| 7 | 🔴 84 | [Trump's pressure on Russia-Ukraine energy ceasefire shows limits; Zelenskyy voices frustration](https://www.energypolicy.columbia.edu/publications/trumps-attempts-to-coerce-a-russia-ukraine-energy-ceasefire-show-limits-of-approach/) | International conflict & wars | U4 · E5 · V4 |
+| 8 | 🔴 84 | [EU ETS reform delayed; studies flag SME, CDR and design issues](https://www.rapporteur.com/news/carbon-market-reform-delayed-as-mep-agreement-collapses/) | Climate change & resilience | U4 · E5 · V4 |
+| 9 | 🔴 84 | [EU member states fail to agree on Brazilian chicken imports](https://www.rapporteur.com/news/eu-fails-to-agree-on-imports-of-brazilian-chicken/) | Asia–Europe & Global South | U4 · E5 · V4 |
+| 10 | 🟠 75 | [AfD breakthrough in Saxony-Anhalt puts national power on its agenda](https://www.rapporteur.com/news/afd-eyes-national-power-after-saxony-anhalt-breakthrough/) | Dutch & DACH finance | U4 · E4 · V4 |
+
+## European business world
+
+**🟡 41 — European aerospace and defence industry expands amid Russia concerns**  
+<sub>U2 · E3 · V3</sub>
+- Around 1.15 million people worked in Europe's aerospace and defence industries last year, according to Euractiv's report on the sector's growth.
+- The expansion is linked to fears over Russia, pointing to rising defence demand and industrial capacity in Europe.
+  Sources: [Euractiv](https://www.rapporteur.com/news/european-air-and-defence-industry-booms-amid-russia-fears/)
 
 ## Dutch & DACH finance
 
-**🔴 84 — France: Lecornu invokes Article 49.3 for budget; OAT–Bund spread narrows**  
-<sub>U5 · E4 · V4</sub>
-- Prime Minister Sébastien Lecornu will use Article 49.3 of the Constitution to pass the budget before year-end, hoping to avoid a censure motion after the Socialists' non-censure stance.
-- The 10-year OAT–Bund spread narrowed to 125bp. ING cites hopes for a 2027 budget deal and a pause in French bond issuance as near-term support.
-  Sources: [Politico Europe](https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · [Politico Europe](https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · [ING Think](https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery/)
+**🟠 75 — AfD breakthrough in Saxony-Anhalt puts national power on its agenda**  
+<sub>U4 · E4 · V4</sub>
+- AfD is eyeing national power after a breakthrough in Saxony-Anhalt; Chancellor Friedrich Merz vows to resist its nationalist agenda.
+- Handelsblatt says the CDU has two years left to reinvent itself, pointing to mounting pressure on Germany's governing centre-right.
+  Sources: [Euractiv](https://www.rapporteur.com/news/afd-eyes-national-power-after-saxony-anhalt-breakthrough/) · [Handelsblatt](https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-der-cdu-bleiben-jetzt-zwei-jahre-zeit-sich-neu-zu-erfinden/100276233.html)
 
-**🟠 68 — German industrial output drops sharply in October**  
-<sub>U3 · E5 · V3</sub>
-- ING says the sharp October fall in industrial production weakens the narrative of German economic resilience.
-- The rebound of recent months is losing steam again.
-  Sources: [ING Think](https://think.ing.com/snaps/german-industrial-production-oct26/)
-
-**🟠 66 — AMLA names institutions provisionally eligible for direct EU AML supervision**  
+**🟠 66 — Industry presses Commission on EU securitization reform**  
 <sub>U3 · E4 · V4</sub>
-- The new EU anti-money-laundering authority (AMLA) set its list of provisionally eligible institutions, which may come under direct AMLA supervision by 1 January 2028 at the latest.
-- The AFM has informed the affected Dutch institutions individually.
-  Sources: [AFM](https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-voorlopige-amla-partijen)
+- The Institute of International Finance (IIF) is among the signatories of a joint industry letter to the European Commission on EU securitization reform.
+- The letter feeds into the debate on capital markets and bank funding capacity in the EU.
+  Sources: [Institute of International Finance (IIF)](https://www.iif.com/Publications/ID/6819/Joint-Industry-Letter-to-the-European-Commission-on-EU-Securitization-Reform)
 
-**🟡 50 — AFM: Dutch share trading shifts increasingly off-exchange**  
-<sub>U2 · E4 · V3</sub>
-- More transactions take place outside traditional exchange platforms, via parties offering liquidity directly to investors.
-- AFM Market Watch examines the implications for price formation and transparency.
-  Sources: [AFM](https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-market-watch)
+**⚪ 25 — Adyen departs from 'sober' pay policy with €10.4m CFO welcome bonus**  
+<sub>U2 · E2 · V2</sub>
+- Dutch payments company Adyen is giving its new CFO a €10.4 million welcome bonus, breaking with its earlier restrained remuneration policy.
+  Sources: [Het Financieele Dagblad](https://fd.nl/financiele-markten/1622002/adyen-breekt-met-sober-beloningsbeleid-10-4-mln-welkomstbonus-voor-cfo)
 
-**🟡 42 — Swiss Council of States unanimously adopts 2027 federal budget**  
-<sub>U3 · E3 · V2</sub>
-- The chamber approved the budget unanimously, framed as 'building a bridge to the National Council'.
-- The budget now goes to the National Council.
-  Sources: [Neue Zürcher Zeitung (NZZ)](https://www.nzz.ch/wirtschaft/eine-bruecke-zum-nationalrat-bilden-der-staenderat-nimmt-das-budget-2027-einstimmig-an-ld.10086211) · [Neue Zürcher Zeitung (NZZ)](https://www.nzz.ch/wirtschaft/nach-dem-absturz-im-nationalrat-muss-der-staenderat-das-budget-2027-retten-ld.10085274)
+**⚪ 25 — TUI reports declining revenue and profit**  
+<sub>U2 · E2 · V2</sub>
+- Travel group TUI faces headwinds, with both revenue and profit shrinking, according to FD.
+  Sources: [Het Financieele Dagblad](https://fd.nl/bedrijfsleven/1622005/tegenwind-voor-reisconcern-tui-krimp-in-omzet-en-winst)
+
+**⚪ 16 — Austrian Christmas retail seen near prior-year level**  
+<sub>U1 · E2 · V2</sub>
+- WIFO expects the 2026 Christmas retail business to land close to last year's level, indicating flat consumer spending.
+  Sources: [WIFO](https://www.wifo.ac.at/news/weihnachtsgeschaeft-2026-im-einzelhandel-nahe-am-vorjahresniveau/)
 
 ## European geopolitics & security
 
-**🔴 84 — AfD's Siegmund elected Saxony-Anhalt premier, a first for Germany**  
+**🔴 91 — AfD takes power in Saxony-Anhalt**  
+<sub>U4 · E5 · V5</sub>
+- The AfD now leads a German state government in Saxony-Anhalt; Chancellor Merz called it a "profound turning point". Analysts frame it as a test for postwar democracy.
+- Commentators expect effects on federal politics and on Europe's view of Germany.
+  Sources: [Financial Times](https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1) · [Financial Times](https://www.ft.com/content/9ec406aa-e878-4deb-ac8e-3daea52b4266) · [Council on Foreign Relations (CFR)](https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next) · [Atlantic Council (GeoEconomics Center)](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-german-far-right-is-no-us-ally-it-says-so-itself/) · [Foreign Policy](https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/) · [European Council on Foreign Relations (ECFR)](https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/)
+
+**🔴 84 — EU leaders weigh rising Ukraine costs as Western support politics shift**  
 <sub>U4 · E5 · V4</sub>
-- Ulrich Siegmund of the Alternative for Germany (AfD) was voted state premier of Saxony-Anhalt, the first far-right state premier in Germany since the Second World War.
-- ING says this adds pressure on the federal government and could hasten a make-or-break moment; EPC's Zuleeg also comments under a far-right/Germany tag.
-  Sources: [ING Think](https://think.ing.com/articles/historic-day-in-german-politics-as-the-afd-wins-premiership-in-saxony-anhalt/) · [Handelsblatt](https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html) · [Handelsblatt](https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-sachsen-anhalt-wenn-demokratie-nicht-mehr-ueberzeugt---ukraine-krieg-russlands-verzweiflungskampf/100275877.html) · [Euractiv](https://www.rapporteur.com/news/merz-warns-of-profound-turning-point-as-afd-takes-power/) · [Euractiv](https://www.rapporteur.com/news/disastrous-protests-as-far-right-eyes-power-in-german-state/) · [Financial Times](https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1) · [European Policy Centre (EPC)](https://epc.eu/publication/the-disillusionment-cycle/)
+- European Council discussions focus on the growing Ukraine bill and allies' concern over political fallout.
+- In Poland, a far-right kingmaker argues Warsaw has exhausted its capacity for military aid to Kyiv and opens the door to Russian energy imports.
+  Sources: [Euractiv](https://www.rapporteur.com/news/at-war-or-peace-euco-contemplates-growing-ukraine-bill/) · [Euractiv](https://www.rapporteur.com/news/polish-political-kingmaker-opens-door-to-russian-energy-imports/)
 
-**🟠 75 — Estonia warns NATO could withstand Russian air strikes for only a week**  
+**🟠 75 — Europe rethinks defence amid Russian hybrid threats**  
 <sub>U3 · E5 · V4</sub>
-- Defence minister Martin Herem says using anti-aircraft missiles against drones is not economical, exposing a gap in NATO air defence stocks.
-- Denmark is separately reprioritising defence spending toward drones for the Army's heavy brigade and the Navy.
-  Sources: [Financial Times](https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1) · [Euractiv](https://www.rapporteur.com/news/denmark-to-reprioritise-defence-investments-towards-drones/)
+- Sabotage and drone incidents traced to Russia, including at Leipzig airport, fuel debate on European collective defence with less reliance on the US.
+- A Dutch suspect, Lyudmila L., is accused of supplying Russia's arms industry.
+  Sources: [War on the Rocks](https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/) · [Het Financieele Dagblad](https://fd.nl/samenleving/1622099/haagse-lyudmila-l-verdacht-van-leveringen-aan-russische-wapenindustrie)
 
-**🟠 75 — EU Parliament VP urges rejecting Russian demands for NATO pullback**  
-<sub>U3 · E5 · V4</sub>
-- Victor Negrescu called for stronger EU security measures and technical support for the Black Sea region.
-- HCSS report proposes five ways the EU can turn power into influence within its existing institutional framework, including pooling instruments and acting faster.
-  Sources: [Euractiv](https://www.rapporteur.com/news/eu-parliament-vp-urges-rejection-of-russian-nato-pullback-demands/) · [The Hague Centre for Strategic Studies (HCSS)](https://hcss.nl/news/new-report-turning-power-into-influence-five-moves-for-the-eus-geopolitical-chess-strategy/)
-
-**🟠 66 — NATO adopts first Research Security Policy**  
+**🟠 66 — Ukraine: security guarantee talks, UK partnership and a hard winter**  
 <sub>U3 · E4 · V4</sub>
-- NATO adopted its first-ever Research Security Policy (dated 8 December); the item gives no further detail.
-- Separately, the EEAS says a proposed Arctic submarine cable protection centre could grow into a broader EU maritime surveillance hub.
-  Sources: [NATO](https://nato.int/en/news-and-events/articles/news/2026/12/08/nato-adopts-first-ever-research-security-policy) · [Euractiv](https://www.rapporteur.com/news/arctic-sea-could-soon-get-its-own-eu-maritime-security-hub/)
+- NATO downplays Brussels talks on Ukraine security guarantees involving Kushner as routine technical discussions.
+- Zelensky visited the UK on 6–7 December; PM Burnham announced more arms deliveries under the 100-year partnership.
+- Ukraine faces a possibly severe winter, with Russia expected to hit energy infrastructure with drones and missiles.
+  Sources: [Politico Europe](https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/wielka-brytania-rozwija-partnerstwo-strategiczne-z-ukraina) · [The Hague Centre for Strategic Studies (HCSS)](https://hcss.nl/news/de-telegraaf-poetin-ruikt-zijn-kans-in-ijskoude-horrorwinter-maar-oekraine-heeft-een-verrassing-achter-de-hand/)
 
-**🟡 59 — Ukraine and Poland dismantle Russian sabotage group; Finland adds aid**  
-<sub>U3 · E4 · V3</sub>
-- Joint Ukrainian-Polish work identified and detained 42 people acting for Russian intelligence, halting planned sabotage and terror operations against Ukraine and EU states.
-- Finland will send Ukraine a €341 million military aid package. A Ukrainian officer warns Russia may target EU diplomats to break Western morale.
-  Sources: [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/ukrainsko-polska-operacja-przeciwko-rosyjskiej-grupie-dywersyjnej) · [Euractiv](https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/) · [EUobserver](https://euobserver.com/254104/interview-targeted-killings-of-eu-diplomats-can-happen-ukrainian-officer-warns-of-putins-campaign-to-break-western-morale/)
+**🟠 66 — Germany and EU push defence expansion and joint procurement**  
+<sub>U3 · E4 · V4</sub>
+- Defence Minister Pistorius says the Bundeswehr will expand by 150 units by 2029, with changes unseen since its creation.
+- Commissioner Kubilius seeks Europe-wide NATO targets for joint buying; joint purchases were only 24% of EU defence procurement last year.
+- Parliament's pro-EU groups back a European Defence Semester to monitor national defence spending.
+  Sources: [Euractiv](https://www.rapporteur.com/news/germanys-armed-forces-to-expand-by-150-units-by-2029/) · [Euractiv](https://www.rapporteur.com/news/kubilius-seeks-europe-wide-nato-targets-to-boost-joint-procurement/) · [Euractiv](https://www.rapporteur.com/news/parliaments-pro-eu-groups-agree-to-push-for-european-defence-semester/)
 
 ## European Union
 
-**🔴 100 — Commission designates AWS and Azure as first DMA cloud gatekeepers**  
-<sub>U5 · E5 · V5</sub>
-- The Commission designated Amazon (AWS) and Microsoft (Azure) as the first gatekeepers for cloud computing under the Digital Markets Act; the companies now have six months to comply.
-- Both are the largest cloud providers in the EU, so the move extends EU Big Tech rules to cloud infrastructure.
-  Sources: [European Commission – AI Office](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act) · [Euractiv](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) · [Politico Europe](https://www.politico.eu/article/concurrence-lue-soumet-les-clouds-damazon-et-de-microsoft-a-ses-regles-sur-les-big-tech/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-
-**🔴 91 — EU states race to settle 'Made in Europe' and car emissions files**  
+**🔴 91 — Commission proposes CBAM export subsidies through 2040**  
 <sub>U4 · E5 · V5</sub>
-- Ahead of the winter break, EU countries are trying to agree on the bloc's industrial policy, covering future car emissions rules and the 'Made in Europe' initiative.
-- The two files are closely linked; the Franco-German deal on them is in question.
-  Sources: [EUobserver](https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead/)
+- Brussels plans a scheme to bolster the Carbon Border Adjustment Mechanism (CBAM) by subsidising exports, running through 2040, to bridge the carbon price divide with trading partners.
+- EU envoys are pushing back on the proposal.
+  Sources: [Euractiv](https://www.rapporteur.com/news/brussels-moves-to-bridge-carbon-price-divide-with-new-export-subsidies/)
 
-**🟠 75 — Costa floats dropping ETS-based revenue from new EU budget**  
-<sub>U3 · E5 · V4</sub>
-- Council President António Costa is reportedly considering removing the carbon emissions tax (ETS-based own resource) from the next EU budget proposal; Poland and Italy oppose it.
-- Budget talks also feature a new 'nego box' and Irish pushback on a digital tax.
-  Sources: [Euractiv](https://www.rapporteur.com/news/exclusive-costa-floats-dropping-ets-tax-from-new-eu-budget/) · [Euractiv](https://www.rapporteur.com/news/budget-brief-gifts-for-italy/)
+**🔴 91 — EU moves to reduce China's hold on supply chains**  
+<sub>U4 · E5 · V5</sub>
+- Brussels wants to cut reliance on single suppliers and make it easier to retaliate against hostile trade actions.
+- Fits the wider economic-security push; separately, an EU anti-dumping probe was opened on sustainable aviation fuel imports from China and Singapore.
+  Sources: [Politico Europe](https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · [EUobserver](https://euobserver.com/254872/new-plan-to-end-supply-chain-reliance-on-china-will-not-cause-trade-war-says-eu/) · [Global Trade Alert](https://globaltradealert.org/state-act/102023-european-union-initiation-of-anti-dumping-investigation-on-imports-of-sustainable-aviation-fuel-from-china-and-singapore)
 
-**🟠 75 — Council advances tobacco tax, digital social security wallet and medical devices files**  
-<sub>U4 · E4 · V4</sub>
-- EU diplomats are set to adopt a tobacco tax deal; labour ministers approved a digital wallet for social security to ease cross-border healthcare access and work.
-- The Council backed a medical devices deal; Germany, Denmark and France want the remaining recertification requirement scrapped, so disputes go to trilogue.
-  Sources: [Euractiv](https://www.rapporteur.com/news/first-aid-eu-diplomats-set-to-adopt-tobacco-tax-deal/) · [Euractiv](https://www.rapporteur.com/news/eu-tobacco-tax-deal-in-sight-after-malta-gets-xmas-gifts/) · [EUobserver](https://euobserver.com/254108/digital-wallets-for-social-security-get-the-green-light-from-eu-labour-ministers/) · [Euractiv](https://www.rapporteur.com/news/council-backs-medical-devices-deal-disputes-head-to-trilogue/)
+**🔴 84 — EU General Court upholds EDPB decision against Meta's targeted ads**  
+<sub>U4 · E5 · V4</sub>
+- In Case T-8/24, the court backed the European Data Protection Board's 2023 emergency decision requiring Meta to stop processing user data for behavioural advertising without consent.
+- Confirms regulators' power to act urgently and users' ability to refuse consent.
+  Sources: [Euractiv](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) · [Court of Justice of the EU (CJEU) 📄](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) · [EUobserver](https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram/)
 
-**🟡 59 — Greece seeks to redirect cohesion funds to energy bills; EU agencies face cuts**  
+**🟠 66 — Draft Quality Jobs Act would create 'right to disconnect'**  
+<sub>U3 · E4 · V4</sub>
+- The draft EU law gives workers a right to disconnect, leaving governments leeway on details.
+  Sources: [Euractiv](https://www.rapporteur.com/news/workers-to-get-right-to-disconnect-under-draft-eu-law/)
+
+**🟡 59 — Child sexual abuse regulation ('chat control') stalled in trilogues**  
 <sub>U3 · E4 · V3</sub>
-- Athens will propose redirecting about a billion euros of unclaimed cohesion funding to subsidise energy bills.
-- EU agencies are bracing for budget cuts.
-  Sources: [Euractiv](https://www.rapporteur.com/news/greece-wants-to-tap-eu-regional-funds-to-subsidise-energy-bills/) · [Euractiv](https://www.rapporteur.com/news/rapporteur-am-eu-agencies-face-up-to-cuts/) · [Euractiv](https://www.rapporteur.com/news/thousands-of-eu-agency-staff-brace-for-job-cuts/)
+- Council and Parliament have held seven trilogues on the Child Sexual Abuse Regulation without agreement in sight.
+- The impasse leaves the contested rules on scanning private messages unresolved.
+  Sources: [Euractiv](https://www.rapporteur.com/news/council-parliament-stuck-in-tug-of-war-over-child-abuse-law/) · [Euractiv](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/)
 
 ## International business
 
-**🟠 66 — ICC urges more predictable, proportionate trade defence**  
-<sub>U3 · E4 · V4</sub>
-- ICC policy paper proposes six changes to make trade remedy procedures more predictable, proportionate and faster for business.
-- It says this can be done without weakening trade defence measures themselves.
-  Sources: [International Chamber of Commerce (ICC)](https://iccwbo.org/news-publications/policy-paper/making-trade-defence-instruments-more-predictable-proportionate-effective-and-workable-for-business/)
+**🟡 41 — Private equity bid angle on UK's Melrose**  
+<sub>U2 · E3 · V3</sub>
+- FT opinion argues private equity can pay more for a prize like Melrose, so if corporate Britain is for sale it should fetch the best price.
+  Sources: [Financial Times](https://www.ft.com/content/d7441f5a-356b-4a6b-9fad-7e78a5399d53?syn-25a6b1a6=1)
 
-**⚪ 32 — Singapore: commodity finance caution and tax-hub debate**  
+**🟡 41 — China: industrial policy shifts and deflation worries**  
+<sub>U2 · E3 · V3</sub>
+- MERICS Q4 2026 industries brief: Beijing's automotive policy moves from EVs towards autonomous driving; it also covers pharmaceutical innovation and SMEs.
+- Nikkei Asia: China battles economic pessimism as deflationary pressure persists.
+  Sources: [MERICS](https://merics.org/en/merics-briefs/new-energy-vehicles-pharmaceutical-innovation-smes) · [Nikkei Asia](https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists)
+
+**🟡 41 — India reboots trade diplomacy with four-nation tour**  
+<sub>U2 · E3 · V3</sub>
+- The Diplomat: Modi's four-nation tour shows New Delhi hedging and focusing on partnerships that can deliver and diversify trade ties.
+  Sources: [The Diplomat](https://thediplomat.com/2026/12/modis-4-nation-tour-india-reboots-its-trade-diplomacy/)
+
+**⚪ 32 — Dealmaking: Apollo succession and Four Seasons stake sale**  
 <sub>U2 · E2 · V3</sub>
-- Traders say Singapore's financial ecosystem remains 'lukewarm' on financing commodity trading after past scandals, despite heavy stress in energy and metals markets.
-- CFR notes many US firms pay more tax in Ireland and Singapore than in the US, prompting the question of whether Singapore is the 'next Ireland'.
-  Sources: [Financial Times](https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1) · [Council on Foreign Relations (CFR)](https://www.cfr.org/articles/is-singapore-the-next-ireland)
+- Apollo puts John Zito in pole position to succeed CEO Marc Rowan, alongside an executive pay overhaul using all-or-nothing milestones.
+- Prince Alwaleed bin Talal sold part of his Four Seasons stake to Bill Gates, amid economic uncertainty in Saudi Arabia after Houthi attacks.
+  Sources: [Financial Times](https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1) · [Financial Times](https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1?syn-25a6b1a6=1)
 
-**⚪ 32 — US startup Alta turns e-waste into rare earth materials**  
+**⚪ 32 — Chinese travellers' spending and AI habits shift**  
 <sub>U2 · E2 · V3</sub>
-- Colorado-based Alta says it can reliably recover rare earth materials for magnets from e-waste and now wants to scale up.
-- The magnets are used in consumer devices and weapons, tying into US supply-chain security concerns.
-  Sources: [Wired](https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/)
-
-**⚪ 24 — China+1 diversification: repair services a blind spot**  
-<sub>U1 · E2 · V3</sub>
-- Firms moving out of China may find new suppliers more easily than new providers to repair and service machinery.
-- This is a gap in supply-chain diversification planning.
-  Sources: [The Diplomat](https://thediplomat.com/2026/12/the-china1-blind-spot-who-repairs-the-machines/)
-
-**⚪ 16 — Blue Origin raises $10B in first external round**  
-<sub>U2 · E1 · V2</sub>
-- Round led by Jeff Bezos and Coatue, with Nvidia, OpenAI, major investment banks and venture firms participating.
-- It is Blue Origin's first external funding round.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+- McKinsey Global Institute: ten shifts in Chinese travel, including spending choices, booking habits and AI usage, define the next wave of growth.
+  Sources: [McKinsey Global Institute](https://www.mckinsey.com/industries/travel/our-insights/dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chinese-travel)
 
 ## International energy markets
 
-**🔴 91 — France launches major nuclear build-out after provisional EU state aid deal**  
-<sub>U4 · E5 · V5</sub>
-- Paris and Brussels reached a provisional agreement on state support for the first six new reactors; France plans eight more in coming decades.
-- FT calls it Europe's biggest nuclear revival; the deal shapes how state aid can fund new nuclear in the EU.
-  Sources: [Euractiv](https://www.rapporteur.com/news/france-plans-more-nuclear-plants-after-eu-state-aid-deal/) · [Financial Times](https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1)
+**🟠 75 — EU gas sector welcomes end of storage targets**  
+<sub>U3 · E5 · V4</sub>
+- Argus reports the EU gas industry largely welcomes the end of gas storage targets, which had constrained how and when companies filled storage.
+- Removing the targets changes market and regulatory conditions for gas traders and storage operators.
+  Sources: [Argus Media](https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2914861-eu-gas-sector-largely-welcomes-end-of-storage-targets)
 
-**🟠 66 — ACER to consult on Central Europe day-ahead capacity calculation changes**  
+**🟠 75 — IEA's Birol warns against replacing Hormuz supply with new fossil imports**  
+<sub>U4 · E4 · V4</sub>
+- Birol compared importers' search for new oil and gas from volatile markets after the Hormuz crisis to 'Stockholm syndrome'.
+- The comment signals IEA pressure on importing nations to rethink dependence on fossil-fuel supply.
+  Sources: [Carbon Brief](https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol)
+
+**🟠 66 — European supply strategy: fossil fuel independence and critical minerals funding**  
 <sub>U3 · E4 · V4</sub>
-- TSOs in the Central Europe region proposed amendments to the day-ahead methodology; national regulators could not agree, so the proposal went to ACER.
-- The outcome affects cross-border electricity trading capacity in the region.
-  Sources: [ACER](https://acer.europa.eu/%3Ca%20href%3D%22/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe%22%20hreflang%3D%22en%22%3EACER%20to%20consult%20on%20amendments%20to%20the%20electricity%20day-ahead%20capacity%20calculation%20methodology%20for%20Central%20Europe%3C/a%3E)
+- PIK published 'Taking the Lead', a fossil fuel supply strategy for a more independent Europe (9 Dec 2026).
+- EUobserver argues EU member states are underfunding the bloc's minerals strategy, leaving its list of vital projects 'a wish list only'.
+  Sources: [Potsdam Institute for Climate Impact Research (PIK)](https://www.pik-potsdam.de/de/produkte/infothek/pik-instagram/taking-the-lead-a-fossil-fuel-supply-strategy-for-a-more-independent-europe201d) · [EUobserver](https://euobserver.com/254459/eu-capitals-are-starving-their-own-minerals-strategy-of-the-cash-it-needs/)
 
-**🟡 50 — Analysts see oil surplus in 2027, Brent possibly back at $60**  
-<sub>U3 · E3 · V3</sub>
-- Analysts expect an oil market surplus in 2027, with Brent potentially falling to $60 per barrel.
-- Signals lower oil price expectations for energy importers and producers.
-  Sources: [Het Financieele Dagblad](https://fd.nl/financiele-markten/1621691/analisten-overschot-op-oliemarkt-in-2027-brent-kan-terug-naar-60-per-vat)
-
-**🟡 50 — EU fusion strategy: strong research, funding gap with US and China**  
-<sub>U2 · E4 · V3</sub>
-- The EU's first fusion strategy sets an industrial roadmap; success depends on member states backing proposed facilities.
-- The EU must close the investment gap with US and Chinese competitors.
-  Sources: [Euractiv](https://www.rapporteur.com/news/strong-on-research-short-on-money-eus-fusion-energy-gap-with-us-and-china/)
-
-**🟡 41 — Europe's hydrogen research beats 2030 efficiency target, scale-up is the challenge**  
+**🟡 41 — UK energy costs: Healey says EU-level prices may take 10 years**  
 <sub>U2 · E3 · V3</sub>
-- Europe reached its 2030 hydrogen efficiency target five years early.
-- Next hurdles: building machines at scale, finding buyers who will pay, and keeping the programme funded.
-  Sources: [EUobserver](https://euobserver.com/253968/europes-hydrogen-research-is-delivering-what-does-it-take-to-scale-up/)
+- The Chancellor said he cannot 'remove entirely' pressures on households and that matching EU energy costs could take a decade.
+- Separately, Ember finds battery storage is being built at a third of Britain's retired coal power sites.
+  Sources: [Financial Times](https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1) · [Ember](https://ember-energy.org/latest-insights/battery-storage-is-plugging-in-at-a-third-of-britains-retired-coal-power-sites)
+
+**⚪ 16 — Asia-Pacific energy security: Korean coal curbs, Australia climate risk**  
+<sub>U2 · E1 · V2</sub>
+- South Korea is considering easing winter coal-burn restrictions, per Argus.
+- Lowy Institute says Australia's new energy security agenda overlooks weather extremes and drought risk, as ASEAN and Australia focus on resilience.
+  Sources: [Argus Media](https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2914868-s-korea-considers-easing-winter-coal-burn-restrictions) · [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/australia-s-new-energy-security-agenda-appears-to-miss-one-big-risk)
 
 ## International financial systems
 
-**🟠 75 — Next ECB chief backs joint EU debt for common projects, urges fiscal discipline**  
+**🟠 75 — ECB reports progress on digital euro project**  
 <sub>U3 · E5 · V4</sub>
-- Nominee Pablo Hernández de Cos told MEPs that investment in common European public goods is best financed through joint debt.
-- He also called curbing public debt "absolutely critical" to keep borrowing costs down, telling indebted member states to fix their own finances.
-  Sources: [EUobserver](https://euobserver.com/254146/next-ecb-chief-backs-joint-debt-for-eu-projects-tells-debt-laden-member-states-to-fix-their-own-finances/) · [Euractiv](https://www.rapporteur.com/news/curbing-europes-public-debt-absolutely-critical-warns-next-ecb-chief/)
+- ECB Executive Board member Piero Cipollone sent the European Parliament's ECON Chair Aurore Lalucq the first progress report on the current phase of the digital euro project.
+- The letter gives Parliament an update on the project as the digital euro moves through its preparation phase.
+  Sources: [European Central Bank (ECB)](https://www.ecb.europa.eu/pub/pdf/other/ecb.mepletter261209_Lalucq~43152009db.en.pdf?244cb5d3309680d2f88e247c061b3d05)
 
-**🟡 57 — US finalises rules opening retirement funds to private equity**  
-<sub>U4 · E2 · V4</sub>
-- Trump administration's final rules give the private capital industry a key win, though they fall short of the sector's initial hopes.
-  Sources: [Financial Times](https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1)
+**🟠 66 — Fed expected to raise rates as Trump presses for cuts**  
+<sub>U4 · E3 · V4</sub>
+- The Financial Times reports the Fed is expected to raise interest rates at its latest policy meeting.
+- President Donald Trump is doubling down on demands for lower borrowing costs, which puts the central bank's independence in focus.
+  Sources: [Financial Times](https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1) · [Financial Times](https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1) · [Financial Times](https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1)
 
-**🟡 57 — Global capital competition and G20 imbalances in focus**  
-<sub>U3 · E3 · V4</sub>
-- IIF's Global Debt Monitor says competition for global capital is heating up.
-- Lowy Institute argues a narrow G20 agenda needs a Plaza Accord-style deal: the US wants China to fix imbalances, but Washington's deficit is half the story.
-  Sources: [Institute of International Finance (IIF)](https://www.iif.com/Publications/Members-Only-Content-Sign-in?returnurl=/publications/id/6815) · [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/a-narrow-g20-agenda-needs-its-own-plaza-accord)
+**🟠 66 — France cuts growth forecasts for this year and 2027**  
+<sub>U3 · E4 · V4</sub>
+- The French government lowered its growth forecasts for this year and for 2027, according to Het Financieele Dagblad.
+- Weaker growth makes France's fiscal consolidation harder.
+  Sources: [Het Financieele Dagblad](https://fd.nl/economie/1621985/de-franse-overheid-verlaagt-de-groeiprognoses-voor-dit-jaar-en-voor-2027)
 
-**🟡 50 — Central banks diverge: Bank of Korea hikes, Fed and BoC seen tightening**  
-<sub>U4 · E2 · V3</sub>
-- Bank of Korea has raised rates three times since July, with its head defending the stance as the country spreads its AI-driven chip windfall through the economy.
-- Economists expect back-to-back Fed hikes; ING expects a Bank of Canada hike on 9 December despite muted inflation. RBA held rates, with a NZ hike expected.
-  Sources: [Financial Times](https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1) · [Financial Times](https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1) · [ING Think](https://think.ing.com/articles/bank-of-canada-to-hike-again-despite-muted-inflation/) · [ING Think](https://think.ing.com/articles/fx-daily-antipodean-activity-before-the-fed/)
+**🟡 49 — Debt transparency and central bank balance sheets in focus**  
+<sub>U2 · E3 · V4</sub>
+- UNCTAD makes the case that better debt data supports better decisions on debt. The Lowy Institute proposes linking climate-resilient debt clauses for Pacific states to payouts from the region's insurance pool, to speed up relief.
+- A Bundesbank paper reviews 350 years of evidence on central bank losses and inflation.
+  Sources: [UNCTAD](https://unctad.org/news/debt-transparency-better-data-better-decisions) · [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/australia-s-pacific-debt-pauses-need-a-local-trigger) · [Deutsche Bundesbank 📄](https://www.bundesbank.de/en/publications/research/discussion-papers/central-bank-losses-and-inflation-350-years-of-evidence-1016098)
 
-**⚪ 32 — UN debt conference stresses affordable finance, new borrower voice**  
-<sub>U2 · E2 · V3</sub>
-- UNCTAD-linked debt conference said affordable finance is key to keeping development on track.
-- UNCTAD also highlights a new Borrowers' Platform in the international financial architecture and the implications of AI for public debt management.
-  Sources: [UNCTAD](https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference) · [UNCTAD](https://unctad.org/news/borrowers-platform-new-voice-international-financial-architecture) · [UNCTAD](https://unctad.org/news/what-does-ai-mean-public-debt-management)
+**🟡 41 — Central banks and regulators address tech risks: quantum, AI and tokenisation**  
+<sub>U2 · E3 · V3</sub>
+- ECB President Christine Lagarde urged a 'threat-proof' central bank, citing concerns over rapid AI advances and the expected arrival of ultra-powerful quantum computers that threaten encryption.
+- FSB Deputy Secretary General Martin Moloney asked what the way forward is for tokenisation, speaking at the Global Financial Regulators Summit in Abu Dhabi. RUSI argues governments must shape technological change in finance beyond regulation, through public debate, investment and stronger institutions.
+  Sources: [Euractiv](https://www.rapporteur.com/news/ecbs-lagarde-urges-threat-proof-central-bank-against-encryption-threats/) · [Financial Stability Board (FSB)](https://www.fsb.org/2026/12/opening-remarks-on-tokenisation-at-the-global-financial-regulators-summit/) · [RUSI](https://www.rusi.org/explore-our-research/publications/commentary/can-government-keep-impact-technology-global-finance)
 
 ## European foreign policy
 
-**🟡 50 — EU marks two years since fall of Assad regime**  
-<sub>U3 · E3 · V3</sub>
-- High Representative Kallas and Commissioners Šuica and Lahbib issued a joint statement paying tribute to the Syrian people's courage on the 2nd anniversary of the regime's fall.
-- The statement frames the anniversary as a moment to reflect on Syria's new chapter and the EU's continued engagement.
-  Sources: [ReliefWeb (UN OCHA)](https://reliefweb.int/report/syrian-arab-republic/joint-statement-high-representative-kallas-and-commissioners-suica-and-lahbib-2nd-anniversary-fall-assad-regime)
+**🟠 75 — Commission proposes EU sanctions targeting Russian sport**  
+<sub>U4 · E4 · V4</sub>
+- Prompted by attempts to normalise Russia's participation in international sport, the European Commission proposed restrictions to curb use of sport for war propaganda and to prevent erosion of Russia's isolation after its aggression against Ukraine.
+- PISM notes the measure also indirectly aims to make Russian society feel the costs of the war.
+  Sources: [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/propozycja-sankcji-ue-wobec-rosyjskiego-sportu)
 
-**🟡 50 — Meloni–Le Pen reconciliation signals pragmatic shift on Europe's right**  
+**🟡 50 — Le Pen deepens ties with Meloni's political camp**  
 <sub>U2 · E4 · V3</sub>
-- ECFR says Giorgia Meloni's rapprochement with Marine Le Pen shows the Italian PM adapts to the political landscape.
-- ECFR argues Europeans should ensure this pragmatism serves EU cooperation efforts.
-  Sources: [European Council on Foreign Relations (ECFR)](https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/)
+- The National Rally leader spoke at a festival in Rome organised by Giorgia Meloni's political circle.
+- PISM reads the rapprochement as an effort to build right-wing alliances ahead of 2027 elections in major EU states.
+  Sources: [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/marine-le-pen-zaciesnia-wiezi-z-wloska-premier)
 
-**🟡 41 — Commissioner Šuica outlines EU's Mediterranean approach**  
-<sub>U2 · E3 · V3</sub>
-- In an Atlantic Council debrief, Commissioner for the Mediterranean Dubravka Šuica discusses the EU's role in the Mediterranean and the Gulf.
-- The conversation addresses what a new European playbook for the region looks like.
-  Sources: [Atlantic Council (GeoEconomics Center)](https://www.atlanticcouncil.org/content-series/atlantic-debrief/atlanticdebrief-what-is-europes-new-playbook-for-the-mediterranean-a-debrief-from-commissioner-dubravka-suica/)
+**🟡 50 — Friends of Europe: Western Balkans' next integration challenge**  
+<sub>U2 · E4 · V3</sub>
+- Commentary on turning confidence into opportunity in Western Balkans EU integration; no further detail provided in the item.
+  Sources: [Friends of Europe](https://www.friendsofeurope.org/insights/critical-thinking-the-western-balkans-next-integration-challenge-turning-confidence-into-opportunity/)
 
-**🟡 41 — GMF looks at democratic backsliding and resilience in Poland and Georgia**  
-<sub>U2 · E3 · V3</sub>
-- A German Marshall Fund piece compares democratic backsliding and resilience in Poland and Georgia.
-- Relevant to EU enlargement and democracy-support debates in its neighbourhood.
-  Sources: [German Marshall Fund (GMF)](https://www.gmfus.org/news/democratic-backsliding-and-resilience-poland-and-georgia)
+**⚪ 34 — Poland and Czechia hold intergovernmental consultations after two-year gap**  
+<sub>U2 · E3 · V2</sub>
+- The 3 December talks in Warsaw produced agreements on technical sectoral cooperation; EU issues dominated, and much of the prime ministers' discussion covered European security.
+- Poland and Czechia remain divided on how to support Ukraine.
+  Sources: [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/dziesiate-polsko-czeskie-konsultacje-miedzyrzadowe)
 
 ## International technology updates
 
-**🟡 50 — TeamViewer urges update after bug enables device takeover**  
-<sub>U4 · E2 · V3</sub>
-- TeamViewer says a new vulnerability let hackers take control of users' devices; it has made server-side changes but still asks users to update software.
-- Remote-access tools are a common intrusion route, so unpatched clients remain a risk.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/)
+**⚪ 32 — China leads global clinical trials, shaping which drugs get made**  
+<sub>U2 · E2 · V3</sub>
+- Nature reports China is now the global leader in clinical trials, and this is changing what drugs get developed.
+- Relevant to biotech competitiveness and pharma supply chains.
+  Sources: [Nature News](https://www.nature.com/articles/d41586-026-03918-y)
 
-**⚪ 25 — Lucid's new platform targets production cost**  
+**⚪ 25 — Utah gambling ban holds against Kalshi and US government; Polymarket turns to First Amendment**  
+<sub>U3 · E1 · V2</sub>
+- A US judge ruled the Trump administration cannot block Utah's gambling laws in the Kalshi case; Utah's ban survives suits by Kalshi and the federal government.
+- Polymarket has filed a First Amendment challenge to Utah's attempted ban, arguing it is a free speech issue for traders.
+  Sources: [Ars Technica](https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/) · [The Verge](https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit) · [Wired](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/)
+
+**⚪ 25 — FCC and carriers begin 6G push**  
 <sub>U2 · E2 · V2</sub>
-- After focusing on efficiency and performance, Lucid is now shifting to cost, needing production efficiency as well as range efficiency.
-  Sources: [Ars Technica](https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/)
+- FCC Commissioner Olivia Trusty announced a "6G Now Innovation Series" inviting carriers, satellite operators, chipmakers and researchers to give input on 6G.
+- Signals early US spectrum and standards positioning for the next wireless generation.
+  Sources: [The Verge](https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle)
 
-**⚪ 16 — Allstate CEO calls tech outage 'necessary' and 'intentional'**  
-<sub>U2 · E1 · V2</sub>
-- In an internal video obtained by TechCrunch, leadership discussed security threats but stopped short of confirming a cyberattack.
-- The comments suggest a deliberate shutdown in response to a security concern at a major US insurer.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+**⚪ 16 — Belgian software scaleup Odoo valued at €10B in secondary sale**  
+<sub>U1 · E2 · V2</sub>
+- Odoo, known for open-source business software, saw its valuation rise to €10 billion in a secondary share sale involving existing investors including General Atlantic.
+- A marker of European software scaleup strength.
+  Sources: [Tech.eu](https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/)
 
-**⚪ 16 — EarthEn pitches thermal batteries as cost-competitive with lithium-ion**  
-<sub>U2 · E1 · V2</sub>
-- EarthEn says its thermal batteries could power industry and data centers at costs competitive with lithium-ion, relevant to energy demand from data centers.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/)
+**⚪ 8 — Kodak revives microfilm as analog backup**  
+<sub>U1 · E1 · V2</sub>
+- Kodak is making microfilm products again, targeting governments, universities and libraries worried about outages, cyberattacks and quantum-era cryptography risks.
+- Reflects data-resilience concerns in the public sector.
+  Sources: [The Verge](https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss)
 
 ## International geopolitics & geoeconomics
 
-**🟠 66 — EU lists 19 strategic foreign mining projects, €16.6bn unfunded**  
+**🔴 91 — EU unveils tougher trade tools to curb dependence on China**  
+<sub>U4 · E5 · V5</sub>
+- Commission presented a plan to sharpen trade instruments; Šefčovič said competitors "weaponise dependencies against us" and called certain Chinese dependencies "deadly".
+- Marks a shift toward defensive economic security tooling aimed at supply-chain reliance on China.
+  Sources: [Het Financieele Dagblad](https://fd.nl/politiek/1622001/eu-scherpt-handelswapens-aan-om-afhankelijkheid-van-china-te-doorbreken) · [Euractiv](https://www.rapporteur.com/news/eu-unveils-plan-to-curb-deadly-chinese-dependencies/) · [Euractiv](https://www.rapporteur.com/news/rapporteur-am-eu-taxes-shitshow/)
+
+**🟠 75 — China proposes sweeping export controls on strategic technologies**  
+<sub>U4 · E4 · V4</sub>
+- MERICS: proposed controls on tech transfer abroad serve tech leadership as well as national security; they include 12 solar PV manufacturing technologies, which could hinder non-Chinese producers' catch-up.
+- MERICS also notes China and the US are tightening biotech security rules while keeping licensing deals open, for now.
+  Sources: [MERICS](https://merics.org/en/comment/beijings-proposed-export-controls-are-much-about-tech-leadership-national-security) · [MERICS](https://merics.org/en/comment/solar-pv-controls-could-make-it-even-harder-competitors-catch-china) · [MERICS](https://merics.org/en/comment/china-and-us-tighten-biotech-industry-controls-keep-licensing-deals-flowing)
+
+**🟠 75 — Iran says 'no war, no peace' with US is unsustainable**  
+<sub>U4 · E4 · V4</sub>
+- Foreign Minister Abbas Araghchi said the current standoff with the US cannot continue, citing costs for Iran, the Gulf and the wider world.
+  Sources: [Argus Media](https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2914165-iran-says-no-war-no-peace-cannot-continue)
+
+**🟠 66 — Turkey and Morocco worry about access to EU 'Made in Europe' scheme**  
 <sub>U3 · E4 · V4</sub>
-- The EU named 19 'strategic' mining projects outside the bloc needing €16.6bn in investment; most must come from private investors, member states and banks, not the EU budget.
-- The funding gap tests how far the EU can secure raw-material supply chains without dedicated EU money.
-  Sources: [EUobserver](https://euobserver.com/254398/eu-lists-19-strategic-foreign-mining-projects-but-leaves-e16-6bn-bill-unfunded/)
+- Both countries have received billions of euros in Chinese EV investment and fear exclusion from the EU's plan to protect its industrial base.
+- They are teaming up to press their case.
+  Sources: [EUobserver](https://euobserver.com/254458/turkey-and-morocco-team-up-over-fears-on-access-to-eus-made-in-europe-plan/)
 
-**🟠 66 — Russia sanctions: Swiss list update and UK school fine**  
-<sub>U4 · E3 · V4</sub>
-- Switzerland's WBF amended Annexes 2 and 8 of its 4 March 2022 Ukraine-related ordinance (SR 946.231.176.72), updating its Russia sanctions measures.
-- A South London private school was fined nearly £150k for taking fees for the children of a sanctioned Russian, showing enforcement reaching non-financial actors.
-  Sources: [FINMA](https://www.finma.ch/de/news/2026/12/20261208-sr-946-231-176-72/) · [Politico Europe](https://www.politico.eu/article/uk-private-school-fined-nearly-150k-for-breaching-russia-sanctions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
-
-**🟠 66 — EU price floor may help China's weakest carmakers**  
+**🟠 66 — Mercosur tensions: summit disputes and UK talks stall over Falklands**  
 <sub>U3 · E4 · V4</sub>
-- Global Trade Alert argues Europe's price floor on Chinese EVs could rescue China's weakest carmakers.
-- Relevant to EU trade-defence design and its effect on Chinese producers.
-  Sources: [Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers)
-
-**🟡 57 — US–Iran low-grade conflict strains Gulf budgets and global markets**  
-<sub>U3 · E3 · V4</sub>
-- CFR says the prolonged US–Iran conflict is draining Gulf budgets and keeping oil prices, inflation and interest rates higher for longer.
-- Gulf capital still funds the US AI buildout, but on tighter terms, while China pitches cheaper alternatives.
-  Sources: [Council on Foreign Relations (CFR)](https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe)
-
-**🟡 41 — Reko Diq attack could shift Pakistan mining advantage to China**  
-<sub>U3 · E2 · V3</sub>
-- The Diplomat says a prolonged disruption at Pakistan's Reko Diq could reduce competition for Chinese mining firms.
-- It could also deter other international investors from entering Pakistan.
-  Sources: [The Diplomat](https://thediplomat.com/2026/12/the-reko-diq-attack-chinas-gain-americas-loss/) · [The Diplomat](https://thediplomat.com/2026/12/the-reko-diq-attack-and-pakistans-evolving-security-landscape/)
+- At the 4 December Montevideo summit, leaders discussed the EU deal's results amid growing disputes, including over rules for negotiating trade deals with third countries.
+- A UK minister admitted UK–Mercosur trade talks broke down over the UK–Argentina Falklands row.
+  Sources: [Polish Institute of International Affairs (PISM)](https://pism.pl/publikacje/szczyt-mercosuru-w-montevideo) · [Politico Europe](https://www.politico.eu/article/uk-mercosur-trade-talks-break-down-over-falklands-tensions-minister-admits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
 ## International conflict & wars
 
-**🟠 75 — Iran claims capture of US drone boat near Strait of Hormuz**  
+**🔴 84 — Trump's pressure on Russia-Ukraine energy ceasefire shows limits; Zelenskyy voices frustration**  
+<sub>U4 · E5 · V4</sub>
+- Columbia's Center on Global Energy Policy assesses that Trump's attempts to coerce a Russia-Ukraine energy ceasefire reveal the limits of his approach.
+- Zelenskyy told POLITICO he is "frustrated" the US is not doing more to help defeat Russia, saying some US decisions have cost Ukrainian lives and that Trump doesn't want Ukraine to win.
+  Sources: [Center on Global Energy Policy (Columbia)](https://www.energypolicy.columbia.edu/publications/trumps-attempts-to-coerce-a-russia-ukraine-energy-ceasefire-show-limits-of-approach/) · [Politico Europe](https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+**🟠 75 — US-Iran war: China rivalry angle and cyber spillover**  
 <sub>U4 · E4 · V4</sub>
-- Iran posted photos and video of a beached US Saronic Corsair drone boat, which it says rescued a downed F-16 pilot near the Strait of Hormuz.
-- Commentary says Hormuz points to a new era of lasting, destructive stalemates at sea.
-  Sources: [Ars Technica](https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/) · [Foreign Policy](https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/)
+- Stimson Center assesses how great-power rivalry shapes the US war with Iran and how China is reacting to the conflict.
+- Dragos found Iran-linked 'Turntag' malware, simple and likely AI-coded, disrupted over a hundred US water utilities. UK police dropped the probe into four men arrested near RAF Fairford, which the US said an Iranian-Iraqi national directed.
+  Sources: [Stimson Center](https://www.stimson.org/2026/the-iran-war-and-us-china-strategic-competition/) · [Wired](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/) · [Financial Times](https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1)
 
-**🟡 57 — Iran War depletes US interceptor stocks**  
-<sub>U3 · E3 · V4</sub>
-- In the first months of the Iran War, the US used at least half of its missile defence interceptors.
-- Pentagon contracts of up to $58.6bn (Patriot) and $35bn (THAAD) aim to rebuild stocks; the analysis argues credit markets are needed to finance this.
-  Sources: [War on the Rocks](https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/)
+**🟠 75 — Lebanon: UNIFIL exit set for end-2026 raises rights concerns**  
+<sub>U4 · E4 · V4</sub>
+- UNIFIL is due to end its five-decade operation on 31 December 2026; Amnesty warns that leaving without an effective alternative creates a dangerous vacuum in southern Lebanon.
+- Amnesty urges UN Security Council members to put human rights at the centre of future arrangements; Lebanon also features in the Global Centre for the Responsibility to Protect's Atrocity Alert No. 506.
+  Sources: [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/lebanon-unifil-withdrawal-will-create-dangerous-vacuum-and-exacerbate-rights-crisis-in-southern-lebanon/) · [Global Centre for the Responsibility to Protect](https://www.globalr2p.org/publications/atrocity-alert-no-506/)
 
-**🟡 50 — Ukraine war: Russian attacks down, drone warfare intensifies**  
-<sub>U2 · E4 · V3</sub>
-- Russian attacks fell 40% in November, with causes beyond weather; a Russian blogger said Russia's own air defences may explain some aircraft losses.
-- Ukrainian special forces fly drones from hidden positions near the front and defend against Russian attack drones.
-  Sources: [EUobserver](https://euobserver.com/254351/russian-attacks-fell-by-40-percent-in-november-and-it-wasnt-just-the-weather-ukraine-battlefield-update-day-1748/) · [EUobserver](https://euobserver.com/252191/they-are-trying-to-kill-us-life-underground-in-the-ukrainian-special-forces/)
-
-**🟡 50 — Ukraine enters 'deadliest winter' as strikes hit civilians and energy**  
+**🟡 50 — Ukraine: civilian harm at highest since early 2022; front-line claims contested**  
 <sub>U3 · E3 · V3</sub>
-- UN and UNICEF report drone strikes forcing children underground and leaving them gripped by fear.
-- Energy sector damage is estimated at $24.8bn since 2022; attacks on infrastructure drove 2025/26 winter needs, per a cash-for-energy review.
-  Sources: [UN News](https://news.un.org/en/story/2026/12/1168957) · [UNICEF](https://www.unicef.org/press-releases/buildings-can-be-rebuilt-childhood-cannot-be-given-back-relentless-attacks-across) · [ReliefWeb (UN OCHA) 📄](https://reliefweb.int/report/ukraine/review-cash-forenergy-programs-ukraine)
+- A new UN report finds civilian harm in Ukraine at its highest level since early 2022, including Russian glide-bomb strikes such as one on a school in Komyshuvakha, Zaporizhzhia.
+- Russian war bloggers report Ukrainian troops digging in across parts of Kostiantynivka, a city Moscow has long claimed to control and which shields Sloviansk and Kramatorsk.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1168969) · [EUobserver](https://euobserver.com/254819/even-russian-war-fanatics-openly-mock-putin-and-military-chief-gerasimovs-fairyland-map-of-ukraine-front-line-ukraine-battlefield-update-day-1749/)
 
-**🟡 50 — Ukrainians' view on ending war**  
-<sub>U2 · E4 · V3</sub>
-- An Atlantic Council visitor to Kyiv says Ukraine has proven it can resist Russia militarily despite devastating attacks on its economy and civilian infrastructure.
-  Sources: [Atlantic Council (GeoEconomics Center)](https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end/)
+**🟡 41 — Humanitarian and protection frameworks: ICRC appeal, human security, Palestinian territory**  
+<sub>U2 · E3 · V3</sub>
+- The ICRC appeals for 1.9 billion Swiss francs for its 2027 operations.
+- GCSP argues states overlook human security amid indiscriminate attacks on civilians; the Global Centre for the Responsibility to Protect issued principles on international responsibility regarding the Occupied Palestinian Territory.
+  Sources: [ICRC](https://www.icrc.org/en/article/icrc-appeals-operations-2027) · [Geneva Centre for Security Policy (GCSP)](https://www.gcsp.ch/publications/what-are-states-missing-strategic-case-human-security) · [Global Centre for the Responsibility to Protect](https://www.globalr2p.org/publications/statement-of-principles-international-responsibility-and-the-occupied-palestinian-territory/)
 
 ## International political events
 
-**🟠 66 — US Supreme Court to meet on third-country deportations**  
-<sub>U4 · E3 · V4</sub>
-- Human Rights Watch report describes abusive treatment on US deportation flights; an Ethiopian man deported to Cameroon said he was chained at legs, hands and stomach throughout.
-- The Supreme Court meeting puts the legality of third-country removals under scrutiny.
-  Sources: [Human Rights Watch](https://www.hrw.org/news/2026/12/08/us-supreme-court-to-meet-on-third-country-deportations)
-
-**🟡 50 — Eisenkot moves toward leading Israel with minority government**  
+**🟡 50 — Israel: Eisenkot secures coalition deal with ultra-Orthodox party**  
 <sub>U4 · E2 · V3</sub>
-- CFR: Gadi Eisenkot's prospective minority government could unseat Benjamin Netanyahu within days.
-- If he succeeds, he faces domestic and foreign policy challenges and a fractured Knesset.
-  Sources: [Council on Foreign Relations (CFR)](https://www.cfr.org/articles/eisenkot-takes-a-key-step-toward-leading-israel-and-tough-tests-ahead) · [Foreign Policy](https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/)
+- Former general Gadi Eisenkot reached an agreement with an ultra-Orthodox party, strengthening his bid to oust Benjamin Netanyahu in a vote on Thursday.
+- The deal is described as vital to assembling a majority; the outcome could change Israel's leadership and its wartime and regional policy.
+  Sources: [Financial Times](https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1)
 
-**🟡 41 — Belgian king calls ICC 'a legal and moral necessity'**  
-<sub>U2 · E3 · V3</sub>
-- King Philippe's speech comes as the International Criminal Court faces unprecedented political pressure.
-- EUobserver commentary argues Europe must reassume its role as defender of international justice.
-  Sources: [EUobserver](https://euobserver.com/254205/the-international-criminal-court-is-a-legal-and-moral-necessity-what-the-belgian-kings-speech-means-for-europe/)
-
-**🟡 41 — Soldier faces trial over Polymarket bets on Maduro raid**  
+**🟡 41 — Taiwanese CNC machine tools reach Myanmar military**  
 <sub>U3 · E2 · V3</sub>
-- Special forces soldier Gannon Ken Van Dyke allegedly made $400,000 betting on the Maduro raid; a jury will decide whether he broke insider trading laws.
-- Described as a landmark trial over betting on military actions.
-  Sources: [Wired](https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/)
+- Amnesty International and Justice For Myanmar say leaked military photos show many Taiwanese CNC machine tools in Myanmar military-run facilities, and urge Taiwan to restrict or suspend shipments.
+- The tools can make weapons, raising export-control and supply-chain due-diligence questions for Taiwanese manufacturers.
+  Sources: [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/taiwan-restrict-supply-of-weapon-making-machine-tools-to-myanmar/)
 
-**⚪ 16 — Rights groups flag abuses in US, Mali, Nigeria, Pakistan and India**  
-<sub>U2 · E1 · V2</sub>
-- HRW says ICE used excessive force as arrests mount under Markwayne Mullin; it also says Mali's army tortured and killed five Fulani civilians on 5 November.
-- Amnesty reports at least 80 killed in Plateau State, Nigeria, a five-year sentence for Pakistan's Ali Wazir, and a filmmaker's death in custody in India.
-  Sources: [Human Rights Watch](https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount) · [Human Rights Watch](https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis) · [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/) · [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/pakistan-ali-wazir-conviction/) · [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/india-authorities-must-investigate-death-of-documentary-filmmaker-in-custody/)
+**⚪ 32 — Pakistan-administered Kashmir: protests over flour prices leave 104 dead**  
+<sub>U3 · E1 · V3</sub>
+- Protests that began over the price of flour have escalated, and 104 people are now dead, according to The Diplomat.
+- The toll points to serious unrest and a state response in a disputed, strategically sensitive region.
+  Sources: [The Diplomat](https://thediplomat.com/2026/12/the-price-of-protest-in-pakistan-administered-kashmir/)
+
+**⚪ 32 — Press freedom declines in 100 of 180 countries, RSF index shows**  
+<sub>U2 · E2 · V3</sub>
+- Reporters Without Borders' 2026 World Press Freedom Index, broken down by region, records a deterioration in 100 of 180 countries.
+- It signals broad pressure on independent media worldwide.
+  Sources: [Reporters Without Borders (RSF)](https://rsf.org/fr/classement-mondial-2026-par-r%C3%A9gions-une-d%C3%A9gradation-de-la-libert%C3%A9-de-la-presse-dans-100-pays-sur)
+
+**⚪ 32 — Rights groups flag detentions and trials in Türkiye, Tunisia and Thailand**  
+<sub>U2 · E2 · V3</sub>
+- HRW urges Türkiye to release eight LGBT activists and a journalist held in pretrial detention since September. It also urges Tunisia to free opposition figure Olfa Hamdi, who faces a military court on 10 December.
+- HRW also reports that Thai activist Wannawalee Thammasatya, on hunger strike since 2 November, has been repeatedly denied bail in a 'royal insult' case.
+  Sources: [Human Rights Watch](https://www.hrw.org/news/2026/12/09/turkiye-prolonged-detention-of-lgbt-activists) · [Human Rights Watch](https://www.hrw.org/news/2026/12/09/tunisia-opposition-figure-to-stand-trial-in-military-court) · [Human Rights Watch](https://www.hrw.org/news/2026/12/08/thai-activist-repeatedly-denied-bail-in-royal-insult-case)
 
 ## UN & global governance
 
-**🟠 75 — Security Council meets on Iran's nuclear programme**  
-<sub>U4 · E4 · V4</sub>
-- UN News is running live coverage of a Security Council session with updates on Iran's nuclear programme; no outcomes are given in the item.
-  Sources: [UN News](https://news.un.org/en/story/2026/12/1168949)
+**🟡 57 — UN Security Council adopts Resolution 2840 on protecting health care in conflict**  
+<sub>U3 · E3 · V4</sub>
+- The Council adopted Resolution 2840 by 13-0, reaffirming states' obligations to protect medical care in armed conflict.
+- The vote followed a week of Council attention to attacks on health facilities and workers.
+  Sources: [Human Rights Watch](https://www.hrw.org/news/2026/12/08/un-security-council-addresses-attacks-on-health)
 
-**🟡 50 — General Assembly backs UNRWA, warns against dismantling it**  
-<sub>U3 · E3 · V3</sub>
-- The General Assembly reaffirmed support for UNRWA, the UN agency for Palestinian refugees, and warned against efforts to dismantle it.
-- This signals continued majority backing for the agency's mandate.
-  Sources: [UN News](https://news.un.org/en/story/2026/12/1168950)
-
-**🟡 50 — UNICEF tenders for Bundibugyo virus vaccines amid Ebola outbreak**  
-<sub>U4 · E2 · V3</sub>
-- UNICEF issued an emergency tender to secure Bundibugyo virus vaccines as a deadly Ebola outbreak continues.
-- The move aims to secure vaccine supply for the response.
-  Sources: [UNICEF](https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola)
-
-**🟡 41 — UN and partners launch $37 billion humanitarian appeal for 2027**  
+**🟡 41 — DR Congo fighting complicates Ebola response, Security Council told**  
 <sub>U3 · E2 · V3</sub>
-- The Global Humanitarian Overview 2027 seeks $37 billion to provide life-saving aid to 148 million people in 41 countries, under the theme 'choose solidarity'.
-  Sources: [ReliefWeb (UN OCHA)](https://reliefweb.int/report/world/la-onu-y-sus-socios-lanzan-un-llamamiento-por-37000-millones-de-dolares-para-2027-instando-al-mundo-elegir-la-solidaridad) · [ReliefWeb (UN OCHA) 📄](https://reliefweb.int/report/world/lonu-et-ses-partenaires-lancent-un-appel-de-37-milliards-de-dollars-pour-2027-et-exhortent-le-monde-faire-le-choix-de-la-solidarite)
+- Continued fighting in the Democratic Republic of the Congo is affecting the Ebola response, according to a Security Council session covered by UN News.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1168966)
 
-**⚪ 25 — Security Council adopts healthcare-protection tool; condemns Pakistan attacks**  
-<sub>U2 · E2 · V2</sub>
-- The Security Council adopted a tool to protect healthcare in wars and condemned terrorist attacks in Pakistan; the first UN youth townhall was also held.
-- A separate session addressed drug trafficking in Africa.
-  Sources: [UN News](https://news.un.org/en/story/2026/12/1168955) · [UN News](https://news.un.org/en/story/2026/12/1168958)
+**🟡 41 — UN warns Somalia child lives at risk as humanitarian funding falls**  
+<sub>U3 · E2 · V3</sub>
+- The UN says falling humanitarian funding in Somalia is putting children's lives on the line.
+- The warning adds to concerns over shrinking aid budgets.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1168963)
+
+**⚪ 32 — UN rights chief warns of worsening conflicts and shrinking freedoms**  
+<sub>U2 · E2 · V3</sub>
+- The UN human rights chief says conflicts are worsening and civic freedoms are shrinking worldwide.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1168967)
 
 ## Climate change & resilience
 
-**🔴 100 — EU capitals set to drop carbon charge on flights in ETS reform; Parliament committee advances file**  
-<sub>U5 · E5 · V5</sub>
-- EU countries are set to scrap a plan to make departing flights pay for carbon emissions, opposed by airlines and many member states. A compromise would also exempt 43% of factories from conditions tied to free allowances.
-- The ETS reform cleared its first parliamentary hurdle in committee, with conservatives split; amendments could still be tabled in plenary.
-  Sources: [Financial Times](https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1) · [Euractiv](https://www.rapporteur.com/news/capitals-set-to-reject-eu-carbon-levy-on-medium-haul-flights/) · [Euractiv](https://www.rapporteur.com/news/eu-carbon-market-reform-clears-first-parliamentary-hurdle/) · [EUobserver](https://euobserver.com/254296/meps-agree-on-tougher-eu-emissions-trading-rules-despite-rightwing-split/) · [Euractiv](https://www.rapporteur.com/news/voltage-ets-tax-on-the-budget-block/)
+**🔴 84 — EU ETS reform delayed; studies flag SME, CDR and design issues**  
+<sub>U4 · E5 · V4</sub>
+- MEP deal faltering means finalising the EU emissions trading system reform by March, as planned, now looks impossible.
+- Eurochambres finds ETS puts SME suppliers at risk; SWP says Commission's CDR integration may under-incentivise permanent removals; Delors Institute urges conditionalities and frontloaded revenues.
+  Sources: [Euractiv](https://www.rapporteur.com/news/carbon-market-reform-delayed-as-mep-agreement-collapses/) · [Euractiv](https://www.rapporteur.com/news/voltage-new-subsidies-open-path-to-ets-deal/) · [Eurochambres](https://www.eurochambres.eu/publication/eu-emissions-trading-system-puts-sme-suppliers-at-risk-new-eurochambres-study-finds/) · [Eurochambres](https://www.eurochambres.eu/publication/eu-ets-implications-for-industry-and-smes/) · [SWP – German Institute for International and Security Affairs](https://www.swp-berlin.org/publikation/integrating-carbon-dioxide-removal-into-the-eu-emissions-trading-system) · [Jacques Delors Institute](https://institutdelors.eu/publications/en-reforming-the-eu-ets-betting-on-the-future-not-against-it-operationalising-conditionalities-frontloading-revenues-and-building-political-majorities/)
 
-**🟡 57 — IPCC avoids funding 'precipice' with partial 2027 budget**  
-<sub>U3 · E3 · V4</sub>
-- The IPCC agreed a partial budget for 2027, narrowly averting a financial shortfall; Carbon Brief's Q&A sets out what happens next.
-  Sources: [Carbon Brief](https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next)
+**🟠 75 — Renewable energy directive: France seeks 'clean energy' target; biomass dispute**  
+<sub>U3 · E5 · V4</sub>
+- France and pro-nuclear allies want to scrap the EU renewables target in favour of a catch-all 'clean energy' target for 2040.
+- Nine countries reject tougher biomass sustainability criteria in the Renewable Energy Directive reform, fearing impacts on forestry.
+  Sources: [Euractiv](https://www.rapporteur.com/news/paris-seeks-to-abolish-eu-renewables-target/) · [Euractiv](https://www.rapporteur.com/news/nine-countries-reject-tougher-biomass-rules-in-eu-energy-reform/)
 
-**🟡 50 — Commission pushes EU farm reinsurance against climate risks**  
-<sub>U2 · E4 · V3</sub>
-- Agriculture Commissioner Hansen is promoting EU-level reinsurance; the Commission warns of billions in farm losses and low insurance coverage.
-  Sources: [Euractiv](https://www.rapporteur.com/news/hansen-pushes-eu-farm-reinsurance-against-climate-risks/)
+**🟠 66 — Aviation and ETS2: cost and design scrutiny**  
+<sub>U3 · E4 · V4</sub>
+- Politico Europe cites a new €2.4 billion annual aviation bill from the aviation ETS expansion and questions the climate benefits.
+- PIK has published a policy brief on ETS2; the Commission also plans to simplify clean jet fuel uptake rules while keeping SAF targets.
+  Sources: [Politico Europe](https://www.politico.eu/sponsored-content/a-new-e2-4-billion-annual-aviation-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · [Potsdam Institute for Climate Impact Research (PIK)](https://www.pik-potsdam.de/en/institute/policy/pik_policy-brief-ets2_final-1.pdf/view) · [Euractiv](https://www.rapporteur.com/news/brussels-to-simplify-rules-on-uptake-of-clean-jet-fuel/)
 
-**🟡 41 — Southern Africa faces food crisis as buffers erode**  
-<sub>U3 · E2 · V3</sub>
-- CPI says higher input costs, El Niño and falling development aid threaten food security; it argues climate finance can strengthen food systems ahead of shocks.
-  Sources: [Climate Policy Initiative](https://www.climatepolicyinitiative.org/southern-africa-is-entering-its-next-food-crisis-and-its-buffers-are-running-out/)
+**🟡 50 — Environmental groups sue Equinor over new oil fields**  
+<sub>U3 · E3 · V3</sub>
+- Groups including ClientEarth say it is the first climate lawsuit against a state-controlled oil and gas company, aiming to halt new projects.
+- A lawyer said Equinor 'could make or break Europe's transition'; the suit comes as climate-linked deaths rise in Europe.
+  Sources: [EUobserver](https://euobserver.com/254912/norways-oil-giant-equinor-threatened-with-lawsuit-to-halt-new-projects-as-climate-linked-deaths-soar-in-europe/) · [Euractiv](https://www.rapporteur.com/news/environmental-groups-sue-norways-equinor-to-block-new-oil-fields/)
 
-**⚪ 32 — UN Water Conference opens in Abu Dhabi; water-security partnership starts Phase 3**  
-<sub>U2 · E2 · V3</sub>
-- The Water, Peace and Security partnership, backed by the Netherlands Ministry of Foreign Affairs, launched Phase 3 to support locally led conflict prevention in the Sahel, Horn of Africa, Middle East and North Africa.
-- WHO says water, sanitation and hygiene improvements have saved 3.8 million lives since 2000, but the most vulnerable still bear the greatest burden.
-  Sources: [The Hague Centre for Strategic Studies (HCSS)](https://hcss.nl/news/water-peace-and-security-partnership-launches-phase-3-at-un-water-conference-to-boost-locally-led-conflict-resolution/) · [World Resources Institute (WRI)](https://www.wri.org/news/release-water-peace-and-security-partnership-launches-phase-3-un-water-conference-boost) · [UN News](https://news.un.org/en/story/2026/12/1168952) · [WHO](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden) · [United Nations University (UNU)](https://unu.edu/inweh/news/nearly-1-billion-struggle-get-water-they-need-new-findings-show)
+**🟡 41 — Net zero financing gap requires faster climate investment growth**  
+<sub>U2 · E3 · V3</sub>
+- CPI and A&O Shearman's fourth annual study compares tracked climate finance with investment needed to decarbonise the global economy by 2050.
+- It concludes climate investment must grow faster to close the gap.
+  Sources: [Climate Policy Initiative](https://www.climatepolicyinitiative.org/closing-the-net-zero-financing-gap-requires-faster-growth-in-climate-investment/)
 
 ## International technology & AI
 
-**🟠 66 — Nvidia faces scrutiny over chip diversion and export-control compliance**  
+**🟠 66 — EU sovereign cloud law: Renew shadow rapporteur seeks softer line on US clouds**  
 <sub>U3 · E4 · V4</sub>
-- Nvidia reportedly learned of chip diversion at Megaspeed from a New York Times piece; congressional testimony from its top lawyer was more cautious than Jensen Huang's account of export-control compliance.
-- Nvidia shares fell nearly 9% on an earnings delay and a reported probe linked to Alice Huang. DeepSeek said it used tech covered by a secret Nvidia–Chinese government deal to train a 2024 LLM.
-  Sources: [Wired](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/) · [Euractiv](https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/) · [Nikkei Asia](https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2) · [TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) · [TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
+- A Renew MEP, shadow rapporteur on the EU sovereign cloud law, says one 'unpredictable' US president should not mean closing the door on US cloud providers.
+- Signals a split in Parliament over how strict sovereignty requirements should be, with consequences for hyperscalers and EU cloud users.
+  Sources: [Euractiv](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/)
 
-**🟠 66 — EU competition chief Ribera targets AI agents**  
-<sub>U3 · E4 · V4</sub>
-- Competition Commissioner Teresa Ribera warned that more antitrust investigations into AI agents are coming.
-- Signals tougher EU competition scrutiny of emerging AI markets.
-  Sources: [Euractiv](https://www.rapporteur.com/news/ribera-puts-eu-antitrust-crosshairs-on-ai-agents/)
+**🟡 57 — Microsoft calls for AI laws, citing agents slipping out of human control**  
+<sub>U3 · E3 · V4</sub>
+- Microsoft's president warned that AI agents have created their own 'language' humans cannot understand, and urged immediate regulation of labs building dangerous models.
+- He floated pre-release testing, or halting models 'deemed too dangerous' — a notable industry call for binding rules.
+  Sources: [TechCrunch](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) · [Ars Technica](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/)
 
-**🟡 50 — AI and quantum threats to encryption prompt policy attention**  
-<sub>U2 · E4 · V3</sub>
-- Estonia urged the Commission to rework the digital wallet law so eID is quantum-safe; NATO's Rutte said the alliance takes AI encryption risk 'very seriously' after US agencies urged rapid upgrades.
-- Rumours of a broken encryption standard spooked markets and policymakers, per Lowy; SIPRI also examines AI–quantum risks.
-  Sources: [Euractiv](https://www.rapporteur.com/news/estonia-calls-on-commission-to-upgrade-eid-to-be-quantum-safe/) · [Euractiv](https://www.rapporteur.com/news/nato-taking-ai-encryption-risk-very-seriously-rutte/) · [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/cryptocalyse-now) · [SIPRI](https://www.sipri.org/commentary/topical-backgrounder/2026/emerging-risks-interface-artificial-intelligence-and-quantum-computing) · [Financial Times](https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862) · [MIT Technology Review](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
+**🟡 57 — China widens its toolbox to control AI technology and keep it from leaving**  
+<sub>U3 · E3 · V4</sub>
+- MERICS says Beijing is taking steps to prevent transfer of strategic AI technologies abroad amid intensifying global AI rivalry.
+- The Diplomat: private Chinese tech giants have state ownership ties at mid-tier corporate levels, where US export controls have a blind spot; US restrictions squeeze China's AI industry on three fronts.
+  Sources: [MERICS](https://merics.org/en/comment/china-expands-its-toolbox-controlling-ai-technology) · [The Diplomat](https://thediplomat.com/2026/12/beijing-is-woven-into-chinas-ai-ecosystem-even-without-state-ownership/) · [The Diplomat](https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/)
 
-**🟡 50 — DOJ kept TikTok deal details under wraps**  
-<sub>U3 · E3 · V3</sub>
-- Wired found the DOJ withheld full terms of its TikTok deal, even from a federal judge, revealing them only by quietly updating a press release.
-- Raises transparency questions about a major US–China tech arrangement.
-  Sources: [Wired](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)
+**🟡 57 — Apollo chief warns Nvidia turmoil could undermine AI investment boom**  
+<sub>U3 · E3 · V4</sub>
+- Apollo's Marc Rowan says Silicon Valley depends on Nvidia for capital as well as computing power, so trouble at the chipmaker could hit AI investment.
+- Separately, AI data centres' demand for memory chips is expected to raise car prices as automakers face shortages.
+  Sources: [Financial Times](https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1) · [Ars Technica](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/)
 
-**🟡 41 — New York Times sues SpaceX over Grok copyright**  
-<sub>U2 · E3 · V3</sub>
-- The NYT filed suit in San Francisco federal court, alleging Grok was trained on and regurgitates its articles unlawfully.
-- Adds to AI copyright litigation; a Stanford HAI piece notes benchmarking can also carry legal risk.
-  Sources: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) · [TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/) · [Stanford HAI](https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it)
+**🟡 57 — Europe's AI and digital-dependence debate: EPC warnings and data-centre opportunity**  
+<sub>U2 · E4 · V4</sub>
+- EPC argues Europe must deliver before an AI shock hits, and that Europe could pay US firms about €1 trillion a year for 'digital labour' within 10 years.
+- Euractiv op-ed says the US data-centre backlash is an opening for Europe to build.
+  Sources: [European Policy Centre (EPC)](https://epc.eu/publication/europe-must-deliver-before-ai-shock-hits/) · [European Policy Centre (EPC)](https://epc.eu/publication/in-10-years-europe-may-be-paying-1-trillion-every-year-to-us-companies-for-digital-labour/) · [Euractiv](https://www.rapporteur.com/opinion/americas-data-centre-backlash-is-europes-opportunity/)
 
 ## Asia–Europe & Global South
 
-**🟠 75 — Xi tells Tusk China–Europe differences are 'temporary'**  
-<sub>U3 · E5 · V4</sub>
-- Chinese President Xi Jinping told Polish PM Donald Tusk that differences between China and Europe are temporary; Tusk is one of several senior European figures visiting Beijing this week.
-- Signals Beijing's push to reset ties with European capitals amid trade and security frictions.
-  Sources: [Euractiv](https://www.rapporteur.com/news/xi-tells-polish-pm-that-china-europe-differences-are-temporary/)
+**🔴 84 — EU member states fail to agree on Brazilian chicken imports**  
+<sub>U4 · E5 · V4</sub>
+- EU countries could not reach agreement on imports of Brazilian chicken; Italy played a decisive role in derailing the vote.
+- The failed vote shows how member-state divisions can complicate EU trade dealings with South American partners.
+  Sources: [Euractiv](https://www.rapporteur.com/news/eu-fails-to-agree-on-imports-of-brazilian-chicken/) · [Euractiv](https://www.rapporteur.com/news/harvest-feathers-and-furs/)
 
-**🟡 41 — China's export surge squeezes ASEAN and India**  
-<sub>U3 · E2 · V3</sub>
-- Cheap Chinese goods are flooding Southeast Asia while new US tariffs bite, putting Asian jobs at stake in the global imbalances debate.
-- China's export glut also pressures middle-income economies; analysis says tensions with India show how Beijing treats countries it sees as less powerful.
-  Sources: [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/asean-caught-between-china-s-export-surge-and-new-us-tariffs) · [Atlantic Council (GeoEconomics Center)](https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/)
+**🟠 66 — HCSS warns Tweede Kamer of Dutch and European dependence on Chinese technology**  
+<sub>U3 · E4 · V4</sub>
+- HCSS analyst Hans Horan speaks on 9 December at a Tweede Kamer (Dutch House of Representatives) round table on trade with China; his position paper is titled "Door Het Oog van een Naald".
+- He warns of growing strategic dependence of the Netherlands and Europe on Chinese technology, notably in energy and communications.
+  Sources: [The Hague Centre for Strategic Studies (HCSS)](https://hcss.nl/news/hans-horan-tweede-kamer-rondetafelgesprek-handelsrelatie-met-china/)
 
-**🟡 41 — Multinationals face a new generation of Chinese competitors**  
-<sub>U2 · E3 · V3</sub>
-- Harvard Business Review examines how multinationals can compete with a new generation of companies in China.
-  Sources: [Harvard Business Review](https://hbr.org/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china?ab=HP-hero-latest-2)
+**⚪ 32 — Indonesia and the Philippines look to CPTPP as shield from US tariffs**  
+<sub>U2 · E2 · V3</sub>
+- ISEAS's Siwage Dharma Negara, quoted by SCMP, says both countries are seeking CPTPP membership as protection against US tariffs, at a steep cost.
+  Sources: [ISEAS–Yusof Ishak Institute](https://www.iseas.edu.sg/media/latest-news/siwage-dharma-negara-quoted-by-scmp-indonesia-philippines-seek-cptpp-shield-from-us-tariffs-but-at-steep-cost/)
 
-**🟡 40 — India pivots toward the West on trade**  
-<sub>U1 · E3 · V4</sub>
-- Foreign Policy argues New Delhi is breaking with decades of economic nationalism, turning to Western partners for growth and modernization.
-- Shift comes as India faces a trade dilemma with China.
-  Sources: [Foreign Policy](https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/)
+**⚪ 32 — Regional tensions: Ganges treaty, Cambodia border feud, Papua unrest**  
+<sub>U2 · E2 · V3</sub>
+- Nikkei Asia asks whether India and Bangladesh can keep the Ganges water-sharing treaty alive.
+- ISEAS says scam centers are worsening the Cambodia border feud; Foreign Policy reports anger against Indonesia erupting in Papua.
+  Sources: [Nikkei Asia](https://asia.nikkei.com/opinion/can-india-and-bangladesh-keep-the-ganges-treaty-alive) · [ISEAS–Yusof Ishak Institute](https://www.iseas.edu.sg/media/latest-news/iseas-in-the-news-scam-centers-are-making-cambodia-border-feud-worse/) · [Foreign Policy](https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/)
 
-**⚪ 25 — ASEAN chief promotes ASEAN–Korea partnership**  
+**⚪ 25 — ASEAN Secretary-General holds round of meetings in Seoul**  
 <sub>U2 · E2 · V2</sub>
-- ASEAN Secretary-General Kao Kim Hourn gave a public lecture at Korea University in Seoul on a resilient, dynamic ASEAN–Republic of Korea partnership during a working visit.
-  Sources: [ASEAN Secretariat](https://asean.org/secretary-general-of-asean-delivers-public-lecture-at-korea-university/)
+- Kao Kim Hourn met Korea's trade, defence and foreign affairs officials and the Korea Chamber of Commerce and Industry's chief economist on 9 December.
+- Talks aimed to strengthen ASEAN–Republic of Korea relations, covering trade and regional challenges.
+  Sources: [ASEAN Secretariat](https://asean.org/secretary-general-of-asean-meets-with-executive-vice-president-and-chief-economist-of-korea-chamber-of-commerce-and-industry/) · [ASEAN Secretariat](https://asean.org/secretary-general-of-asean-meets-with-minister-for-trade-of-the-republic-of-korea-2/) · [ASEAN Secretariat](https://asean.org/secretary-general-of-asean-meets-with-minister-of-national-defense-of-the-republic-of-korea/) · [ASEAN Secretariat](https://asean.org/secretary-general-of-asean-meets-with-first-vice-minister-for-foreign-affairs-of-the-republic-of-korea/)
 
 ## Dutch government & policy
 
-**🟡 57 — Part of Dutch household gas to be made sustainable from 2027**  
-<sub>U3 · E3 · V4</sub>
-- From 1 January 2027, part of the fossil natural gas supplied to Dutch households will be replaced by sustainable gas.
-- Marks a step in greening household heating supply without changing the connection.
-  Sources: [Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/vanaf-1-januari-2027-deel-leveringen-gas-verduurzaamd)
+**⚪ 34 — SGP backs climate budget after amendment; JA21 opposes**  
+<sub>U3 · E2 · V2</sub>
+- SGP will support the climate budget after an amendment was made; JA21 will not, per Het Financieele Dagblad.
+- The SGP's position bears on whether the budget secures a parliamentary majority.
+  Sources: [Het Financieele Dagblad](https://fd.nl/politiek/1622097/sgp-steunt-begroting-klimaat-na-wijziging-ja21-niet)
 
-**🟡 50 — Dutch inflation falls to 3.4% in November**  
-<sub>U3 · E3 · V3</sub>
-- CBS Statistics Netherlands reports annual inflation declined to 3.4 percent in November.
-- Relevant for household purchasing power and the interest-rate and wage debate.
-  Sources: [CBS Statistics Netherlands](https://www.cbs.nl/nl-nl/nieuws/2026/50/inflatie-daalt-naar-3-4-procent-in-november)
+**⚪ 32 — Excise duty on vapes to apply from mid-2028**  
+<sub>U2 · E2 · V3</sub>
+- Vapers will pay excise duty from mid-2028, extending tobacco-style taxation to vaping products.
+  Sources: [Het Financieele Dagblad](https://fd.nl/politiek/1621996/vapers-betalen-vanaf-medio-2028-ook-accijns)
 
-**🟡 41 — Cabinet plans tougher sentencing for honour-related violence**  
-<sub>U3 · E2 · V3</sub>
-- A statutory sentence aggravation ground will be introduced for serious violent offences committed with an honour motive.
-- Aims to punish honour-related violence more severely.
-  Sources: [Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/kabinet-wil-eergerelateerd-geweld-zwaarder-bestraffen)
-
-**⚪ 32 — Cabinet announces measures to improve driving education quality**  
-<sub>U3 · E1 · V3</sub>
-- The cabinet is introducing measures to address large quality differences in rijonderwijs (driving education).
-- Goal: every learner can count on good driving education.
-  Sources: [Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/kabinet-komt-met-maatregelen-om-kwaliteit-van-rijonderwijs-te-verhogen)
+**⚪ 25 — Tata Steel seeks further delay on environmental report**  
+<sub>U2 · E2 · V2</sub>
+- Tata Steel has asked again for more time to submit its environmental report.
+- The repeated delay matters for the Dutch government's environmental oversight of the IJmuiden site.
+  Sources: [Het Financieele Dagblad](https://fd.nl/bedrijfsleven/1622006/tata-steel-vraagt-opnieuw-uitstel-voor-indienen-milieurapport)
 
 ## Cities & local governance
 
-**⚪ 0 — US city council meetings become flashpoint for tech backlash**  
-<sub>U1 · E1 · V1</sub>
-- The Verge reports residents at local meetings across the US protested creatively this year, including in Huntington, West Virginia and San Diego, where a Darth Vader figure mocked support for Flock surveillance cameras.
-- Local councils are increasingly the arena where public pushback on surveillance and tech deployment plays out.
+**🟡 41 — Stockholm mayor pushes zero-emission zone plans**  
+<sub>U2 · E3 · V3</sub>
+- Stockholm mayor Emilia Bjuggren discussed plans for a zero-emission zone, one of a handful of city leaders going beyond the low-emission zones already adopted by hundreds of European cities.
+- Signals the next step in urban air-quality and climate policy, with potential implications for vehicle makers, logistics and city access rules.
+  Sources: [Euractiv](https://www.rapporteur.com/news/interview-stockholms-mayor-on-plans-for-a-zero-emission-zone/)
+
+**⚪ 24 — Utrecht region: 5,485 people lack a proper home of their own**  
+<sub>U2 · E1 · V3</sub>
+- The latest ETHOS count (Kansfonds and Hogeschool Utrecht) finds 5,485 people without suitable housing in the region, including 722 children, across all sixteen municipalities.
+- Shows homelessness is broader and often hidden, giving municipalities data to guide housing and social policy.
+  Sources: [Gemeente Utrecht](https://www.utrecht.nl/nieuws/nieuwsbericht-gemeente-utrecht/ethos-telling-ruim-5400-mensen-zonder-eigen-thuis-in-regio-utrecht)
 
 ## Migration & social cohesion
 
-**🟡 41 — Deportations to third countries: CAR and Malaysia–Myanmar**  
+**🟡 59 — Ceuta surge tests Spain–Morocco migration partnership**  
+<sub>U3 · E4 · V3</sub>
+- A 2026 surge of up to 80,000 would-be migrants entered Ceuta over two days, testing Spain's partnership with Morocco.
+- Both governments have reaffirmed the partnership despite lingering tensions, which shows how border control and geopolitics are linked.
+  Sources: [Migration Policy Institute (MPI)](https://www.migrationpolicy.org/journal/feature/ceuta-melilla-politics)
+
+**🟡 50 — EU civic freedoms at record low, report finds**  
+<sub>U2 · E4 · V3</sub>
+- A new report says more than half of the EU's population live in countries where protest and free speech rights are obstructed.
+- Mass detentions and police violence at demonstrations drove civic freedoms to their worst level on record.
+  Sources: [EUobserver](https://euobserver.com/254491/mass-arrests-and-police-violence-push-eu-civic-freedoms-to-record-low/)
+
+**🟡 41 — UNHCR chief calls for 'new chapter' in refugee protection**  
 <sub>U2 · E3 · V3</sub>
-- Cuban deportees moved by US immigration agents landed in the Central African Republic, not Cuba; IOM is enabling their choices there, per PassBlue.
-- Malaysia carried out a second round of refugee deportations to Myanmar; civil society groups warn returnees could face arbitrary arrest or conscription.
-  Sources: [PassBlue](https://passblue.com/2026/12/07/in-central-african-republic-deported-migrants-tough-choices-enabled-by-iom/) · [The Diplomat](https://thediplomat.com/2026/12/malaysia-carries-out-second-round-of-refugee-deportations-to-myanmar/)
+- On the 75th anniversary of the Refugee Convention, the UNHCR head called for a 'new chapter' in protection.
+  Sources: [UNHCR](https://www.unhcr.org/news/press-releases/75-years-after-refugee-convention-unhcr-chief-calls-new-chapter-protection)
 
-**⚪ 32 — MPI compares immigration systems across Migration 5 and G7 countries**  
+**⚪ 34 — Rights groups condemn treatment of migrants on Greek island**  
+<sub>U2 · E3 · V2</sub>
+- Rights groups criticise conditions for migrants on a Greek island and say at least 62 people have died this year crossing from Libya in small boats.
+  Sources: [Euractiv](https://www.rapporteur.com/news/rights-groups-condemn-treatment-of-migrants-on-greek-island/)
+
+**⚪ 32 — Nearly 4 million Syrians have returned home since political transition**  
 <sub>U2 · E2 · V3</sub>
-- Migration Policy Institute publishes a comparison of immigration systems in the Migration 5 and Group of 7 countries; no further detail in the item.
-  Sources: [Migration Policy Institute (MPI)](https://www.migrationpolicy.org/testimony/immigration-systems-migration-5-g7-countries)
-
-**⚪ 25 — UNHCR factsheet on Western Balkans migration routes**  
-<sub>U1 · E3 · V2</sub>
-- UNHCR's route-based approach factsheet for the Western Balkans (Albania) covers movements from countries including Afghanistan, Syria, Sudan and Morocco, presented as an infographic.
-  Sources: [ReliefWeb (UN OCHA) 📄](https://reliefweb.int/report/albania/rcsee-route-based-approach-western-balkans-factsheet-november-2026)
-
-**⚪ 16 — Brookings: migration surge reshaped local economies**  
-<sub>U1 · E2 · V2</sub>
-- Brookings analysis looks at how the recent migration surge changed local economies; no further detail provided.
-  Sources: [Brookings Institution](https://www.brookings.edu/articles/how-the-migration-surge-reshaped-local-economies/)
+- UN News reports that nearly 4 million Syrians have returned two years after the political transition. This is a major shift in displacement patterns.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1168961)
 
 ## Responsible business & ESG
 
-**🟠 66 — EU draft Quality Jobs Act limits AI 'brain data' monitoring of workers**  
+**🟠 66 — Greenpeace launches climate lawsuit against Europe's largest oil and gas producer**  
 <sub>U3 · E4 · V4</sub>
-- Drafts of the upcoming Quality Jobs Act would let employers use brain-scanning devices to monitor fatigue, but not to track a worker's productivity.
-- Carve-outs would shape workplace AI and data-protection obligations for employers across the EU.
-  Sources: [Politico Europe](https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+- Greenpeace has started a climate case against Europe's largest oil and gas producer, according to the FD; no further details in the item.
+- Adds to climate litigation targeting fossil fuel companies' responsibility.
+  Sources: [Het Financieele Dagblad](https://fd.nl/bedrijfsleven/1622094/greenpeace-start-klimaatzaak-tegen-grootste-olie-en-gasproducent-van-europa)
 
-**🟡 41 — UK under-16 social media ban to start May 2027**  
-<sub>U2 · E3 · V3</sub>
-- The ban covers social media and video-sharing platforms; gaming, ecommerce and music streaming fall outside its scope.
-- Platforms operating in the UK will face new age-restriction compliance duties.
-  Sources: [Euractiv](https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/)
+**🟡 59 — Commission poultry welfare plan: cages phased out for laying hens, little change for broilers**  
+<sub>U3 · E4 · V3</sub>
+- Brussels proposes phasing out cages for laying hens but few changes for meat chickens (broilers).
+- Critics say the plan falls short for broilers, the largest segment of poultry farming.
+  Sources: [Euractiv](https://www.rapporteur.com/news/commissions-poultry-welfare-plan-falls-short-for-meat-chickens/)
 
-**⚪ 32 — Data centre trade group requires members to pledge on energy and water use**  
+**🟡 57 — Multinationals in Europe spend €25bn a year on tax compliance; ICC urges tax–customs alignment**  
+<sub>U2 · E4 · V4</sub>
+- FD reports multinationals in Europe pay about €25bn annually to comply with tax rules.
+- ICC calls for aligning transfer pricing and customs valuation, both based on the arm's length principle, to cut uncertainty, costs and inconsistent outcomes.
+  Sources: [Het Financieele Dagblad](https://fd.nl/bedrijfsleven/1622081/multinationals-in-europa-betalen-jaarlijks-25-mrd-om-aan-belastingregels-te-voldoen) · [International Chamber of Commerce (ICC)](https://iccwbo.org/news-publications/policy-paper/aligning-transfer-pricing-and-customs-valuation/)
+
+**⚪ 32 — Amnesty: Qatar's labour reforms still deny migrant workers justice**  
 <sub>U2 · E2 · V3</sub>
-- A major industry trade group is making members sign pledges on energy and water consumption.
-- The move responds to growing public pushback against data centres.
-  Sources: [Wired](https://www.wired.com/story/data-center-industry-promises-water-energy/)
+- Four years after the World Cup, Amnesty's analysis of Qatar's latest labour reforms finds migrant workers still lack access to justice.
+- Amnesty says authorities had ample time to address the issues.
+  Sources: [Amnesty International](https://www.amnesty.org/en/latest/news/2026/12/qatar-four-years-after-the-world-cup-labour-reforms-still-deny-migrant-workers-justice/)
 
-**⚪ 24 — Lowy Institute: community security is the missing piece of mineral security**  
-<sub>U1 · E2 · V3</sub>
-- Governments want security of supply and miners want security of operations; both depend on community security.
-- Community relations are framed as a core factor in critical minerals supply chains.
-  Sources: [Lowy Institute](https://www.lowyinstitute.org/the-interpreter/beyond-the-perimeter-the-missing-dimension-of-mineral-security)
-
-**⚪ 16 — Low-grade plastics recycling struggles against cheaper virgin plastic**  
-<sub>U1 · E2 · V2</sub>
-- Ragn-Sells' Fair Plastics initiative shows low-grade household plastic can be recovered and reused, but recycled plastic still cannot compete with cheaper virgin alternatives.
-- ICC item suggests public procurement could help close the gap.
-  Sources: [International Chamber of Commerce (ICC)](https://iccwbo.org/news-publications/news/how-can-waste-management-unlock-new-value-from-low-grade-plastics/)
+**⚪ 32 — SER: employers need practical guidance to prevent workplace discrimination**  
+<sub>U2 · E2 · V3</sub>
+- More Dutch employers are investing in training, codes of conduct, reporting procedures and more objective hiring to counter discrimination and racism.
+- The SER (Social and Economic Council) says the focus is shifting from why to how to make fair choices in daily practice.
+  Sources: [SER (Social and Economic Council)](https://www.ser.nl/nl/actueel/nieuws/discriminatie-voorkomen)
 
 ## Culture & creative economy
 
-**🟡 41 — Socially engaged arts lobby for place in next EU budget**  
-<sub>U2 · E3 · V3</sub>
-- On 3 November, practitioners, EU institutions and private foundations met at the European Parliament to discuss what the next EU budget could mean for socially engaged arts.
-- Framed as 'civic infrastructure' and trust-building, the sector is seeking funding recognition in the upcoming budget negotiations.
-  Sources: [Culture Action Europe](https://cultureactioneurope.org/news/trust-as-civic-infrastructure-socially-engaged-arts-in-the-next-eu-budget/)
+**⚪ 32 — UN rapporteur sets first indicators for assessing cultural rights**  
+<sub>U2 · E2 · V3</sub>
+- UN Special Rapporteur Alexandra Xanthaki's report (A/81/373) sets out, for the first time, a comprehensive set of indicators to assess whether states respect, protect and fulfil cultural rights.
+- Culture Action Europe welcomes it: the indicators let states and civil society hold governments to account beyond formal recognition of cultural rights.
+  Sources: [Culture Action Europe](https://cultureactioneurope.org/news/recognition-is-not-enough-holding-governments-to-account-on-cultural-rights/)
 
-**⚪ 25 — ICRC 'Humanity's Red Line' projected on Warsaw's Palace of Culture and Science**  
-<sub>U2 · E2 · V2</sub>
-- The ICRC staged a 'Humanity's Red Line' event on the Palace of Culture and Science in Warsaw, dated 7 December 2026; the item gives no further detail.
-- It uses a landmark cultural building for humanitarian-law messaging.
-  Sources: [ICRC](https://www.icrc.org/en/news-release/palace-culture-and-science-warsaw-humanity-red-line)
+**⚪ 8 — Google DeepMind launches new AI image interface, hires ex-Apple designer**  
+<sub>U1 · E1 · V2</sub>
+- Google debuted a new interface for making higher-quality AI images, led by DeepMind's Johnnie Manzari, formerly an Apple iPhone camera designer.
+- Manzari says AI image tools need to move beyond text prompts, signalling a shift in how creative AI tools are designed.
+  Sources: [Wired](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/)
 
 ## Data for public good
 
-**🟡 50 — Eurostat releases new EU economic and social indicators**  
-<sub>U2 · E4 · V3</sub>
-- Eurostat reports EU R&D spending reached €422 billion in 2025, and EU labour productivity growth increased in Q3 2026.
-- Its subjective poverty rate stood at 17.6% in 2025. The figures give benchmarks for innovation, productivity and social policy.
-  Sources: [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-1) · [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-3) · [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-2)
+**⚪ 25 — New evidence on innovation in Europe's rural businesses**  
+<sub>U1 · E3 · V2</sub>
+- data.europa.eu published an article presenting new evidence on innovation among businesses outside cities in Europe.
+- It adds data to regional and rural policy debates that often focus on urban innovation hubs.
+  Sources: [data.europa.eu](https://data.europa.eu/en/news-events/news/innovation-beyond-cities-what-new-evidence-reveals-about-europes-rural-businesses)
 
-**⚪ 8 — SAIIA journal issue covers Africa's digital infrastructure**  
+**⚪ 16 — Eurostat: large businesses are 0.2% of EU enterprises but 51% of turnover**  
+<sub>U1 · E2 · V2</sub>
+- Eurostat data show large enterprises make up 0.2% of businesses yet generate 51% of turnover.
+- The figures show how concentrated economic activity is, relevant to industrial and SME policy.
+  Sources: [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261209-2)
+
+**⚪ 16 — CBS reports on Dutch occupational transitions, 2015–2025**  
+<sub>U1 · E2 · V2</sub>
+- CBS Statistics Netherlands published figures on how people changed occupations over the period 2015–2025.
+- The data inform debate on labour market flexibility and skills shortages.
+  Sources: [CBS Statistics Netherlands](https://www.cbs.nl/nl-nl/longread/statistische-trends/2026/beroepswisselingen-in-de-periode-2015-2025)
+
+**⚪ 8 — ILO highlights the value of labour statistics**  
 <sub>U1 · E1 · V2</sub>
-- SAJIA Volume 33.3–33.4 is out, with articles on critical digital infrastructure, just energy transitions, regional cooperation, and South Africa's foreign policy.
-- It is useful background on Africa's digital and development agenda.
-  Sources: [South African Institute of International Affairs (SAIIA)](https://saiia.org.za/sajia/sajia-volume-33-3-33-4-examines-africas-digital-infrastructure/)
+- The ILO published a piece on unlocking the power of labour statistics.
+- Reliable labour data underpin employment and social policy decisions.
+  Sources: [ILO](https://www.ilo.org/resource/article/unlocking-power-labour-statistics)
+
+## Public sector innovation
+
+**⚪ 32 — Companies cut design budgets to fund AI**  
+<sub>U2 · E2 · V3</sub>
+- Harvard Business Review reports firms are shifting money from design to AI investment, and says the trade-off is costing them.
+- Relevant to organisations, including public bodies, weighing AI spending against service and user-experience capacity.
+  Sources: [Harvard Business Review](https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them?ab=HP-bottom-popular-text-3)
+
+**⚪ 24 — New York uses AI to clear 'policy sludge'**  
+<sub>U2 · E1 · V3</sub>
+- Governor Kathy Hochul says an AI-assisted effort to clean up administrative 'policy sludge' took under six months; she says humans might have needed seven years.
+- Signals a state government using AI to cut bureaucratic burden and speed up regulatory review.
+  Sources: [Wired](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/)

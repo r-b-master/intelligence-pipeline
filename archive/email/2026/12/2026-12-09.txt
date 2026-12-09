@@ -1,0 +1,42 @@
+Daily briefing — Wed 09 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] AfD now leads a German state government in Saxony-Anhalt; Merz calls it a turning point. (Financial Times: https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1)
+2. [91] Commission proposes CBAM export subsidies through 2040; EU envoys push back. (Euractiv: https://www.rapporteur.com/news/brussels-moves-to-bridge-carbon-price-divide-with-new-export-subsidies/)
+3. [91] Brussels moves to cut reliance on single suppliers and ease retaliation against China. (Politico Europe: https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+4. [91] Šefčovič unveils tougher trade tools, calling some Chinese dependencies "deadly". (Het Financieele Dagblad: https://fd.nl/politiek/1622001/eu-scherpt-handelswapens-aan-om-afhankelijkheid-van-china-te-doorbreken)
+5. [84] EU leaders weigh rising Ukraine costs as political support wavers, including in Poland. (Euractiv: https://www.rapporteur.com/news/at-war-or-peace-euco-contemplates-growing-ukraine-bill/)
+
+GERMANY AND EUROPEAN POLITICS
+• Merz vows to resist AfD's nationalist agenda; Handelsblatt says the CDU has two years to reinvent itself.
+• Le Pen deepens ties with Meloni's camp ahead of 2027 elections.
+Sources: Euractiv (https://www.rapporteur.com/news/afd-eyes-national-power-after-saxony-anhalt-breakthrough/) · Handelsblatt (https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-der-cdu-bleiben-jetzt-zwei-jahre-zeit-sich-neu-zu-erfinden/100276233.html) · Financial Times (https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1) · Council on Foreign Relations (CFR) (https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next)
+
+ECONOMIC SECURITY AND TRADE
+• China proposes export controls on strategic technologies, including 12 solar PV manufacturing technologies, and widens controls on AI transfer.
+• Turkey and Morocco fear exclusion from 'Made in Europe' scheme; EU states fail to agree on Brazilian chicken imports.
+• UK–Mercosur talks broke down over the Falklands row.
+Sources: MERICS (https://merics.org/en/comment/beijings-proposed-export-controls-are-much-about-tech-leadership-national-security) · The Diplomat (https://thediplomat.com/2026/12/beijing-is-woven-into-chinas-ai-ecosystem-even-without-state-ownership/) · EUobserver (https://euobserver.com/254458/turkey-and-morocco-team-up-over-fears-on-access-to-eus-made-in-europe-plan/) · Euractiv (https://www.rapporteur.com/news/eu-fails-to-agree-on-imports-of-brazilian-chicken/)
+
+UKRAINE, DEFENCE AND SECURITY
+• Russian sabotage and drone incidents fuel European defence debate; Germany and Commission push expansion and joint procurement.
+• Zelenskyy voices frustration with US support; UN reports civilian harm at highest level since early 2022.
+• Commission proposes EU sanctions targeting Russian sport.
+Sources: War on the Rocks (https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/) · Het Financieele Dagblad (https://fd.nl/samenleving/1622099/haagse-lyudmila-l-verdacht-van-leveringen-aan-russische-wapenindustrie) · Euractiv (https://www.rapporteur.com/news/germanys-armed-forces-to-expand-by-150-units-by-2029/) · Center on Global Energy Policy (Columbia) (https://www.energypolicy.columbia.edu/publications/trumps-attempts-to-coerce-a-russia-ukraine-energy-ceasefire-show-limits-of-approach/)
+
+ENERGY AND CLIMATE
+• EU ETS reform finalisation by March now looks impossible; France seeks a 'clean energy' 2040 target replacing renewables goal.
+• EU gas industry welcomes end of storage targets; IEA's Birol warns against replacing Hormuz supply with new fossil imports.
+Sources: Euractiv (https://www.rapporteur.com/news/carbon-market-reform-delayed-as-mep-agreement-collapses/) · Eurochambres (https://www.eurochambres.eu/publication/eu-emissions-trading-system-puts-sme-suppliers-at-risk-new-eurochambres-study-finds/) · SWP – German Institute for International and Security Affairs (https://www.swp-berlin.org/publikation/integrating-carbon-dioxide-removal-into-the-eu-emissions-trading-system) · Jacques Delors Institute (https://institutdelors.eu/publications/en-reforming-the-eu-ets-betting-on-the-future-not-against-it-operationalising-conditionalities-frontloading-revenues-and-building-political-majorities/)
+
+TECHNOLOGY AND REGULATION
+• EU General Court upholds EDPB decision against Meta's behavioural advertising without consent.
+• Renew MEP seeks softer line on US clouds in EU sovereign cloud law; Microsoft urges AI laws.
+Sources: Euractiv (https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) · Court of Justice of the EU (CJEU) (https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) · EUobserver (https://euobserver.com/254694/eu-judges-back-emergency-action-over-how-meta-used-personal-data-for-ads-on-facebook-and-instagram/) · TechCrunch (https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+
+FINANCE AND MIDDLE EAST
+• Fed expected to raise rates as Trump demands cuts; France cuts growth forecasts.
+• Iran's Araghchi says 'no war, no peace' with US is unsustainable; Dragos reports Iran-linked malware hit US water utilities.
+Sources: Financial Times (https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1) · Het Financieele Dagblad (https://fd.nl/economie/1621985/de-franse-overheid-verlaagt-de-groeiprognoses-voor-dit-jaar-en-voor-2027) · Argus Media (https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2914165-iran-says-no-war-no-peace-cannot-continue) · Stimson Center (https://www.stimson.org/2026/the-iran-war-and-us-china-strategic-competition/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
