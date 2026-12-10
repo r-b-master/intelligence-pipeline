@@ -1,0 +1,40 @@
+Daily briefing — Thu 10 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] Costa cancels EU budget summit; decision pushed to mid-January after sudden Spanish move. (Euractiv: https://www.rapporteur.com/news/brussels-stunned-as-sanchez-blows-up-eu-budget-summit/)
+2. [91] German industry group BDI warns Commission trade-defence proposals must not add red tape. (BDI (Federation of German Industries): https://bdi.eu/de/articles/presse/vorschlaege-der-eu-kommission-zu-diversifizierung-und-handelsschutz-keine-neuen-administrativen-huerden-fuer-unternehmen)
+3. [91] EU negotiators agree digital euro and mandatory cash acceptance in Single Currency Package. (Oesterreichische Nationalbank (OeNB): https://www.oenb.at/news-und-events/presse/presseaussendungen/2026/20261210.html)
+4. [91] Swiss National Bank publishes its 10 December monetary policy assessment. (Swiss National Bank (SNB): https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210)
+5. [84] Macron signals larger French nuclear arsenal and possible deployment of nuclear-armed aircraft to allies. (Euractiv: https://www.rapporteur.com/news/nato-chief-ambassadors-visit-french-nuclear-base/)
+
+UKRAINE WAR AND EUROPEAN SECURITY
+• Putin gave no end date for the war and vowed to take all of Donetsk; Europe's role in talks is debated.
+• Ukraine approved a record 2027 defence budget at 43.5% of GDP; EU 'Military Schengen' mobility advanced.
+Sources: Euractiv (https://www.rapporteur.com/news/putin-gives-no-timeline-for-end-of-ukraine-war-in-marathon-news-conference/) · Geneva Centre for Security Policy (GCSP) (https://www.gcsp.ch/publications/europe-table-why-wider-format-could-unlock-ukraine-talks) · EUobserver (https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750/) · Neue Zürcher Zeitung (NZZ) (https://www.nzz.ch/international/ukraine-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021245)
+
+EU POLITICS AND TRADE
+• Von der Leyen said she will leave in 2029; capitals split on car CO2 limits and made-in-Europe rules.
+• Commission weighs stronger anti-coercion tools; US moves to bar Chinese automakers through 2042.
+• EU tightens rules on cheap foreign online goods; Meta lost court challenges over EU discovery requests.
+Sources: Handelsblatt (https://www.handelsblatt.com/politik/international/europaeische-kommission-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren/100276903.html) · Neue Zürcher Zeitung (NZZ) (https://www.nzz.ch/international/von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren-ld.10089319) · Politico Europe (https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Euractiv (https://www.rapporteur.com/news/capitals-fail-to-agree-on-car-co2-limits-made-in-europe-rules/)
+
+ENERGY AND CLIMATE
+• Energy ministers expected to trim Commission powers over electricity taxes and grid fees; Brussels reaffirms Russian oil ban by end-2027.
+• EDF board approved six new reactors, conditional on the 2027 finance bill and Commission agreement.
+• Commission considers counting nuclear in a new clean energy target.
+Sources: Euractiv (https://www.rapporteur.com/news/brussels-denied-more-sway-over-electricity-taxes-and-grid-fees/) · Politico Europe (https://www.politico.eu/article/la-construction-de-six-nouveaux-reacteurs-nucleaires-officialisee-par-edf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+MARKETS AND CENTRAL BANKS
+• Fed hiked and signalled more; US inflation 3.7%. BOJ raising rate to 1.5%; ECB meets next week.
+Sources: Financial Times (https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1) · Foreign Policy (https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/) · ING Think (https://think.ing.com/articles/rates-spark-are-we-set-for-a-big-bond-rally/) · Het Financieele Dagblad (https://fd.nl/financiele-markten/1622009/rentebesluit-zorgt-voor-nervositeit-maar-de-amerikaanse-beurzen-eindigen-vlak)
+
+TECH AND AI
+• Nvidia's Huang proposes renting chips to curb smuggling; AI chip export controls added to US defense bill.
+• Nscale pauses Anthropic data centre build and drops a $1.65bn acquisition.
+Sources: Wired (https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/) · Financial Times (https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1) · TechCrunch (https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) · Het Financieele Dagblad (https://fd.nl/bedrijfsleven/1622096/nvidia-meldt-dreiging-juridische-procedures-bij-kwartaalcijfers)
+
+POLITICS
+• Knesset elected Gadi Eisenkot to form government, ending Netanyahu's hold on power.
+Sources: Financial Times (https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1) · Handelsblatt (https://www.handelsblatt.com/politik/international/israel-abgewaehlt-aber-nicht-erledigt-netanjahus-plan-fuer-2027/100276742.html)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
