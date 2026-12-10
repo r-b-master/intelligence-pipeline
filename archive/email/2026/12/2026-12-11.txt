@@ -1,0 +1,30 @@
+Daily briefing — Fri 11 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [84] Von der Leyen and Costa meet Xi Sunday, after EU trade defense package aimed at China. (Politico Europe: https://www.politico.eu/article/von-der-leyen-to-meet-chinas-xi-jinping-sunday/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+2. [68] Trump-hosted Miami G20 raises questions over whether global governance institutions remain fit for purpose. (Council on Foreign Relations (CFR): https://www.cfr.org/articles/what-the-g20-meeting-in-miami-means-for-the-future-of-global-governance)
+3. [66] Thousands of organizations reportedly hit by NemesIIS exploits of critical Windows flaw. (Ars Technica: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)
+4. [57] Nvidia's Huang overhauls chip sales amid angry congressional scrutiny of AI chip exports. (Nikkei Asia: https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure)
+5. [50] UNOPS says UN can help move critical goods across Black Sea; obstacle political. (UN News: https://news.un.org/en/story/2026/12/1168983)
+
+EU–CHINA AND ECONOMIC SECURITY
+• CFR testimony says China dominates upstream pharmaceutical inputs; US seeks resilient supply chains. Lowy says tariff exemption for AI tech widens US deficit.
+• EU leaders' Xi meeting follows new trade defense measures; HRW says new Xinjiang rules codify control over Uyghur identity.
+Sources: Council on Foreign Relations (CFR) (https://www.cfr.org/articles/testimony-from-thomas-bollyky-on-chinas-dominance-in-pharmaceuticals) · Lowy Institute (https://www.lowyinstitute.org/the-interpreter/ai-is-burning-a-hole-in-trump-s-tariff-agenda) · Politico Europe (https://www.politico.eu/article/von-der-leyen-to-meet-chinas-xi-jinping-sunday/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Human Rights Watch (https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control)
+
+TECHNOLOGY AND AI
+• Nvidia faces House pressure over chip sales; a Google engineer resigned citing Google's AI weapons stance and development pace.
+• Windows vulnerability exploitation is wide and opportunistic, so many victims may be unaware of compromise.
+Sources: Nikkei Asia (https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure) · The Verge (https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing) · TechCrunch (https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) · Wired (https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)
+
+UKRAINE AND MIDDLE EAST
+• Zelenskyy tells POLITICO his faith in Trump is waning; commentary says Putin's battlefield claims are mocked, including by Russian war bloggers.
+• Het Financieele Dagblad reports Eisenkot as Israel's new prime minister; analysts expect Iran policy continuity, and Gaza's future remains unresolved.
+Sources: Politico Europe (https://www.politico.eu/article/zelenskyy-trump-kushner-putin-relations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/) · Het Financieele Dagblad (https://fd.nl/politiek/1622066/gadi-eisenkot-nieuwe-premier-van-israel-steun-voor-zijn-regering-in-parlement) · Financial Times (https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1)
+
+FINANCE AND EU POLITICS
+• US regulators plan to target risky market practices rather than designate individual non-banks as systemically risky.
+• Von der Leyen will not seek a third term; Metsola stays noncommittal on succession. France's Lisnard tested after polling surge.
+Sources: Financial Times (https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1) · Politico Europe (https://www.politico.eu/article/roberta-metsola-does-not-rule-out-running-for-european-commission-presidency/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
