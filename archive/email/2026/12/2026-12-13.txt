@@ -1,0 +1,33 @@
+Daily briefing — Sun 13 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Belgium's five-party coalition collapses after €10 billion budget savings talks fail. (Euractiv: https://www.rapporteur.com/news/belgian-king-accepts-resignation-of-government-after-budget-talks-fail-palace/)
+2. [100] Iran widens attacks on Gulf oil export routes, striking vessels off Fujairah. (Financial Times: https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1)
+3. [100] EU carbon price reform talks collapse as a blocking minority refuses compromise. (Euractiv: https://www.rapporteur.com/news/eu-carbon-price-reform-endgame-talks-break-down/)
+4. [92] Trump presses Zelenskyy to go to Moscow; Costa welcomes possible holiday truce. (Financial Times: https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1)
+5. [66] Hizbollah barricades Beirut streets in standoff over government disarmament plan. (Financial Times: https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1)
+
+EU POLITICS AND CLIMATE POLICY
+• Spain's outgoing government passed an unpopular EU budget decision to Feijóo's incoming administration; Catalan independence calls add pressure.
+• CBAM emissions-data verification is expected to be central in 2027, as ETS reform stalls.
+• France's Mélenchon keeps a quick NATO exit goal despite a Greens deal.
+Sources: Politico Europe (https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Euractiv (https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/) · Argus Media (https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2916397-carbon---in-focus-cbam-data-verification-key-for-2027)
+
+SECURITY AND GEOPOLITICS
+• Serbia declared a state of emergency after factory blasts killed 11 and injured 1,600; sabotage is not ruled out.
+• Poland seeks a permanent G20 seat, with Russia an obstacle; Russia looks to Arctic access as leverage over China.
+• German Foreign Minister Wadephul's Pakistan visit covered Iran, Ukraine and critical minerals.
+Sources: Euractiv (https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/) · Politico Europe (https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Financial Times (https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1) · The Diplomat (https://thediplomat.com/2026/12/russia-cant-escape-china-but-in-the-arctic-beijing-may-need-moscow/)
+
+BUSINESS AND MARKETS
+• Vance is set to tell business leaders globalism is over, per the FT.
+• WTI futures fell 6%; the US House advanced a farm bill including E15.
+• Birkenstock guides to 5–6% growth, about half of analyst forecasts.
+Sources: Financial Times (https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1) · Argus Media (https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2916266-oil-futures-wti-falls-by-6pc-update)
+
+TECHNOLOGY AND CYBER
+• The Apexx payment-processor breach has reached Virgin Atlantic; the UK Atomic Energy Authority suffered a suspected cyber attack.
+• OpenAI reportedly missed most November revenue targets; ex-lab safety staff lobby lawmakers on frontier AI.
+Sources: Financial Times (https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1) · TechCrunch (https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
