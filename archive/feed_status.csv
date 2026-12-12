@@ -1,12 +1,12 @@
 theme,organisation,website,feed_url,status,new_items_today
-Asia–Europe & Global South,ASEAN Secretariat,asean.org,https://asean.org/feed,RSS found,0
+Asia–Europe & Global South,ASEAN Secretariat,asean.org,https://asean.org/feed,RSS found,2
 Asia–Europe & Global South,African Union,au.int,https://au.int/en/rss.xml,RSS found,0
 Asia–Europe & Global South,Asia-Europe Foundation (ASEF),asef.org,https://asef.org/feed/,RSS found,0
 Asia–Europe & Global South,ECDPM,ecdpm.org,,Error: HTTPError,0
 Asia–Europe & Global South,European Think-tanks Group (ETTG),ettg.eu,https://ettg.eu/feed/,RSS found,0
 Asia–Europe & Global South,Gateway House,gatewayhouse.in,https://gatewayhouse.in/feed,RSS found,0
 Asia–Europe & Global South,ICRIER,icrier.org,https://icrier.org/feed,RSS found,0
-Asia–Europe & Global South,ISEAS–Yusof Ishak Institute,iseas.edu.sg,,Scraped (no feed),0
+Asia–Europe & Global South,ISEAS–Yusof Ishak Institute,iseas.edu.sg,,Scraped (no feed),4
 Asia–Europe & Global South,Institute for Security Studies (ISS Africa),issafrica.org,,Scraped (no feed),0
 Asia–Europe & Global South,South African Reserve Bank,resbank.co.za,,Error: SSLError,0
 Cities & local governance,Eurocities,eurocities.eu,https://eurocities.eu/comments/feed/,RSS found,0
@@ -15,23 +15,23 @@ Cities & local governance,Gemeente Utrecht,utrecht.nl,https://www.utrecht.nl/rss
 Cities & local governance,"OECD Centre for Entrepreneurship, SMEs, Regions and Cities",oecd.org/cfe,,Error: HTTPError,0
 Cities & local governance,Platform31,platform31.nl,https://www.platform31.nl/feed/,RSS found,0
 Cities & local governance,VNG (Association of Netherlands Municipalities),vng.nl,https://vng.nl/rss.xml,RSS found,0
-Climate change & resilience,Carbon Brief,carbonbrief.org,https://www.carbonbrief.org/feed,RSS found,0
+Climate change & resilience,Carbon Brief,carbonbrief.org,https://www.carbonbrief.org/feed,RSS found,1
 Climate change & resilience,Climate Action Tracker,climateactiontracker.org,,Scraped (no feed),0
 Climate change & resilience,Climate Policy Initiative,climatepolicyinitiative.org,https://www.climatepolicyinitiative.org/feed,RSS found,0
 Climate change & resilience,Copernicus Climate Change Service,climate.copernicus.eu,https://climate.copernicus.eu/rss.xml,RSS found,0
 Climate change & resilience,Deltares,deltares.nl,,Scraped (no feed),0
 Climate change & resilience,E3G,e3g.org,https://www.e3g.org/feed,RSS found,0
-Climate change & resilience,European Environment Agency (EEA),eea.europa.eu,,Error: ConnectTimeout,0
+Climate change & resilience,European Environment Agency (EEA),eea.europa.eu,,Scraped (no feed),0
 Climate change & resilience,Global Center on Adaptation (GCA),gca.org,https://gca.org/feed,RSS found,0
 Climate change & resilience,Grantham Research Institute (LSE),lse.ac.uk/granthaminstitute,https://www.lse.ac.uk/granthaminstitute/home/feed/,RSS found,0
 Climate change & resilience,IISD (Earth Negotiations Bulletin),iisd.org,,Error: HTTPError,0
 Climate change & resilience,IPCC,ipcc.ch,,Error: HTTPError,0
 Climate change & resilience,Potsdam Institute for Climate Impact Research (PIK),pik-potsdam.de,https://www.pik-potsdam.de/rss.xml,RSS found,0
-Climate change & resilience,UNDRR / PreventionWeb,undrr.org,https://www.undrr.org/rss.xml,RSS found,0
+Climate change & resilience,UNDRR / PreventionWeb,undrr.org,https://www.undrr.org/rss.xml,RSS found,3
 Climate change & resilience,UNEP,unep.org,,Scraped (no feed),0
 Climate change & resilience,UNFCCC,unfccc.int,,Scraped (no feed),0
 Climate change & resilience,World Resources Institute (WRI),wri.org,,Scraped (no feed),0
-Culture & creative economy,ASEF culture360,culture360.asef.org,,Scraped (no feed),0
+Culture & creative economy,ASEF culture360,culture360.asef.org,,Scraped (no feed),1
 Culture & creative economy,Creative Europe (European Commission),culture.ec.europa.eu,https://culture.ec.europa.eu/rss.xml,RSS found,0
 Culture & creative economy,Creative Industries Fund NL,stimuleringsfonds.nl,,Scraped (no feed),0
 Culture & creative economy,Culture Action Europe,cultureactioneurope.org,https://cultureactioneurope.org/news/rss,RSS found,0
@@ -40,46 +40,46 @@ Culture & creative economy,KEA European Affairs,keanet.eu,,Scraped (no feed),0
 Data for public good,Open Data Institute,theodi.org,,Scraped (no feed),0
 Data for public good,Our World in Data,ourworldindata.org,https://ourworldindata.org/atom.xml,RSS found,0
 Data for public good,The GovLab,thegovlab.org,,Scraped (no feed),0
-Data for public good,UN SDG Data (UN Statistics Division),unstats.un.org/sdgs,,Error: ReadTimeout,0
-Data for public good,data.europa.eu,data.europa.eu,,Scraped (no feed),0
-Dutch & DACH finance,AFM,afm.nl,https://www.afm.nl/rss,RSS found,0
+Data for public good,UN SDG Data (UN Statistics Division),unstats.un.org/sdgs,,Scraped (no feed),0
+Data for public good,data.europa.eu,data.europa.eu,,Scraped (no feed),2
+Dutch & DACH finance,AFM,afm.nl,https://www.afm.nl/rss,RSS found,3
 Dutch & DACH finance,BaFin,bafin.de,,Error: HTTPError,0
 Dutch & DACH finance,CPB Netherlands Bureau for Economic Policy Analysis,cpb.nl,,Scraped (no feed),0
 Dutch & DACH finance,De Nederlandsche Bank (DNB),dnb.nl,,Error: HTTPError,0
-Dutch & DACH finance,Deutsche Bundesbank,bundesbank.de,https://www.bundesbank.de/service/rss/en/633292/feed.rss,RSS found,0
+Dutch & DACH finance,Deutsche Bundesbank,bundesbank.de,https://www.bundesbank.de/service/rss/en/633292/feed.rss,RSS found,1
 Dutch & DACH finance,FINMA,finma.ch,https://www.finma.ch/rss/news,RSS found,0
-Dutch & DACH finance,Handelsblatt,handelsblatt.com,,Scraped (no feed),1
-Dutch & DACH finance,Het Financieele Dagblad,fd.nl,,Scraped (no feed),2
-Dutch & DACH finance,ING Think,think.ing.com,https://think.ing.com/rss,RSS found,0
+Dutch & DACH finance,Handelsblatt,handelsblatt.com,,Scraped (no feed),8
+Dutch & DACH finance,Het Financieele Dagblad,fd.nl,,Scraped (no feed),16
+Dutch & DACH finance,ING Think,think.ing.com,https://think.ing.com/rss,RSS found,10
 Dutch & DACH finance,KOF Swiss Economic Institute,kof.ethz.ch,,Scraped (no feed),0
-Dutch & DACH finance,Neue Zürcher Zeitung (NZZ),nzz.ch,,Scraped (no feed),0
+Dutch & DACH finance,Neue Zürcher Zeitung (NZZ),nzz.ch,,Scraped (no feed),4
 Dutch & DACH finance,Oesterreichische Nationalbank (OeNB),oenb.at,,Scraped (no feed),0
-Dutch & DACH finance,Swiss National Bank (SNB),snb.ch,,Scraped (no feed),0
-Dutch & DACH finance,WIFO,wifo.ac.at,,Scraped (no feed),0
+Dutch & DACH finance,Swiss National Bank (SNB),snb.ch,,Scraped (no feed),4
+Dutch & DACH finance,WIFO,wifo.ac.at,,Scraped (no feed),3
 Dutch & DACH finance,ifo Institute,ifo.de,,Scraped (no feed),0
-Dutch government & policy,CBS Statistics Netherlands,cbs.nl,,Scraped (no feed),0
+Dutch government & policy,CBS Statistics Netherlands,cbs.nl,,Scraped (no feed),2
 Dutch government & policy,PBL Netherlands Environmental Assessment Agency,pbl.nl,,Scraped (no feed),0
 Dutch government & policy,Raad van State,raadvanstate.nl,,Scraped (no feed),0
-Dutch government & policy,Rijksoverheid,rijksoverheid.nl,,Scraped (no feed),0
+Dutch government & policy,Rijksoverheid,rijksoverheid.nl,,Scraped (no feed),6
 Dutch government & policy,SCP Netherlands Institute for Social Research,scp.nl,,Scraped (no feed),0
-Dutch government & policy,SER (Social and Economic Council),ser.nl,https://www.ser.nl/nl/rss/news,RSS found,0
+Dutch government & policy,SER (Social and Economic Council),ser.nl,https://www.ser.nl/nl/rss/news,RSS found,1
 Dutch government & policy,Tweede Kamer,tweedekamer.nl,https://www.tweedekamer.nl/rss.xml,RSS found,0
 Dutch government & policy,WRR (Scientific Council for Government Policy),wrr.nl,,Scraped (no feed),0
 European Union,Bruegel,bruegel.org,https://www.bruegel.org/rss.xml,Error: HTTPError,0
-European Union,CEPS,ceps.eu,,Scraped (no feed),0
+European Union,CEPS,ceps.eu,,Scraped (no feed),1
 European Union,Council of the EU,consilium.europa.eu,,Error: HTTPError,0
 European Union,Court of Justice of the EU (CJEU),curia.europa.eu,,Scraped (no feed),0
 European Union,EUR-Lex,eur-lex.europa.eu,,Scraped (no feed),0
-European Union,EUobserver,euobserver.com,https://euobserver.com/feed/,RSS found,0
-European Union,Euractiv,euractiv.com,https://euractiv.com/feed/,RSS found,0
-European Union,European Central Bank (ECB),ecb.europa.eu,,Scraped (no feed),0
+European Union,EUobserver,euobserver.com,https://euobserver.com/feed/,RSS found,10
+European Union,Euractiv,euractiv.com,https://euractiv.com/feed/,RSS found,43
+European Union,European Central Bank (ECB),ecb.europa.eu,,Scraped (no feed),1
 European Union,European Commission – Press Corner,ec.europa.eu/commission/presscorner,,Scraped (no feed),0
 European Union,European Parliament,europarl.europa.eu,,Scraped (no feed),0
 European Union,European Parliamentary Research Service (EPRS),epthinktank.eu,,Scraped (no feed),0
 European Union,European Policy Centre (EPC),epc.eu,,Scraped (no feed),0
-European Union,Eurostat,ec.europa.eu/eurostat,,Scraped (no feed),0
+European Union,Eurostat,ec.europa.eu/eurostat,,Scraped (no feed),4
 European Union,Jacques Delors Institute,institutdelors.eu,https://institutdelors.eu/feed/,RSS found,0
-European Union,Politico Europe,politico.eu,https://www.politico.eu/feed/,RSS found,5
+European Union,Politico Europe,politico.eu,https://www.politico.eu/feed/,RSS found,10
 European business world,AmCham EU,amchameu.eu,,Scraped (no feed),0
 European business world,Atomico,atomico.com,,Error: HTTPError,0
 European business world,BDI (Federation of German Industries),bdi.eu,,Scraped (no feed),0
@@ -88,33 +88,33 @@ European business world,Confindustria,confindustria.it,,Scraped (no feed),0
 European business world,Eurochambres,eurochambres.eu,,Scraped (no feed),0
 European business world,Eurofound,eurofound.europa.eu,,Error: HTTPError,0
 European business world,European Commission – DG GROW,single-market-economy.ec.europa.eu,,Scraped (no feed),0
-European business world,European Investment Bank (EIB),eib.org,,Scraped (no feed),0
+European business world,European Investment Bank (EIB),eib.org,,Scraped (no feed),1
 European business world,European Round Table for Industry (ERT),ert.eu,,Scraped (no feed),0
 European business world,Invest Europe,investeurope.eu,https://www.investeurope.eu/rss,RSS found,0
 European business world,MEDEF,medef.com,,Error: HTTPError,0
 European business world,SMEunited,smeunited.eu,,Scraped (no feed),0
-European business world,Sifted,sifted.eu,https://sifted.eu/feed,RSS found,0
+European business world,Sifted,sifted.eu,https://sifted.eu/feed,RSS found,4
 European business world,VNO-NCW,vno-ncw.nl,,Scraped (no feed),0
-European foreign policy,Austrian Institute for International Affairs (oiip),oiip.ac.at,https://www.oiip.ac.at/feed,RSS found,0
+European foreign policy,Austrian Institute for International Affairs (oiip),oiip.ac.at,https://www.oiip.ac.at/feed,RSS found,1
 European foreign policy,Chatham House,chathamhouse.org,,Error: HTTPError,0
 European foreign policy,Danish Institute for International Studies (DIIS),diis.dk,,Scraped (no feed),0
 European foreign policy,Egmont Institute,egmontinstitute.be,,Scraped (no feed),0
 European foreign policy,Elcano Royal Institute,realinstitutoelcano.org,https://www.realinstitutoelcano.org/feed/,Error: HTTPError,0
-European foreign policy,European Council on Foreign Relations (ECFR),ecfr.eu,https://ecfr.eu/feed/,RSS found,0
+European foreign policy,European Council on Foreign Relations (ECFR),ecfr.eu,https://ecfr.eu/feed/,RSS found,2
 European foreign policy,European External Action Service (EEAS),eeas.europa.eu,,Scraped (no feed),0
 European foreign policy,Finnish Institute of International Affairs (FIIA),fiia.fi,https://fiia.fi/feed,RSS found,0
-European foreign policy,Friends of Europe,friendsofeurope.org,,Scraped (no feed),0
-European foreign policy,German Marshall Fund (GMF),gmfus.org,https://www.gmfus.org/rss.xml,RSS found,0
+European foreign policy,Friends of Europe,friendsofeurope.org,,Scraped (no feed),1
+European foreign policy,German Marshall Fund (GMF),gmfus.org,https://www.gmfus.org/rss.xml,RSS found,2
 European foreign policy,ISPI,ispionline.it,,Error: HTTPError,0
 European foreign policy,Istituto Affari Internazionali (IAI),iai.it,,Error: SSLError,0
 European foreign policy,Norwegian Institute of International Affairs (NUPI),nupi.no,,Scraped (no feed),0
-European foreign policy,Polish Institute of International Affairs (PISM),pism.pl,https://pism.pl/rss,RSS found,0
-European foreign policy,Swedish Institute of International Affairs (UI),ui.se,,Scraped (no feed),0
+European foreign policy,Polish Institute of International Affairs (PISM),pism.pl,https://pism.pl/rss,RSS found,5
+European foreign policy,Swedish Institute of International Affairs (UI),ui.se,,Scraped (no feed),1
 European geopolitics & security,Carnegie Europe,carnegieendowment.org/europe,,Scraped (no feed),0
 European geopolitics & security,Centre for European Reform (CER),cer.eu,https://www.cer.eu/rss.xml,RSS found,0
 European geopolitics & security,Clingendael,clingendael.org,,Error: HTTPError,0
 European geopolitics & security,DGAP – German Council on Foreign Relations,dgap.org,,Scraped (no feed),0
-European geopolitics & security,EU Institute for Security Studies (EUISS),iss.europa.eu,https://www.iss.europa.eu/rss.xml,RSS found,0
+European geopolitics & security,EU Institute for Security Studies (EUISS),iss.europa.eu,https://www.iss.europa.eu/rss.xml,RSS found,3
 European geopolitics & security,European Defence Agency (EDA),eda.europa.eu,,Scraped (no feed),0
 European geopolitics & security,European Leadership Network (ELN),europeanleadershipnetwork.org,https://europeanleadershipnetwork.org/feed,RSS found,0
 European geopolitics & security,IFRI,ifri.org,,Error: HTTPError,0
@@ -122,42 +122,42 @@ European geopolitics & security,IISS,iiss.org,,Error: HTTPError,0
 European geopolitics & security,Munich Security Conference,securityconference.org,,Scraped (no feed),0
 European geopolitics & security,NATO,nato.int,,Scraped (no feed),0
 European geopolitics & security,OSCE,osce.org,,Scraped (no feed),0
-European geopolitics & security,RUSI,rusi.org,https://www.rusi.org/rss/latest-commentary.xml,RSS found,0
-European geopolitics & security,SWP – German Institute for International and Security Affairs,swp-berlin.org,https://www.swp-berlin.org/rss.xml,RSS found,0
-European geopolitics & security,The Hague Centre for Strategic Studies (HCSS),hcss.nl,https://hcss.nl/feed/,RSS found,0
-International business,Financial Times,ft.com,https://ft.com/rss/news,RSS found,6
+European geopolitics & security,RUSI,rusi.org,https://www.rusi.org/rss/latest-commentary.xml,RSS found,1
+European geopolitics & security,SWP – German Institute for International and Security Affairs,swp-berlin.org,https://www.swp-berlin.org/rss.xml,RSS found,1
+European geopolitics & security,The Hague Centre for Strategic Studies (HCSS),hcss.nl,https://hcss.nl/feed/,RSS found,2
+International business,Financial Times,ft.com,https://ft.com/rss/news,RSS found,25
 International business,Global Trade Alert,globaltradealert.org,,Scraped (no feed),0
-International business,Harvard Business Review,hbr.org,,Scraped (no feed),0
-International business,International Chamber of Commerce (ICC),iccwbo.org,https://iccwbo.org/feed,RSS found,0
-International business,International Trade Centre (ITC),intracen.org,https://intracen.org/rss.xml,RSS found,0
-International business,McKinsey Global Institute,mckinsey.com/mgi,https://mckinsey.com/rss,RSS found,0
+International business,Harvard Business Review,hbr.org,,Scraped (no feed),12
+International business,International Chamber of Commerce (ICC),iccwbo.org,https://iccwbo.org/feed,RSS found,1
+International business,International Trade Centre (ITC),intracen.org,https://intracen.org/rss.xml,RSS found,10
+International business,McKinsey Global Institute,mckinsey.com/mgi,https://mckinsey.com/rss,RSS found,5
 International business,Nikkei Asia,asia.nikkei.com,,Scraped (no feed),2
 International business,OECD,oecd.org,,Error: HTTPError,0
 International business,Peterson Institute for International Economics (PIIE),piie.com,,Scraped (no feed),0
 International business,Reuters Business,reuters.com/business,,Error: HTTPError,0
 International business,The Economist,economist.com,,Error: HTTPError,0
-International business,UNCTAD,unctad.org,,Scraped (no feed),0
+International business,UNCTAD,unctad.org,,Scraped (no feed),1
 International business,WTO,wto.org,,Scraped (no feed),0
 International business,World Economic Forum,weforum.org,,Error: HTTPError,0
 International business,fDi Intelligence,fdiintelligence.com,,Error: HTTPError,0
 International conflict & wars,ACLED,acleddata.com,,Scraped (no feed),0
 International conflict & wars,Bellingcat,bellingcat.com,https://www.bellingcat.com/feed,RSS found,0
-International conflict & wars,Berghof Foundation,berghof-foundation.org,,Scraped (no feed),1
+International conflict & wars,Berghof Foundation,berghof-foundation.org,,Scraped (no feed),0
 International conflict & wars,Conflict Armament Research,conflictarm.com,,Scraped (no feed),0
-International conflict & wars,Geneva Centre for Security Policy (GCSP),gcsp.ch,https://www.gcsp.ch/rss.xml,RSS found,0
+International conflict & wars,Geneva Centre for Security Policy (GCSP),gcsp.ch,https://www.gcsp.ch/rss.xml,RSS found,5
 International conflict & wars,Global Centre for the Responsibility to Protect,globalr2p.org,,Scraped (no feed),0
-International conflict & wars,ICRC,icrc.org,https://www.icrc.org/en/rss/general,RSS found,0
+International conflict & wars,ICRC,icrc.org,https://www.icrc.org/en/rss/general,RSS found,2
 International conflict & wars,Institute for the Study of War (ISW),understandingwar.org,,Error: HTTPError,0
 International conflict & wars,International Crisis Group,crisisgroup.org,,Error: HTTPError,0
-International conflict & wars,Peace Research Institute Oslo (PRIO),prio.org,,Scraped (no feed),0
-International conflict & wars,ReliefWeb (UN OCHA),reliefweb.int,https://reliefweb.int/rss.xml,RSS found,1
+International conflict & wars,Peace Research Institute Oslo (PRIO),prio.org,,Scraped (no feed),3
+International conflict & wars,ReliefWeb (UN OCHA),reliefweb.int,https://reliefweb.int/rss.xml,RSS found,20
 International conflict & wars,SIPRI,sipri.org,,Scraped (no feed),0
 International conflict & wars,Small Arms Survey,smallarmssurvey.org,https://www.smallarmssurvey.org/rss.xml,RSS found,0
 International conflict & wars,Uppsala Conflict Data Program (UCDP),ucdp.uu.se,,Scraped (no feed),0
-International conflict & wars,War on the Rocks,warontherocks.com,https://warontherocks.com/feed,RSS found,0
+International conflict & wars,War on the Rocks,warontherocks.com,https://warontherocks.com/feed,RSS found,1
 International energy markets,ACER,acer.europa.eu,https://acer.europa.eu/rss.xml,RSS found,0
 International energy markets,Argus Media,argusmedia.com,,Scraped (no feed),0
-International energy markets,BloombergNEF,about.bnef.com,https://about.bnef.com/feed,RSS found,0
+International energy markets,BloombergNEF,about.bnef.com,https://about.bnef.com/feed,RSS found,1
 International energy markets,Center on Global Energy Policy (Columbia),energypolicy.columbia.edu,,Scraped (no feed),0
 International energy markets,Clean Energy Wire,cleanenergywire.org,https://www.cleanenergywire.org/rss.xml,RSS found,0
 International energy markets,ENTSO-E,entsoe.eu,https://www.entsoe.eu/rss.xml,RSS found,0
@@ -173,7 +173,7 @@ International energy markets,US Energy Information Administration (EIA),eia.gov,
 International financial systems,African Development Bank (AfDB),afdb.org,,Error: HTTPError,0
 International financial systems,Asian Development Bank (ADB),adb.org,,Error: HTTPError,0
 International financial systems,Asian Infrastructure Investment Bank (AIIB),aiib.org,,Scraped (no feed),0
-International financial systems,Bank for International Settlements (BIS),bis.org,https://www.bis.org/rss.xml,RSS found,0
+International financial systems,Bank for International Settlements (BIS),bis.org,https://www.bis.org/rss.xml,RSS found,1
 International financial systems,Bretton Woods Project,brettonwoodsproject.org,,Scraped (no feed),0
 International financial systems,Center for Global Development (CGD),cgdev.org,,Error: HTTPError,0
 International financial systems,EBRD,ebrd.com,,Scraped (no feed),0
@@ -183,74 +183,74 @@ International financial systems,Institute of International Finance (IIF),iif.com
 International financial systems,Inter-American Development Bank (IDB),iadb.org,,Scraped (no feed),0
 International financial systems,New Development Bank (BRICS),ndb.int,,Error: ConnectionError,0
 International financial systems,ODI Global,odi.org,,Scraped (no feed),0
-International financial systems,OMFIF,omfif.org,https://www.omfif.org/feed/,RSS found,0
+International financial systems,OMFIF,omfif.org,https://www.omfif.org/feed/,RSS found,2
 International financial systems,World Bank,worldbank.org,,Scraped (no feed),0
-International geopolitics & geoeconomics,Atlantic Council (GeoEconomics Center),atlanticcouncil.org,https://www.atlanticcouncil.org/feed/,RSS found,7
+International geopolitics & geoeconomics,Atlantic Council (GeoEconomics Center),atlanticcouncil.org,https://www.atlanticcouncil.org/feed/,RSS found,6
 International geopolitics & geoeconomics,Brookings Institution,brookings.edu,,Scraped (no feed),0
 International geopolitics & geoeconomics,CSIS,csis.org,https://www.csis.org/rss.xml,RSS found,0
-International geopolitics & geoeconomics,Council on Foreign Relations (CFR),cfr.org,https://www.cfr.org/feed,RSS found,4
+International geopolitics & geoeconomics,Council on Foreign Relations (CFR),cfr.org,https://www.cfr.org/feed,RSS found,6
 International geopolitics & geoeconomics,Eurasia Group,eurasiagroup.net,,Scraped (no feed),0
-International geopolitics & geoeconomics,Foreign Affairs,foreignaffairs.com,https://www.foreignaffairs.com/rss.xml,RSS found,0
-International geopolitics & geoeconomics,Foreign Policy,foreignpolicy.com,https://foreignpolicy.com/feed,RSS found,3
+International geopolitics & geoeconomics,Foreign Affairs,foreignaffairs.com,https://www.foreignaffairs.com/rss.xml,RSS found,3
+International geopolitics & geoeconomics,Foreign Policy,foreignpolicy.com,https://foreignpolicy.com/feed,RSS found,12
 International geopolitics & geoeconomics,Hinrich Foundation,hinrichfoundation.com,,Scraped (no feed),0
 International geopolitics & geoeconomics,Kiel Institute for the World Economy,ifw-kiel.de,,Scraped (no feed),0
-International geopolitics & geoeconomics,Lowy Institute,lowyinstitute.org,https://www.lowyinstitute.org/feed,RSS found,1
+International geopolitics & geoeconomics,Lowy Institute,lowyinstitute.org,https://www.lowyinstitute.org/feed,RSS found,2
 International geopolitics & geoeconomics,MERICS,merics.org,https://merics.org/en/rss,RSS found,0
-International geopolitics & geoeconomics,Observer Research Foundation (ORF),orfonline.org,,Scraped (no feed),0
+International geopolitics & geoeconomics,Observer Research Foundation (ORF),orfonline.org,,Scraped (no feed),2
 International geopolitics & geoeconomics,Rhodium Group,rhg.com,https://rhg.com/feed,RSS found,0
-International geopolitics & geoeconomics,South African Institute of International Affairs (SAIIA),saiia.org.za,https://saiia.org.za/feed/,RSS found,0
-International geopolitics & geoeconomics,The Diplomat,thediplomat.com,https://thediplomat.com/feed,RSS found,0
+International geopolitics & geoeconomics,South African Institute of International Affairs (SAIIA),saiia.org.za,https://saiia.org.za/feed/,RSS found,1
+International geopolitics & geoeconomics,The Diplomat,thediplomat.com,https://thediplomat.com/feed,RSS found,16
 International political events,Access Now,accessnow.org,https://www.accessnow.org/feed/,RSS found,0
-International political events,Amnesty International,amnesty.org,https://www.amnesty.org/en/feed/,RSS found,0
+International political events,Amnesty International,amnesty.org,https://www.amnesty.org/en/feed/,RSS found,3
 International political events,CIVICUS,civicus.org,,Scraped (no feed),0
 International political events,Council of Europe,coe.int,,Error: HTTPError,0
 International political events,ElectionGuide (IFES),electionguide.org,,Scraped (no feed),0
 International political events,Freedom House,freedomhouse.org,https://freedomhouse.org/rss.xml,RSS found,0
-International political events,Human Rights Watch,hrw.org,https://www.hrw.org/rss,RSS found,1
+International political events,Human Rights Watch,hrw.org,https://www.hrw.org/rss,RSS found,3
 International political events,IFES,ifes.org,,Error: HTTPError,0
-International political events,International IDEA,idea.int,https://www.idea.int:443/rss.xml,RSS found,0
+International political events,International IDEA,idea.int,https://www.idea.int:443/rss.xml,RSS found,6
 International political events,OSCE ODIHR,osce.org/odihr,,Scraped (no feed),0
-International political events,Reporters Without Borders (RSF),rsf.org,,Scraped (no feed),0
+International political events,Reporters Without Borders (RSF),rsf.org,,Scraped (no feed),1
 International political events,Transparency International,transparency.org,,Error: HTTPError,0
 International political events,UN Human Rights Office (OHCHR),ohchr.org,,Error: HTTPError,0
 International political events,V-Dem Institute,v-dem.net,,Scraped (no feed),0
-International political events,openDemocracy,opendemocracy.net,https://www.opendemocracy.net/rss/,RSS found,0
-International technology & AI,AI Now Institute,ainowinstitute.org,https://ainowinstitute.org/feed,RSS found,0
+International political events,openDemocracy,opendemocracy.net,https://www.opendemocracy.net/rss/,RSS found,5
+International technology & AI,AI Now Institute,ainowinstitute.org,https://ainowinstitute.org/feed,RSS found,1
 International technology & AI,Ada Lovelace Institute,adalovelaceinstitute.org,,Scraped (no feed),0
 International technology & AI,AlgorithmWatch,algorithmwatch.org,https://algorithmwatch.org/feed,RSS found,0
-International technology & AI,CSET (Georgetown),cset.georgetown.edu,https://cset.georgetown.edu/feed/,RSS found,0
+International technology & AI,CSET (Georgetown),cset.georgetown.edu,https://cset.georgetown.edu/feed/,RSS found,1
 International technology & AI,Centre for the Governance of AI (GovAI),governance.ai,https://www.governance.ai/post/rss.xml,RSS found,0
-International technology & AI,EU AI Act Newsletter (Future of Life Institute),artificialintelligenceact.eu,https://artificialintelligenceact.eu/feed/,Error: HTTPError,0
-International technology & AI,Epoch AI,epoch.ai,https://epoch.ai/atom.xml,RSS found,0
+International technology & AI,EU AI Act Newsletter (Future of Life Institute),artificialintelligenceact.eu,https://artificialintelligenceact.eu/feed/,RSS found,0
+International technology & AI,Epoch AI,epoch.ai,https://epoch.ai/atom.xml,RSS found,1
 International technology & AI,European Commission – AI Office,digital-strategy.ec.europa.eu,https://digital-strategy.ec.europa.eu/en/rss.xml,RSS found,0
-International technology & AI,Hugging Face Blog,huggingface.co/blog,https://huggingface.co/blog/feed.xml,RSS found,0
+International technology & AI,Hugging Face Blog,huggingface.co/blog,https://huggingface.co/blog/feed.xml,RSS found,2
 International technology & AI,OECD.AI Policy Observatory,oecd.ai,,Scraped (no feed),0
 International technology & AI,Partnership on AI,partnershiponai.org,https://partnershiponai.org/feed,RSS found,0
 International technology & AI,Stanford HAI,hai.stanford.edu,,Scraped (no feed),0
 International technology & AI,The Batch (DeepLearning.AI),deeplearning.ai/the-batch,,Error: HTTPError,0
 International technology & AI,UK AI Security Institute,aisi.gov.uk,,Scraped (no feed),0
 International technology & AI,interface (formerly SNV),interface-eu.org,,Scraped (no feed),0
-International technology updates,Ars Technica,arstechnica.com,https://arstechnica.com/feed,RSS found,2
+International technology updates,Ars Technica,arstechnica.com,https://arstechnica.com/feed,RSS found,14
 International technology updates,Australian Strategic Policy Institute (ASPI),aspi.org.au,,Error: HTTPError,0
 International technology updates,European Patent Office (EPO),epo.org,https://www.epo.org/en/rss.xml,RSS found,0
-International technology updates,IEEE Spectrum,spectrum.ieee.org,https://spectrum.ieee.org/feeds/feed.rss,RSS found,0
+International technology updates,IEEE Spectrum,spectrum.ieee.org,https://spectrum.ieee.org/feeds/feed.rss,RSS found,2
 International technology updates,ITU,itu.int,,Scraped (no feed),0
-International technology updates,MIT Technology Review,technologyreview.com,https://www.technologyreview.com/feed,RSS found,0
-International technology updates,Nature News,nature.com/news,,Scraped (no feed),1
+International technology updates,MIT Technology Review,technologyreview.com,https://www.technologyreview.com/feed,RSS found,4
+International technology updates,Nature News,nature.com/news,,Scraped (no feed),7
 International technology updates,Rest of World,restofworld.org,https://restofworld.org/feed/latest,RSS found,0
 International technology updates,SEMI,semi.org,,Error: HTTPError,0
-International technology updates,Stratechery,stratechery.com,https://stratechery.com/feed,RSS found,0
+International technology updates,Stratechery,stratechery.com,https://stratechery.com/feed,RSS found,2
 International technology updates,Tech.eu,tech.eu,https://tech.eu/feed,Error: HTTPError,0
-International technology updates,TechCrunch,techcrunch.com,https://techcrunch.com/feed/,RSS found,8
-International technology updates,The Verge,theverge.com,https://www.theverge.com/rss/index.xml,RSS found,4
+International technology updates,TechCrunch,techcrunch.com,https://techcrunch.com/feed/,RSS found,11
+International technology updates,The Verge,theverge.com,https://www.theverge.com/rss/index.xml,RSS found,9
 International technology updates,WIPO,wipo.int,,Scraped (no feed),0
-International technology updates,Wired,wired.com,https://www.wired.com/feed/rss,RSS found,1
-Migration & social cohesion,EU Fundamental Rights Agency (FRA),fra.europa.eu,https://fra.europa.eu/rss.xml,RSS found,0
+International technology updates,Wired,wired.com,https://www.wired.com/feed/rss,RSS found,26
+Migration & social cohesion,EU Fundamental Rights Agency (FRA),fra.europa.eu,https://fra.europa.eu/rss.xml,RSS found,1
 Migration & social cohesion,ICMPD,icmpd.org,,Scraped (no feed),0
 Migration & social cohesion,IOM,iom.int,,Error: HTTPError,0
 Migration & social cohesion,Kennisplatform Inclusief Samenleven (KIS),kis.nl,https://www.kis.nl/rss.xml,RSS found,0
 Migration & social cohesion,Migration Policy Group,migpolgroup.com,https://www.migpolgroup.com/index.php/feed/,RSS found,0
-Migration & social cohesion,Migration Policy Institute (MPI),migrationpolicy.org,https://www.migrationpolicy.org/rss,RSS found,0
+Migration & social cohesion,Migration Policy Institute (MPI),migrationpolicy.org,https://www.migrationpolicy.org/rss,RSS found,1
 Migration & social cohesion,Movisie,movisie.nl,,Scraped (no feed),0
 Public sector innovation,Apolitical,apolitical.co,,Scraped (no feed),0
 Public sector innovation,Bertelsmann Stiftung,bertelsmann-stiftung.de,,Scraped (no feed),0
@@ -258,23 +258,23 @@ Public sector innovation,Nesta,nesta.org.uk,,Scraped (no feed),0
 Public sector innovation,OECD Observatory of Public Sector Innovation (OPSI),oecd-opsi.org,https://oecd-opsi.org/feed,RSS found,0
 Responsible business & ESG,Business & Human Rights Resource Centre,business-humanrights.org,,Error: HTTPError,0
 Responsible business & ESG,EFRAG,efrag.org,,Error: HTTPError,0
-Responsible business & ESG,ESMA,esma.europa.eu,https://www.esma.europa.eu/rss.xml,RSS found,0
+Responsible business & ESG,ESMA,esma.europa.eu,https://www.esma.europa.eu/rss.xml,RSS found,1
 Responsible business & ESG,IFRS Foundation (ISSB),ifrs.org,,Scraped (no feed),0
 Responsible business & ESG,OECD Responsible Business Conduct,mneguidelines.oecd.org,,Error: HTTPError,0
 Responsible business & ESG,Shift,shiftproject.org,https://shiftproject.org/feed/,RSS found,0
 Responsible business & ESG,World Benchmarking Alliance,worldbenchmarkingalliance.org,https://www.worldbenchmarkingalliance.org/rss.xml,RSS found,0
 UN & global governance,Devex,devex.com,,Error: HTTPError,0
-UN & global governance,Geneva Graduate Institute – Global Governance Centre,graduateinstitute.ch,https://www.graduateinstitute.ch/rss.xml,RSS found,2
-UN & global governance,ILO,ilo.org,,Scraped (no feed),0
+UN & global governance,Geneva Graduate Institute – Global Governance Centre,graduateinstitute.ch,https://www.graduateinstitute.ch/rss.xml,RSS found,5
+UN & global governance,ILO,ilo.org,,Scraped (no feed),1
 UN & global governance,International Peace Institute (IPI),ipinst.org,https://www.ipinst.org/feed,RSS found,0
 UN & global governance,PassBlue,passblue.com,https://passblue.com/feed/,RSS found,0
-UN & global governance,Security Council Report,securitycouncilreport.org,,Error: HTTPError,0
+UN & global governance,Security Council Report,securitycouncilreport.org,,Scraped (no feed),0
 UN & global governance,Stimson Center,stimson.org,https://stimson.org/feed,RSS found,0
 UN & global governance,UN Global Compact,unglobalcompact.org,,Scraped (no feed),0
-UN & global governance,UN News,news.un.org,,Scraped (no feed),1
+UN & global governance,UN News,news.un.org,,Scraped (no feed),6
 UN & global governance,UNDP,undp.org,,Error: HTTPError,0
 UN & global governance,UNESCO,unesco.org,,Error: ConnectionError,0
 UN & global governance,UNHCR,unhcr.org,,Error: HTTPError,0
-UN & global governance,UNICEF,unicef.org,https://www.unicef.org/news/rss,RSS found,1
+UN & global governance,UNICEF,unicef.org,https://www.unicef.org/news/rss,RSS found,2
 UN & global governance,United Nations University (UNU),unu.edu,,Scraped (no feed),0
-UN & global governance,WHO,who.int,,Scraped (no feed),0
+UN & global governance,WHO,who.int,,Scraped (no feed),1

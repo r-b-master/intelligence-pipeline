@@ -1,0 +1,40 @@
+Daily briefing — Sat 12 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Trump says Putin and Zelenskyy agreed to a holiday ceasefire in Ukraine. (Financial Times: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1)
+2. [100] EU adopts its 22nd Russia sanctions package, extending curbs to crypto and individuals. (Politico Europe: https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+3. [100] Dublin relies on regional breakout groups to try to secure an EU ETS deal. (Euractiv: https://www.rapporteur.com/news/exclusive-dublin-bets-on-breakout-groups-to-clinch-carbon-price-deal/)
+4. [91] Council and Parliament provisionally agree 'military Schengen' mobility regulation with uniform, binding permit rules. (Polish Institute of International Affairs (PISM): https://pism.pl/publikacje/coraz-blizej-wojskowego-schengen)
+5. [91] FD reports von der Leyen will leave the Commission presidency at end-2029. (Het Financieele Dagblad: https://fd.nl/politiek/1622213/von-der-leyen-stopt-eind-2029-als-voorzitter-van-de-europese-commissie)
+
+UKRAINE WAR AND EUROPEAN SECURITY
+• Russian strike on buses killed 25; Kyiv car bomb killed four, including a general. Sweden to protect Rzeszów-Jasionka airport with Patriot elements.
+• Von der Leyen's sanctions celebration came before ambassadors' talks; Spain's Popular Party opposes delisting Venezuela's Rodríguez; EU delays Russian tourist visa curbs.
+Sources: Euractiv (https://www.rapporteur.com/news/russia-hits-ukraine-buses-killing-25-as-car-bomb-in-kyiv-kills-army-figures/) · Politico Europe (https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/szwecja-rozmieszcza-elementy-systemu-obrony-powietrznej-patriot-w-polsce) · EUobserver (https://euobserver.com/255320/libya-is-red-line-meloni-warns-zelensky-as-italy-leads-eus-bid-for-influence-in-north-africa/)
+
+TECH, CHIPS AND AI
+• US chip-export measures targeting ASML stalled after a Republican revolt on the defence bill; Dutch minister Sjoerdsma warned of higher prices.
+• Chips return to Trump–Xi agenda as Nvidia's Huang faces Congress over smuggling; EPP split over US-proof sovereign cloud rules.
+Sources: EUobserver (https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill/) · The Hague Centre for Strategic Studies (HCSS) (https://hcss.nl/news/benedetta-girardi-asml-in-het-oog-van-de-storm-de-focus-moet-verschuiven-naar-economische-veiligheid/) · Foreign Policy (https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/) · TechCrunch (https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+
+EU ECONOMIC POLICY AND BUSINESS
+• Council adopted the Critical Medicines Act; EU countries near deal delaying Brexit EV tariffs by two years; business wallet agreed.
+• Finance ministers found Bulgaria and Hungary failed to fix deficits, putting cohesion funds at risk.
+• ICC says CBAM verifier shortage lets importers pay two to four times more than real emissions justify.
+Sources: Euractiv (https://www.rapporteur.com/news/pharma-wants-clarity-as-council-adopts-critical-medicines-act/) · Politico Europe (https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · openDemocracy (https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/) · International Chamber of Commerce (ICC) (https://iccwbo.org/news-publications/policy-paper/making-the-eu-cbam-work-in-practice-business-priorities-for-the-first-compliance-cycle/)
+
+CHINA, ASIA AND GEOECONOMICS
+• ECFR urges Europe to back DiversifyEU before the Xi meeting; Japan plans defence spending of 3% of GDP.
+• Jaguar Land Rover won an EU design case; a Chinese Defender lookalike EV is banned from Europe.
+Sources: European Council on Foreign Relations (ECFR) (https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/unijny-pakiet-dywersyfikacyjny-z-chinami-w-tle) · Financial Times (https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1) · Nikkei Asia (https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure)
+
+MARKETS AND ENERGY
+• Brent hit a four-month low on Iran peace hopes and an expected 2027 surplus; the Fed's hawkish tone supports the dollar.
+• Bundestag passed a fuel price cap from January; AFM set the Q1 2027 mortgage test rate at 5%.
+Sources: Financial Times (https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1) · Het Financieele Dagblad (https://fd.nl/financiele-markten/1622254/olieprijs-duikelt-iea-rekent-nog-altijd-op-fors-overschot-in-2027) · ING Think (https://think.ing.com/articles/the-commodities-feed-supply-outlook-weighs-on-oil-prices/) · Handelsblatt (https://www.handelsblatt.com/video/politik/tanken-bundestag-beschliesst-spritpreisdeckel-fuer-2027/100277177.html)
+
+MIDDLE EAST
+• Gadi Eisenkot formed a minority government replacing Netanyahu; von der Leyen urged an EU reset.
+Sources: Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/nowy-rzad-izraela) · Council on Foreign Relations (CFR) (https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it) · Euractiv (https://www.rapporteur.com/news/von-der-leyen-urges-eu-reset-with-new-israeli-government/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
