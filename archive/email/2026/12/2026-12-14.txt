@@ -1,0 +1,36 @@
+Daily briefing — Mon 14 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] MEPs back 'Made in Europe' compromise; Council attempts another deal Wednesday. (Euractiv: https://www.rapporteur.com/news/made-in-europe-rules-face-a-moment-of-truth/)
+2. [91] Dutch PM Jetten to lobby Trump against US chip export bill hitting ASML. (Politico Europe: https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+3. [84] EU and UK sanction Russia over hybrid attacks; Moscow summons EU envoy. (Politico Europe: https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+4. [84] Belgian government collapse and digital levy dispute complicate January EU long-term budget talks. (EUobserver: https://euobserver.com/259182/belgian-government-crisis-three-possible-scenarios-after-de-wevers-resignation/)
+5. [84] ECB adopts opinions on future President and two Executive Board appointments. (European Central Bank (ECB): https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html)
+
+GEOPOLITICS & SECURITY
+• Russia presses Ukraine's energy grid as winter starts; Ukraine seeks €700m aid. Serbian explosives plant blast disrupts European and Ukrainian defence supply.
+• Denmark's Russian tourist ban dropped from 22nd sanctions package; Putin announces stronger Kaliningrad forces.
+• Putin joins Trump-hosted G20 in Miami by video; Kyiv car bomb kills senior Ukrainian officer.
+Sources: Euractiv (https://www.rapporteur.com/news/interview-ukraine-needs-e700m-for-energy-aid-ahead-of-toughest-winter-yet/) · UN News (https://news.un.org/en/story/2026/12/1168998) · Foreign Policy (https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/) · EUobserver (https://euobserver.com/259233/explosion-at-serbian-factory-disrupts-european-and-ukrainian-defence-industry/)
+
+TRADE, TECH & ECONOMIC SECURITY
+• China adds 14 EU entities to its Export Control List, escalating EU–China economic-security tensions.
+• Atlantic Council says US overcapacity measures against European allies risk undermining a shared China strategy.
+• Commission clears France's child social media ban; sovereign cloud law divides stakeholders.
+Sources: Global Trade Alert (https://globaltradealert.org/state-act/99512-china-government-adds-14-european-union-entities-to-the-export-control-list-july-2026) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/econographics/in-targeting-european-overcapacity-the-us-sends-mixed-signals/) · Financial Times (https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1) · Euractiv (https://www.rapporteur.com/news/commission-greenlights-french-kids-social-media-ban/)
+
+GERMANY, DACH & EUROPE FINANCE
+• AfD's Ulrich Siegmund elected Saxony-Anhalt premier, the party's first state government lead.
+• ifo cuts German growth forecast to 1.2% on energy prices; ING sees France nearing 2027 budget passage.
+Sources: Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/alternatywa-dla-niemiec-u-wladzy-w-saksonii-anhalt) · ifo Institute (https://www.ifo.de/pressemitteilung/2026-12-14/ifo-institut-senkt-prognose-hohe-energiepreise-bremsen-erholung) · ING Think (https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/)
+
+ENERGY & CLIMATE
+• EU ETS talks paused until the budget deal; ENTSO-E says over €800bn grid investment needed by 2050.
+• ING expects oil and gas prices to ease after 2026 disruption, following a volatile winter.
+Sources: Euractiv (https://www.rapporteur.com/news/ets-talks-on-hold-pending-eu-budget-agreement/) · ENTSO-E (/news/2026/12/14/europe-needs-public-procurement-rules-which-support-the-acceleration-of-the-energy-transition/) · ING Think (https://think.ing.com/articles/3-calls-for-fossil-fuels-oil-gas-prices-to-move-lower-over-2027/)
+
+RESPONSIBLE BUSINESS
+• Coalition urges Commission to publish Forced Labour Risk Database; companies have one year to prepare.
+Sources: Human Rights Watch (https://www.hrw.org/news/2026/12/14/eu-database-delay-undermines-new-forced-labor-law) · Shift (https://shiftproject.org/why-human-rights-due-diligence-is-key-to-compliance-with-eu-forced-labour-regulation/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
