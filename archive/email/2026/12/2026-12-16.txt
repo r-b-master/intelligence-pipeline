@@ -1,0 +1,33 @@
+Daily briefing — Wed 16 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] ECB expected to hike 25bp on 17 December, partly to curb euro weakness. (ING Think: https://think.ing.com/articles/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room/)
+2. [91] EU member states approve Tesla's advanced driver-assistance system for sale across the bloc. (TechCrunch: https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
+3. [91] Trump–Xi talks loom as export controls and Nvidia chip curbs strain tariff truce. (Foreign Policy: https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/)
+4. [84] France and Poland back Ukraine's EU accession step, but it is not finalised. (Euractiv: https://www.rapporteur.com/news/ukraines-christmas-gift-from-brussels-isnt-wrapped-up/)
+5. [84] MEPs back market for combustion engines after 2035, rolling back petrol-car ban. (Euractiv: https://www.rapporteur.com/news/meps-agree-on-roll-back-of-petrol-car-ban/)
+
+CENTRAL BANKS AND MARKETS
+• ING expects the Riksbank to stay cautious on 16 December; Hungary's central bank held rates but signalled a hawkish shift.
+• MEPs endorsed Hernández de Cos as ECB president, with Brunnermeier as chief economist and Boone heading market operations.
+• ING raised near-term dollar forecasts; US core PPI rose 0.4%, consistent with a January Fed hike.
+Sources: ING Think (https://think.ing.com/articles/riksbank-can-still-look-through-inflation-undershoots/) · EUobserver (https://euobserver.com/259579/meps-back-hernandez-de-cos-for-ecb-chief-by-wider-margin-than-lagarde-got-in-2019/)
+
+EU POLICY AND REGULATION
+• EPP chief Weber said no serious agreement was possible on net-zero industry, leaving EU ETS reform uncertain.
+• Commission reportedly told to prepare for a possible Christmas gas shortage as EU storage falls quickly.
+• UK CMA ordered Meta to admit rival AI agents on WhatsApp; Commission accused of allowing AI use to discipline workers.
+Sources: Euractiv (https://www.rapporteur.com/news/weber-torpedoes-mep-deal-on-eu-carbon-market-reform/) · TechCrunch (https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+
+UKRAINE, G20 AND SECURITY
+• G20 declaration omitted 'Ukraine'; Putin justified the invasion by video link while Europeans said only Moscow can end the war.
+• NATO awarded a €2.42bn Patriot contract for four Allies; UK-led JEF says it can respond before Article 5.
+Sources: Politico Europe (https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · EUobserver (https://euobserver.com/259635/eu-leaders-walk-into-russia-pr-trap-at-trumps-crass-and-vulgar-g20-summit/) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/zamach-na-ukrainskiego-generala) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/)
+
+GEOECONOMICS AND TRADE
+• US and Vietnam concluded a trade agreement at the G20; Hanoi's final tariff rate remains open.
+• EU and US seek progress on China trade at the G20; Beijing yields no ground. ICC asks EU for protection from US sanctions.
+• ECFR says Washington is pressing the EU to weaken its digital rules.
+Sources: The Diplomat (https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/) · EUobserver (https://euobserver.com/259591/no-ground-given-the-china-trade-dilemma-facing-brussels-and-washington/) · Brookings Institution (https://www.brookings.edu/articles/chinas-growing-retaliatory-toolkit/) · Foreign Affairs (https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
