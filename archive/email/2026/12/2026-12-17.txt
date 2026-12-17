@@ -1,0 +1,42 @@
+Daily briefing — Thu 17 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Commission fines TikTok about €1.9bn, ordering it to disable infinite scroll and autoplay. (Financial Times: https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1)
+2. [91] MEPs approve EU–Indonesia trade pact; EU and India sign their deal on 16 December. (EUobserver: https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals/)
+3. [84] Zelenskyy signs defence pact with EU in Brussels after being excluded from G20 meeting. (Politico Europe: https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-signs-defense-pact-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+4. [84] Costa promises EU long-term budget deal at 21 January 2027 summit. (Euractiv: https://www.rapporteur.com/news/costa-promises-eu-budget-deal-for-sure-in-january/)
+5. [84] Commission accepts AliExpress DSA pledges; Irish presidency retries 'Made in Europe' and car CO2 files. (Euractiv: https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/)
+
+EU TRADE AND ASIA
+• Industry welcomes the EU–India deal, though Euractiv notes major EU concessions; EUISS sees climate cooperation as the next layer. UAE deal seen as opportunity.
+• G20 side deals: China signals the US trade truce will be extended past 10 January; Trump and Modi announce an interim trade deal.
+Sources: BDI (Federation of German Industries) (https://bdi.eu/de/articles/presse/eu-indien-freihandelsabkommen-meilenstein-fuer-die-deutsche-industrie) · Euractiv (https://www.rapporteur.com/news/modi-in-brussels-the-cost-of-getting-a-deal-with-india/) · EU Institute for Security Studies (EUISS) (https://www.iss.europa.eu/publications/commentary/beyond-trade-harnessing-potential-eu-india-climate-partnership) · Financial Times (https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1)
+
+UKRAINE, SECURITY AND DEFENCE
+• Ukraine clears an EU accession hurdle; Croatia alone blocks four of Montenegro's six remaining chapters.
+• Macron urges faster missile interceptors for Ukraine; Freyja anti-ballistic project gains funding, with Belgium and Canada joining.
+• Trump reportedly threatens US troop withdrawal from Europe; Rutte calls Czech defence spending the alliance's lowest.
+Sources: Euractiv (https://www.rapporteur.com/news/ukraine-clears-landmark-eu-membership-hurdle/) · Financial Times (https://www.ft.com/content/3bcedc95-8710-4d4c-9ae0-a1534aee889b?syn-25a6b1a6=1) · Jacques Delors Institute (https://institutdelors.eu/publications/en-concluding-montenegros-eu-accession-a-race-against-time/) · Human Rights Watch (https://www.hrw.org/news/2026/12/17/ukraine-attacks-on-energy-infrastructure-threaten-essential-services)
+
+ENERGY AND CLIMATE
+• MEPs near-unanimously urge the Commission to table its delayed Russian oil import ban proposal.
+• BDI and EPC frame the EU ETS revision as a test of competitiveness versus climate goals.
+• Hormuz risk keeps Gulf crude trading outside the Strait; India widens crude sourcing to 41 countries.
+Sources: EUobserver (https://euobserver.com/259980/meps-press-commission-to-speed-up-delayed-russian-oil-ban-before-descending-into-row-over-german-war-crimes-moscow-visits-and-nuclear-threats/) · BDI (Federation of German Industries) (https://bdi.eu/de/articles/energie-mobilitaet-und-umwelt/wettbewerbsfaehigkeit-und-klimaschutz-kann-die-eu-ets-revision-beides-unter-einen-hut-bringen) · European Policy Centre (EPC) (https://epc.eu/publication/strong-carbon-market-for-a-strong-european-economy/) · Argus Media (https://www.argusmedia.com:443/en/news-and-insights/latest-market-news/2917589-viewpoint-me-gulf-crude-trade-settles-beyond-hormuz)
+
+FINANCE AND REGULATION
+• EU supervisory authorities name 19 critical ICT providers under DORA, bringing them under direct EU oversight.
+• Germany reportedly plans record debt issuance in 2027; VW brings forward savings targets.
+Sources: ESMA (https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their) · Het Financieele Dagblad (https://fd.nl/financiele-markten/1623087/duitsland-wil-in-2027-een-recordhoeveelheid-schuld-verkopen) · Handelsblatt (https://www.handelsblatt.com/politik/deutschland/brief-des-konzernvorstands-vw-zieht-sparziele-vor-das-sind-die-gruende/100278529.html)
+
+RESPONSIBLE BUSINESS AND TECHNOLOGY
+• Unions urge the Commission to rewrite its Quality Jobs Act proposal, citing missing heat, stress and AI-monitoring protections.
+• Virkkunen criticises US chip bills as unilateral; US Congress probes how AI chips reached China.
+Sources: EUobserver (https://euobserver.com/259851/with-the-quality-jobs-act-christmas-has-come-early-for-big-business/) · Euractiv (https://www.rapporteur.com/news/eu-tech-commissioner-slams-unilateral-and-ultimatum-like-us-chips-bills/) · Council on Foreign Relations (CFR) (https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it)
+
+MIDDLE EAST
+• Four Nepalese UN peacekeepers killed after Israeli strikes on a Golan position.
+• Kallas visits Jerusalem seeking an EU–Israel reset under new PM Eisenkot.
+Sources: UN News (https://news.un.org/en/story/2026/12/1169017) · Human Rights Watch (https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children) · EUobserver (https://euobserver.com/260265/listen-can-eu-israel-relations-turn-a-new-page/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
