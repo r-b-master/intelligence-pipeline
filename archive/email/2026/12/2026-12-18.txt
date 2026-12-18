@@ -1,0 +1,38 @@
+Daily briefing — Fri 18 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Commission fines TikTok record €1.9bn under Digital Services Act over addictive design. (Wired: https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/)
+2. [100] ECB raises deposit rate to 2.75% and signals further tightening. (Euractiv: https://www.rapporteur.com/news/ecb-hikes-interest-rates-to-2-75/)
+3. [91] TikTok must also change platform design for EU users after fine. (Euractiv: https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/)
+4. [84] Commission approves extra €12.7bn SAFE defence funding, over €3bn for Ukraine cooperation. (Euractiv: https://www.rapporteur.com/news/commission-greenlights-e12-7bn-in-additional-safe-requests/)
+5. [84] EU opens final Ukraine accession clusters; Poland wins farm import safeguards. (Atlantic Council (GeoEconomics Center): https://www.atlanticcouncil.org/blogs/ukrainealert/wartime-ukraine-takes-another-big-step-toward-future-eu-membership/)
+
+EU POLICY
+• Long-term budget talks are unresolved after a canceled summit; MEPs back a 'do no significant harm' clause.
+• Member states extended talks on industrial policy files; a diplomat said a deal is 'closer than ever' yet 'still so far'.
+• Commission proposes CAP tweaks on energy costs and a 2028 payment safeguard; Council weighs a games carve-out under child safety law.
+Sources: Euractiv (https://www.rapporteur.com/news/meps-agree-green-guardrails-for-e2-trillion-eu-budget/) · Financial Times (https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1) · Politico Europe (https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+CENTRAL BANKS AND FINANCE
+• Bank of Japan hiked to 1.5%, a 31-year high; Bank of England held but signalled a February hike.
+• Bundesbank expects Germany to grow about 1% for four years running, ending the slump.
+• EU applied its crypto anti-circumvention tool to Kyrgyzstan for the first time, alongside sanctions on Central Asian banks.
+Sources: Financial Times (https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1) · ING Think (https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/) · Nikkei Asia (https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027) · The Diplomat (https://thediplomat.com/2026/12/the-eu-activates-crypto-anti-circumvention-tool-for-kyrgyzstan/)
+
+SECURITY AND UKRAINE
+• Atlantic Council counts over 400 Russian hostile incidents in Europe this year; Finland says Russia targeted government Signal accounts.
+• France and Belgium agreed a framework for closer nuclear-deterrence coordination.
+• Kyiv turns to Europe as ties with Trump stall; Ukraine awaits US weapons decisions after another Crimean Bridge strike.
+Sources: Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/dispatches/more-than-400-incidents-this-year-alone-confirm-russia-is-at-war-with-europe/) · Euractiv (https://www.rapporteur.com/news/finland-accuses-russia-of-trying-to-hijack-governments-signal-accounts/) · Politico Europe (https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · SWP – German Institute for International and Security Affairs (https://www.swp-berlin.org/publikation/wenn-europa-die-nato-tragen-soll)
+
+ENERGY AND CLIMATE
+• ACER approved amendments to the EU electricity market coupling algorithm methodology.
+• Burnham's UK 10-year plan commits to tackling climate change; E3G says it won't cut bills fast enough.
+Sources: ACER (https://acer.europa.eu/%3Ca%20href%3D%22/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms%22%20hreflang%3D%22en%22%3EACER%20amends%20the%20methodology%20for%20EU%20electricity%20market%20coupling%20algorithms%3C/a%3E) · Carbon Brief (https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature) · E3G (https://www.e3g.org/news/the-uk-s-10-year-plan-won-t-cut-electricity-bills-fast-enough/?utm_source=rss&utm_medium=rss&utm_campaign=the-uk-s-10-year-plan-won-t-cut-electricity-bills-fast-enough)
+
+GEOECONOMICS
+• G20 Miami ended without meaningful consensus; Trump and Xi met for the fourth time in 2026.
+• Congress bans Chinese car sales in the US for at least 15 years; Lutnick faces Senate scrutiny on Nvidia chip smuggling.
+Sources: Council on Foreign Relations (CFR) (https://www.cfr.org/articles/an-expert-breakdown-of-the-2026-g20-summit-in-miami) · Gateway House (https://gatewayhouse.in/g20-miami-is-pragmatism-over-principle/) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/szczyt-g20-w-miami-i-debiut-polski) · EU Institute for Security Studies (EUISS) (https://www.iss.europa.eu/press/alice-ekman-discussing-trumps-fourth-meeting-xi-2026-sidelines-g20-summit)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
