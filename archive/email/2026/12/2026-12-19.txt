@@ -1,0 +1,36 @@
+Daily briefing — Sat 19 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] Drones hit three ships off Romania's Black Sea coast; president convenes security briefing. (Politico Europe: https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+2. [84] France passes its 2027 budget, deferring fiscal risk until after presidential election. (Politico Europe: https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+3. [84] Germany acquires half of Franco-German defence group KNDS. (Euractiv: https://www.rapporteur.com/news/berlin-acquires-half-of-franco-german-defence-group-knds/)
+4. [84] Largest Russia–Ukraine prisoner swap since 2022 begins, 1,702 people each side. (Polish Institute of International Affairs (PISM): https://pism.pl/publikacje/najwieksza-wymiana-jencow-miedzy-rosja-a-ukraina)
+5. [84] EU Council talks on 'Made in Europe' and car emission rules postponed to Monday. (Euractiv: https://www.rapporteur.com/news/eu-countries-delay-talks-on-made-in-europe-auto-emission-rules/)
+
+WAR AND EUROPEAN SECURITY
+• Ukraine struck the Crimean Bridge again; up to 300 drones damaged its second arch, adding pressure on Russia's rail link to Crimea.
+• Belgium's government crisis delayed talks on the €4bn F-35 purchase; Denmark bought €1bn of extra SAMP-T air defence and eyes Aster production with France.
+• US and Iran keep trading low-level attacks around Hormuz, including an attempted Iranian strike on a Kuwait base.
+Sources: EUobserver (https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758/) · Euractiv (https://www.rapporteur.com/news/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/) · War on the Rocks (https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/) · The Diplomat (https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/)
+
+EU POLICY AND TRADE
+• EU finalised its India trade deal and acted against TikTok; commentary sees EU–India ties at a turning point.
+• Commission shelved its REACH chemicals overhaul; Moldova is poised to overtake Ukraine on the EU accession path.
+Sources: Handelsblatt (https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-geht-doch-berlin-und-bruessel-koennen-liefern-wenn-alle-wollen/100278510.html) · Observer Research Foundation (ORF) (https://www.orfonline.org/research/delhi-to-brussels-a-turning-point-in-eu-india-ties) · Nature News (https://www.nature.com/articles/d41586-026-03912-4) · Euractiv (https://www.rapporteur.com/news/reach-overhaul-shelved-but-campaigners-see-room-to-cut-animal-testing-now/)
+
+FINANCE AND ECONOMY
+• German states backed a step toward a possible AfD ban; some opponents fear it could backfire.
+• Analysts examine Fed–ECB divergence and whether the digital euro and Pontes could merge.
+• Germany's Diehl family joined bidding for TK Elevator; Macquarie is handing UK broadband firm KCom to lenders.
+Sources: Politico Europe (https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · European Policy Centre (EPC) (https://epc.eu/publication/how-the-afds-presence-in-germanys-bundesrat-could-reshape-german-federalism-and-eu-politics/) · Peterson Institute for International Economics (PIIE) (https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways) · OMFIF (https://www.omfif.org/2026/12/digital-euro-a-risk-and-pontes-a-win-might-they-merge/)
+
+TECHNOLOGY AND AI
+• US weighs a 'kill switch' for AI chips sent to blacklisted territories; China's military sought banned Nvidia chips.
+• FTC and DOJ say 'reverse acquihires' need merger review; new EU finance watchdog chief flags AI-risk readiness gaps.
+Sources: Wired (https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/) · CSET (Georgetown) (https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-asia-times-on-how-nvidia-controversy-may-result-in-stronger-ndaa-provisions/) · The Verge (https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+
+DUTCH POLICY
+• Dutch cabinet takes a priority share in tech firm Intelic and plans a skilled-worker pilot with tighter knowledge-migrant rules.
+Sources: Rijksoverheid (https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-verwerft-prioriteitsaandeel-in-intelic)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
