@@ -1,0 +1,32 @@
+Daily briefing — Sun 20 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [68] EU's Costa blames Russia for Friday's Black Sea drone attacks. (Euractiv: https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/)
+2. [59] FT: Iran keeps fighting despite heavy US and Israeli attacks. (Financial Times: https://ig.ft.com/iran-fightback?syn-25a6b1a6=1)
+3. [59] Czech ombudsman's first human rights report criticises fast-track lawmaking and pressure on NGOs. (EUobserver: https://euobserver.com/255543/ombudsman-finds-human-rights-and-democracy-problems-in-czech-republic-echoing-eu-rule-of-law-warnings/)
+4. [57] Norway's NBIM and Singapore's GIC review UK property plans ahead of new tax. (Financial Times: https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1)
+5. [50] Iranian attacks off UAE push shipowners to use Indian ports. (Financial Times: https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1)
+
+WAR AND SECURITY
+• Russian strikes killed four and injured dozens in a Ukrainian city; Moscow again accused Kyiv of hitting the Kerch Bridge.
+• Kyiv struggles to fill its Washington ambassador post, FT reports, as Trump's behaviour complicates the choice.
+• Iran dispute deadlocks Congress, putting the annual US defence bill at risk for the first time in 65 years.
+Sources: Politico Europe (https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · Financial Times (https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1)
+
+ENERGY AND CLIMATE
+• Trump administration seeks to cement looser methane rules for oilfield infrastructure.
+• Avian influenza confirmed at a turkey farm in Moergestel, Noord-Brabant.
+Sources: Ars Technica (https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/) · Rijksoverheid (https://www.rijksoverheid.nl/actueel/nieuws/2026/12/19/vogelgriep-vastgesteld-in-moergestel)
+
+TECHNOLOGY AND AI
+• California requires large platforms to label media to expose deepfakes; UN News says authenticating content is getting harder than faking it.
+• Militaries adopt AI: UK MoD works with Valarian on Ukraine lessons; Germany's Bundeswehr adapts to AI-driven warfare.
+Sources: IEEE Spectrum (https://spectrum.ieee.org/california-deepfake-law) · UN News (https://news.un.org/en/story/2026/12/1169022) · Financial Times (https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1) · Politico Europe (https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+DATA, GOVERNANCE AND ECONOMY
+• Several countries open investigations after Wired revealed border-control travel-data exposures; affected individuals have not been notified.
+• Experts urge European governments to plan for lost labour-income tax revenue as AI automation grows.
+• Chinese homegrown luxury brands gain domestic ground against European incumbents.
+Sources: Wired (https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/) · Financial Times (https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
