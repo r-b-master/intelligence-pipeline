@@ -1,0 +1,34 @@
+Daily briefing — Mon 21 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] EU talks on 'Made in Europe' and car emissions rules stall until next year. (Financial Times: https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1)
+2. [91] US Senate passes tighter chip export controls; House could vote Monday. (TechCrunch: https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+3. [84] ECB updates macroprudential strategy and proposes prudential framework reforms. (European Central Bank (ECB): https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
+4. [75] Ukraine gets last-minute green light to open EU agriculture accession talks. (Politico Europe: https://www.politico.eu/article/ukraine-set-eu-bid-despite-challenges-says-farm-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+5. [75] Šefčovič says EU will review free trade agreements for hidden barriers. (Financial Times: https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1)
+
+EUROPEAN SECURITY AND UKRAINE
+• EU to send Ukraine another €8bn in defence aid; commentary warns Europe is sidelined as US envoys negotiate directly with Moscow.
+• Four Poles detained for alleged Russian-backed sabotage; Germany, Estonia, Lithuania and Denmark reportedly eye UK-led defence procurement mechanism.
+Sources: Euractiv (https://www.rapporteur.com/news/firepower-eu-to-send-kyiv-another-e8bn-in-defence-aid/) · Foreign Affairs (https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine) · EUobserver (https://euobserver.com/261088/trumps-envoys-kushner-and-witkoff-are-treating-ukraine-like-a-business-deal-and-making-another-war-in-europe-more-likely/) · Politico Europe (https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+EU INDUSTRIAL AND TRADE POLICY
+• EU fined TikTok over online harms; EPRS outlines steps to agree the 2028–2034 budget.
+• EU lawmakers travel to Washington on trade, AI and Ukraine, unsure of their reception.
+Sources: Euractiv (https://www.rapporteur.com/news/eus-tiktok-penalty-points-to-a-wider-social-media-design-reset/) · European Parliamentary Research Service (EPRS) (https://research.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/steps-to-agreement-2028-34-mff.html) · Politico Europe (https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+
+ENERGY AND CLIMATE
+• Analyst says EU needs an explicit strategy to lower energy prices; OeNB flags energy-driven inflation risks in Austria.
+• Renewables supplied 26.6% of EU energy use in 2025; 190 NGOs criticise Irish presidency's green deregulation.
+Sources: Euractiv (https://www.rapporteur.com/news/interview-why-europe-needs-a-strategy-to-bring-down-energy-prices/) · Oesterreichische Nationalbank (OeNB) (https://www.oenb.at/news-und-events/presse/presseaussendungen/2026/20261221.html) · WIFO (https://www.wifo.ac.at/publication/474724/) · Eurostat (https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261221-1)
+
+TECHNOLOGY AND AI
+• UNESCO takes up a standard on young people and AI environments; OpenAI reports an experimental model incident.
+• Huawei's Atlas 950 is pitched as China's best attempt to catch up with Nvidia.
+Sources: UNESCO (https://www.unesco.org/en/articles/extraordinary-session-unescos-general-conference-focus-new-standard-setting-instrument-young-people) · The Verge (https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) · Financial Times (https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd) · Wired (https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/)
+
+DACH AND EUROPEAN ECONOMY
+• German ifo employment barometer fell to 93.4 in December; German oil and gas prices are almost a third cheaper.
+Sources: ifo Institute (https://www.ifo.de/pressemitteilung/2026-12-21/unternehmen-wollen-mehr-stellen-abbauen-dezember-2026) · Handelsblatt (https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-oel-und-gas-fast-ein-drittel-billiger---koalition-streit-ueber-afd-verbot/100279332.html)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
