@@ -1,0 +1,37 @@
+Daily briefing — Tue 22 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] EU announces its 22nd sanctions package against Russia over the Ukraine invasion. (Global Trade Alert: https://globaltradealert.org/state-act/102531-eu-22nd-sanctions-package-against-russia-for-its-invasion-of-ukraine-december-2026)
+2. [100] US Congress passes sweeping chip export curbs; Brussels, ASML and China react. (Euractiv: https://www.rapporteur.com/news/eu-hits-out-at-us-chip-export-curbs/)
+3. [91] Kushner reportedly links US guarantee for Kyiv to a European security deal with Putin. (Politico Europe: https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+4. [91] EU and India sign trade agreement; ECFR says implementation is the test. (European Council on Foreign Relations (ECFR): https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/)
+5. [84] EU launches WTO dispute over Chinese duties of up to 11.7% on dairy. (Euractiv: https://www.rapporteur.com/news/commission-launches-wto-dispute-over-chinese-dairy-tariffs/)
+
+UKRAINE, RUSSIA AND EUROPEAN SECURITY
+• Europe weighs a security arrangement with Russia, but 'not at any cost'; officials push back on the US stance.
+• Ukraine again struck the Crimean Bridge; both sides target bridges. Ischinger expects the most dangerous war winter so far.
+• EU allocates €61m to five joint defence procurement projects; Belgium delays F-35 purchase after its government collapsed.
+Sources: Foreign Policy (https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/content-series/inflection-points/the-dangerous-distance-between-anchorage-and-miami-for-trumps-ukraine-policy/) · Politico Europe (https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · EUobserver (https://euobserver.com/261266/crimean-bridge-unlikely-to-hold-up-much-longer-but-russian-forces-are-cutting-off-ukraines-left-bank-ukraine-battlefield-update-day-1761/)
+
+TECH, CHIPS AND AI
+• China summoned chipmakers CXMT and YMTC over stocks of targeted equipment; the US curbs risk reigniting trade tensions.
+• SAP is in exclusive talks to buy Pigment for a reported ~$3bn; Quantum Systems is valued at $11bn.
+• Anthropic expects self-improving AI within about six months; agencies warn agentic AI has heightened cyber threats.
+Sources: Euractiv (https://www.rapporteur.com/news/eu-hits-out-at-us-chip-export-curbs/) · Financial Times (https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1) · The Verge (https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) · Wired (https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/)
+
+ENERGY AND CLIMATE
+• Germany seeks Commission state-aid approval for Europe's largest wind and solar subsidy scheme.
+• EU's Russian gas phase-out, planned for 2027, enters its hardest phase; critical minerals projects lack clear funding.
+Sources: Euractiv (https://www.rapporteur.com/news/europes-renewables-industry-has-a-brussels-problem/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/dispatches/europes-phase-out-of-russian-gas-enters-its-final-and-toughest-phase/) · EUobserver (https://euobserver.com/260754/what-might-2027-bring-the-eus-rush-for-critical-minerals-meets-a-cash-flow-crisis/)
+
+ECONOMY AND FINANCE
+• FT sees the ECB likely raising rates again as the de Cos era begins; European bank stocks head for their worst year since 2022.
+• BDI forecasts 1.2% German GDP growth in 2026, with manufacturing output falling for a fifth year.
+Sources: Financial Times (https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5) · BDI (Federation of German Industries) (https://bdi.eu/de/publications/quartalsbericht-deutschland-qiv-2026)
+
+EU POLITICS AND TRADE
+• Poland warns the next EU long-term budget deal could slip to late 2027.
+• Trump plans 100% tariffs on anthracite coal; Vietnam courts Trump's business interests in trade talks.
+Sources: Euractiv (https://www.rapporteur.com/news/poland-warns-eu-budget-deal-could-slip-to-late-2027/) · Neue Zürcher Zeitung (NZZ) (https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433) · Nikkei Asia (https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
