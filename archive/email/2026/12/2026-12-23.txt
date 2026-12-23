@@ -1,0 +1,36 @@
+Daily briefing — Wed 23 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] US Congress passes chip-equipment export bill; China weighs rare earth ban, EU retaliation risk. (EUobserver: https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/)
+2. [91] US chip curbs leave ASML exposed; MEPs urge Commission to counter. (EUobserver: https://euobserver.com/261386/the-eu-and-the-netherlands-both-slept-on-the-ramifications-of-new-us-chip-controls/)
+3. [84] EU's AMLA issues two guidelines and opens two consultations on anti-money laundering rules. (AFM: https://www.afm.nl/nl-nl/sector/actueel/2026/dec/sb-amla-richtsnoeren-consultaties)
+4. [84] EU sends Ukraine €8.4bn for drones and air defence, with US-equipment exemptions. (Euractiv: https://www.rapporteur.com/news/eu-sends-ukraine-e8-4-billion-for-drones-and-air-defence/)
+5. [84] Estonia's PM urges tougher Russia measures for 2027, including border closures and crypto crackdown. (Wired: https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
+
+TECH AND TRADE CONFRONTATION
+• Europe imports almost 94% of its rare earth magnets from China. The Commission seeks dialogue with Washington but won't rule out the anti-coercion instrument.
+• The Commission adopted many new trade defence tools in 2026; using them against China is seen as the 2027 test.
+• US Farm Bill threatens protection abroad for EU food names; France extended its ban on pesticide-tainted imports.
+Sources: EUobserver (https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/) · Ars Technica (https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/) · Euractiv (https://www.rapporteur.com/news/key-meps-urge-brussels-to-counter-us-chip-curbs/)
+
+RUSSIA, UKRAINE AND EUROPEAN SECURITY
+• Russian airspace incursions along NATO's eastern flank revive debate on defending Ukraine's skies; hybrid threats target Baltic shipping and energy grids.
+• Zelenskyy condemned Russian attacks hours before the first of three Christmas ceasefires was due to start.
+• PISM: sanctions slowed but did not collapse Russian LNG exports; the EU embargo starts 1 January 2027.
+Sources: Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/) · Euractiv (https://www.rapporteur.com/news/a-new-cold-front-europes-energy-system-under-siege/) · Foreign Policy (https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/) · UN News (https://news.un.org/en/story/2026/12/1169054)
+
+FINANCE AND ENERGY MARKETS
+• PIIE examines the eurozone's options if bond markets turn against France; FT sees a Bank of England rate rise in February, then a pause.
+• Bundesnetzagentur will make power producers and battery operators share grid costs from 2029; Wall Street banks expect lower 2027 oil prices.
+Sources: Peterson Institute for International Economics (PIIE) (https://www.piie.com/blogs/realtime-economics/2026/if-markets-turn-france-hard-choices-eurozone) · Financial Times (https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a) · Handelsblatt (https://www.handelsblatt.com/politik/deutschland/energie-bundesnetzagentur-beteiligt-stromerzeuger-ab-2029-an-netzkosten/100279970.html)
+
+EU REGULATION
+• First EU pharmaceutical reform provisions apply from Christmas, targeting medicine shortages and antimicrobial development.
+• ESAs' Joint Board of Appeal dismissed InterXion's challenge to its DORA designation.
+Sources: Euractiv (https://www.rapporteur.com/news/first-new-eu-pharma-rules-unpacked-for-christmas/) · ESMA (https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas)
+
+MIDDLE EAST
+• Trump says there is no immediate plan for new Iran action and confirmed US annual aid to Israel will end.
+Sources: Financial Times (https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1) · Foreign Affairs (https://www.foreignaffairs.com/iran/how-iran-made-america-pay) · Foreign Policy (https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
