@@ -1,0 +1,33 @@
+Daily briefing — Thu 24 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] European leaders call for two-week Christmas truce as Russia intensifies strikes on Ukraine. (Euractiv: https://www.rapporteur.com/news/european-leaders-call-for-two-week-christmas-truce-in-ukraine/)
+2. [91] US and China extend Busan trade truce by six months, to July. (Financial Times: https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1)
+3. [84] US ambassador expects $45bn windfall from EU ban on Russian LNG. (Financial Times: https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1)
+4. [75] GMF warns Europe is running out of time as US MATCH Act advances. (German Marshall Fund (GMF): https://www.gmfus.org/news/time-ticking-europe-match-act-ignites)
+5. [75] Next EU budget: enlargement funding shifts; Spanish People's Party cites missing information before summit. (Atlantic Council (GeoEconomics Center): https://www.atlanticcouncil.org/in-depth-research-reports/report/the-next-eu-budget-should-bring-gradual-eu-integration-to-the-western-balkans/)
+
+RUSSIA, UKRAINE AND EUROPEAN SECURITY
+• Russia stockpiled weapons before hitting Kyiv and Dnipro bridges; its front-line advance has stalled. Italy reportedly will donate Eurofighters.
+• Finland downed an object from the Russian border; Danish intelligence links Russian aggression to weaker US readiness to defend allies.
+• Russian court charged ex-UK defence secretary Ben Wallace in absentia; UK designated 150+ defence sites as anti-drone zones.
+Sources: Euractiv (https://www.rapporteur.com/news/european-leaders-call-for-two-week-christmas-truce-in-ukraine/) · Financial Times (https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1) · EUobserver (https://euobserver.com/261625/russia-steps-up-attacks-on-ukrainian-cities-before-christmas-ceasefire-italy-reportedly-to-donate-eurofightersukraine-battlefield-update-day-1762/) · ICRC (https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured)
+
+US–CHINA, CHIPS AND GEOECONOMICS
+• China suspended countermeasures on five Hanwha Ocean US units until January 2027, alongside the truce extension.
+• Chip crunch expected to worsen in 2027 amid rare-earth and export-control risks; enforcement of US controls seen as difficult.
+• China's car exports lead the world, and Asian factories absorb overflow from Beijing's trade posture.
+Sources: Financial Times (https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1) · Global Trade Alert (https://globaltradealert.org/state-act/95148-china-temporary-suspension-of-countermeasures-against-five-us-subsidiaries-of-hanwha-ocean-corporation-november-2025) · Ars Technica (https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/) · Foreign Policy (https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/)
+
+EU POLICY AND MARKETS
+• Germany has two months to answer Commission concerns over its prescription drug discount ban; Bulgaria wants the DSA reopened over gambling ads.
+• EU cloud sovereignty rules split the centre-right over excluding US providers from the strictest tier.
+• Imperial Brands is minded to recommend the £40-per-share Altria–Japan Tobacco bid, about £30bn.
+Sources: Euractiv (https://www.rapporteur.com/news/germany-explores-new-curbs-on-drug-discounts-amid-eu-dispute/) · Financial Times (https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1)
+
+GLOBAL GOVERNANCE AND FINANCE
+• UN General Assembly appointed Catherine Pollard caretaker Secretary-General from 1 January 2027 after the failed selection.
+• Dutch GDP grew 0.7% in Q3; the deficit reached €15bn after three quarters; world trade rose 2.0% in October.
+Sources: UN News (https://news.un.org/en/story/2026/12/1169065) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/onz-bez-stalego-sekretarza-generalnego-po-raz-pierwszy-od-ponad-60-lat) · CBS Statistics Netherlands (https://www.cbs.nl/nl-nl/nieuws/2026/52/economie-groeit-met-0-7-procent-in-derde-kwartaal-2026) · CPB Netherlands Bureau for Economic Policy Analysis (https://www.cpb.nl/wereldhandelsmonitor/cpb-wereldhandelsmonitor-oktober-2026)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
