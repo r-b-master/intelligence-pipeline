@@ -1,0 +1,36 @@
+Daily briefing — Fri 25 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] Dutch court orders Meta to halt smart glasses sales over GDPR privacy violations. (The Verge: https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
+2. [91] Trump says he won't veto legislation imposing AI chip export controls on China. (Financial Times: https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1)
+3. [75] Macron asks Iran's president to end 'hostile actions'; Tehran calls accusations baseless. (Euractiv: https://www.rapporteur.com/news/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/)
+4. [75] Foreign Affairs proposes a Montreux-style model to reopen the Strait of Hormuz. (Foreign Affairs: https://www.foreignaffairs.com/iran/how-open-strait-hormuz)
+5. [66] Energy importers paid about $680bn extra for fuel in 2026, FT reports. (Financial Times: https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1)
+
+IRAN WAR AND ENERGY
+• Foreign Policy sees no return to pre-war conditions after the energy shock; airlines absorb billions in added costs from Gulf rerouting.
+• Atlantic Council asks how long Gulf dollar pegs could hold under a prolonged shock.
+Sources: Foreign Policy (https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/) · Financial Times (https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/)
+
+TECH, AI AND PRIVACY
+• A second report confirms the Dutch Meta ruling: sale banned immediately, signalling tougher scrutiny of recording wearables in the EU.
+• Banks face rising AI-assisted cyberattacks; the UN urges states to ratify its cybercrime treaty.
+• EU states, including Belgium and France, restrict prediction-market platforms, creating a patchwork of national rules.
+Sources: Euractiv (https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) · Financial Times (https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1) · UN News (https://news.un.org/en/story/2026/12/1169069)
+
+TRADE AND GEOECONOMICS
+• Foreign Policy says US tariffs have missed their goals, while middle powers filled the gap in 2026.
+• The EU is top buyer of Kazakhstan's critical raw materials, but Chinese firms hold the structural lead.
+• Victorinox faces US tariffs of nearly 30% on Swiss-made knives; Volkswagen posts a $6.5bn quarterly loss amid China pressure.
+Sources: Foreign Policy (https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/) · The Diplomat (https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/) · Financial Times (https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1) · The Verge (https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
+
+SECURITY AND POLITICS
+• US Democrats pledge to oppose any military action in Cuba; Washington weighs building warships in Turkey.
+• Economic frustration drove unrest across Europe in 2026.
+Sources: Financial Times (https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1) · Euractiv (https://www.rapporteur.com/news/us-mulls-building-warships-in-turkey/) · Foreign Policy (https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/)
+
+GERMANY
+• Construction Minister Hubertz has not yet delivered a housing turnaround; taxpayers will have less take-home pay in 2027.
+Sources: Handelsblatt (https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
