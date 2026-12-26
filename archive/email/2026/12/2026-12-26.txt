@@ -1,0 +1,31 @@
+Daily briefing — Sat 26 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [92] Russian missiles hit Ukraine after ceasefire ends; one dead, 13 hurt, Kyiv without power. (Financial Times: https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e)
+2. [84] Finnish jet shoots down unmanned object, likely a Russian missile, over central Finland. (Euractiv: https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/)
+3. [66] MEPs, industry and consumer groups say new EU online marketplace rules fall short. (Euractiv: https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/)
+4. [59] Queues for UK travellers in Frankfurt hit 120 minutes, prompting treaty-breach claims. (Financial Times: https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1)
+5. [57] Social media firms face first compelled child-safety overhauls, described as a 'Big Tobacco moment'. (Wired: https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/)
+
+EUROPEAN SECURITY
+• Possible spillover of the Ukraine war onto NATO territory in Finland coincides with renewed Russian strikes on Ukraine.
+• Saab's Gripen makes it a standout as European NATO members rearm and try to build next-generation fighters.
+Sources: Financial Times (https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e) · Euractiv (https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/)
+
+EU AND REGULATION
+• Platform accountability is rising: child-safety changes are being compelled, while EU marketplace product rules face criticism as insufficient.
+• Germany lists 2027 changes including child benefit, old-age provision, minimum wage and a digital wallet.
+Sources: Euractiv (https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/) · Wired (https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/) · Neue Zürcher Zeitung (NZZ) (https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310)
+
+GEOECONOMICS
+• One year after a Trump-era deal, the US has made little progress on Congolese minerals, where China still dominates mining.
+• Beijing is on course for a record ~$300bn tax take after stepping up enforcement against the wealthy.
+• Italy cut permit times from years to months in its special economic zone, now extending to northern Italy.
+Sources: Financial Times (https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1) · Handelsblatt (https://www.handelsblatt.com/politik/international/italien-wie-rom-genehmigungszeiten-von-jahren-auf-monate-verkuerzt/100272093.html)
+
+TECHNOLOGY AND AI
+• AI-found software flaws are pushing Apple, Google and others to change update cadence; researchers are leaving AI labs over safety concerns.
+• Mexico is trying to build a chip sector to capture more of the AI-driven export boom.
+Sources: Wired (https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/) · TechCrunch (https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/) · Financial Times (https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
