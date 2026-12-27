@@ -1,0 +1,33 @@
+Daily briefing — Sun 27 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [91] Pablo Hernández de Cos faces public debt and inflation tests as new ECB president. (Financial Times: https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1)
+2. [84] Five EU states leave the landmine ban treaty, citing the Russian threat. (EUobserver: https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty/)
+3. [82] EU vows to stay in frontier AI race; critics warn against application-only focus. (Financial Times: https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1)
+4. [75] Attacks near the Strait of Hormuz cause 'catastrophic' oil spills threatening fisheries. (Financial Times: https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f)
+5. [66] Italy's bank champion plan backfires, triggering a wave of bank deals. (Financial Times: https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1)
+
+SECURITY AND CONFLICT
+• Israel killed Hizbollah commander Bilal Abu Issa near Beirut; Tel Aviv protests against the Eisenkot government left over 120 injured.
+• OSCE agreed a chair rotation: Norway in 2027, then Azerbaijan, Austria and Armenia, easing a leadership impasse.
+• Serbia votes for president; the student-backed candidate is favoured, but closer EU ties remain uncertain.
+Sources: Financial Times (https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363) · Euractiv (https://www.rapporteur.com/news/crisis-hit-osce-reaches-leadership-deal/)
+
+EU POLITICS AND BUDGET
+• National capitals have made little progress consulting citizens on the next EU budget, raising legitimacy questions.
+• 2027 is framed as a 'super election year'; the far right could shape EU policy without winning power.
+Sources: Euractiv (https://www.rapporteur.com/news/interview-why-europeans-need-to-be-part-of-eu-budget-decisions/) · Handelsblatt (https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html) · EUobserver (https://euobserver.com/260867/what-might-2027-bring-europes-far-right-could-shape-eu-policy-without-winning-next-year/)
+
+BUSINESS AND TRADE
+• Chinese carmakers are expected to intensify pressure on European makers in 2027, seen as a structural threat.
+• US state attorneys general are filling the gap left by federal deregulation, so enforcement is becoming more varied by state.
+• Olam Agri's chief warns US and Chinese trading blocs are fragmenting global food supply.
+Sources: Handelsblatt (https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html) · The Verge (https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs) · Financial Times (https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1)
+
+TECHNOLOGY, CLIMATE AND ESG
+• The US certified a company's deep-sea mining plans, drawing criticism while international seabed rules remain under negotiation.
+• Permira's deal with CDP unsettles investors over the profit-driven structure and the future of corporate climate data.
+• Hackers reportedly compromised at least five Binance workers using AI-assisted social engineering before a $6.3bn hack.
+Sources: The Verge (https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit) · Financial Times (https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1) · TechCrunch (https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md

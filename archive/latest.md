@@ -1,14 +1,14 @@
-# Daily briefing — Saturday 26 December 2026
+# Daily briefing — Sunday 27 December 2026
 
-_30 stories from 54 new items across 279 sources._
+_37 stories from 68 new items across 279 sources._
 
 ## Top of the day
 
-- **Russia has struck Ukraine again as the ceasefire ends, escalating the war.** [Financial Times](https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e) [Euractiv](https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/)
-- **Finland shot down an unmanned object that was likely a Russian missile, a new security incident on NATO's and the EU's eastern flank.** [Euractiv](https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/)
-- **Social media firms face the first compelled child-safety overhauls, a regulatory shift for platforms and for responsible-business compliance.** [Wired](https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/)
-- **EU product-safety rules for online marketplaces are criticised as insufficient, which raises questions about enforcement against third-country sellers.** [Euractiv](https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/)
-- **China still dominates DR Congo's mining sector despite the US push, which shows the limits of Western efforts to secure critical-mineral supply chains.** [Financial Times](https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1)
+- **New ECB president takes office facing tests on high public debt and inflation.** [Financial Times](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1)
+- **Five EU states are leaving the landmine ban treaty (Ottawa Convention), citing the Russian threat.** [EUobserver](https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty/)
+- **The EU is pursuing a place in the frontier AI race. Warnings say a focus on applications alone would leave Europe dependent.** [Financial Times](https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1)
+- **Attacks around the Strait of Hormuz have caused what are described as 'catastrophic' oil spills, adding risk to energy markets and shipping.** [Financial Times](https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f)
+- **Israel killed a Hizbollah commander near Beirut, while protests in Tel Aviv turned violent.** [Financial Times](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363)
 
 ## Today's ranking
 
@@ -16,221 +16,269 @@ _Score 0–100 from U = urgency, E = Europe relevance, V = value for business, s
 
 | # | Score | Story | Theme | U·E·V |
 |---|---|---|---|---|
-| 1 | 🔴 92 | [Russia strikes Ukraine as ceasefire ends](https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e) | European geopolitics & security | U5 · E5 · V4 |
-| 2 | 🔴 84 | [Finland downs unmanned object, likely Russian missile](https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/) | European geopolitics & security | U4 · E5 · V4 |
-| 3 | 🟠 66 | [EU online marketplace product rules criticised as insufficient](https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/) | European Union | U3 · E4 · V4 |
-| 4 | 🟡 59 | [Long waits for UK travellers at German airports prompt claims of treaty breach](https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1) | European Union | U3 · E4 · V3 |
-| 5 | 🟡 57 | [Social media firms face first compelled child-safety overhauls](https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/) | Responsible business & ESG | U3 · E3 · V4 |
-| 6 | 🟡 50 | [Germany: what changes in 2027](https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310) | Dutch & DACH finance | U3 · E3 · V3 |
-| 7 | 🟡 50 | [Saab benefits from Europe's rearmament drive](https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1) | European geopolitics & security | U2 · E4 · V3 |
-| 8 | 🟡 49 | [China still dominates DR Congo mining despite US push](https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1) | International geopolitics & geoeconomics | U2 · E3 · V4 |
-| 9 | 🟡 41 | [Italy cuts permit times via special economic zone model](https://www.handelsblatt.com/politik/international/italien-wie-rom-genehmigungszeiten-von-jahren-auf-monate-verkuerzt/100272093.html) | Dutch & DACH finance | U2 · E3 · V3 |
-| 10 | 🟡 41 | [US midterms seen shaping global energy deals](https://www.orfonline.org/research/how-the-us-midterms-affect-global-energy-deals) | International energy markets | U2 · E3 · V3 |
-
-## European business world
-
-**⚪ 32 — Europe produced 57 new unicorns in 2026**  
-<sub>U1 · E3 · V3</sub>
-- TechCrunch reports 57 new European unicorns (startups valued at $1bn+) emerged in 2026, more than one per week.
-- Indicates continued depth in Europe's venture-backed tech ecosystem and investor appetite for late-stage European startups.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
+| 1 | 🔴 91 | [New ECB president faces public debt and inflation tests](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1) | International financial systems | U4 · E5 · V5 |
+| 2 | 🔴 84 | [Five EU states leave landmine ban treaty amid Russia threat](https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty/) | European geopolitics & security | U4 · E5 · V4 |
+| 3 | 🔴 82 | [EU pursues frontier AI race, with warnings over application-only focus](https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1) | International technology & AI | U3 · E5 · V5 |
+| 4 | 🟠 75 | [Hormuz attacks cause 'catastrophic' oil spills](https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f) | International energy markets | U4 · E4 · V4 |
+| 5 | 🟠 66 | [Italy's bank champion plan backfires, sparking dealmaking frenzy](https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1) | Dutch & DACH finance | U3 · E4 · V4 |
+| 6 | 🟠 66 | [Israel kills Hizbollah commander near Beirut as Tel Aviv protests turn violent](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363) | International conflict & wars | U4 · E3 · V4 |
+| 7 | 🟡 59 | [Public consultation on next EU budget lags in capitals](https://www.rapporteur.com/news/interview-why-europeans-need-to-be-part-of-eu-budget-decisions/) | European Union | U3 · E4 · V3 |
+| 8 | 🟡 59 | [Serbia votes for president; student-backed candidate favoured](https://www.rapporteur.com/news/serbia-votes-for-president-with-student-backed-candidate-set-to-win/) | International political events | U3 · E4 · V3 |
+| 9 | 🟡 57 | [Chinese carmakers seen as structural threat to European makers by 2027](https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html) | International business | U2 · E4 · V4 |
+| 10 | 🟡 57 | [US state attorneys general fill gap as federal regulators step back](https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1) | International business | U3 · E3 · V4 |
 
 ## Dutch & DACH finance
 
-**🟡 50 — Germany: what changes in 2027**  
-<sub>U3 · E3 · V3</sub>
-- NZZ lists German changes due in 2027, including child benefit, old-age provision, minimum wage and a digital wallet.
-- Relevant for households, employers and payroll planning; the item gives no further detail.
-  Sources: [Neue Zürcher Zeitung (NZZ)](https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310)
+**🟠 66 — Italy's bank champion plan backfires, sparking dealmaking frenzy**  
+<sub>U3 · E4 · V4</sub>
+- The Italian government tried to create a new national banking champion but instead triggered a wave of bank deals, according to the Financial Times.
+- Matters for European banking consolidation: the outcome diverges from what Rome intended.
+  Sources: [Financial Times](https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1)
 
-**🟡 41 — Italy cuts permit times via special economic zone model**  
+**🟡 41 — German housing market loses momentum; experts outline 2027 outlook**  
 <sub>U2 · E3 · V3</sub>
-- Rome cut permit times from years to months using one contact point, one application, and authority silence counting as approval.
-- Meloni promotes the special economic zone as a model; it is now extending to northern Italy, relevant to investment competitiveness.
-  Sources: [Handelsblatt](https://www.handelsblatt.com/politik/international/italien-wie-rom-genehmigungszeiten-von-jahren-auf-monate-verkuerzt/100272093.html)
-
-**⚪ 25 — German winemakers turn to alcohol-free wine**  
-<sub>U1 · E3 · V2</sub>
-- Alcohol-free wine is a rare success in an industry hit by surging costs and falling demand.
-- Signals shifting consumer habits pressuring a centuries-old German sector.
-  Sources: [Financial Times](https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1)
+- Handelsblatt reports Germany's residential property market is currently slowing, and looks at what experts expect for rents, mortgage rates and purchase prices in 2027.
+- Relevant for German household finance, construction and lenders; the item gives no specific figures.
+  Sources: [Handelsblatt](https://www.handelsblatt.com/finanzen/immobilien/immobilien-trends-2027-so-entwickeln-sich-miete-bauzins-und-kaufpreis/100272267.html)
 
 ## European geopolitics & security
 
-**🔴 92 — Russia strikes Ukraine as ceasefire ends**  
-<sub>U5 · E5 · V4</sub>
-- Russian missile strikes hit Ukraine after a ceasefire ended: at least one person killed and 13 injured, with parts of Kyiv left without power and water.
-  Sources: [Financial Times](https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e) · [Euractiv](https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/)
-
-**🔴 84 — Finland downs unmanned object, likely Russian missile**  
+**🔴 84 — Five EU states leave landmine ban treaty amid Russia threat**  
 <sub>U4 · E5 · V4</sub>
-- A Finnish fighter jet shot down an unmanned flying object between Pihtipudas and Pyhäsalmi in central Finland; Finland says it was likely a Russian missile.
-- The incident puts a possible spillover from the war in Ukraine onto NATO territory.
-  Sources: [Euractiv](https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/)
+- Russia's threat has driven five EU states out of the anti-mine treaty; a retired general leading a mine-clearing charity urges realism on the decision.
+- He also questions why no international law governs drones, pointing to gaps in the rules on modern weapons.
+  Sources: [EUobserver](https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty/)
 
-**🟡 50 — Saab benefits from Europe's rearmament drive**  
-<sub>U2 · E4 · V3</sub>
-- Sweden's Gripen jet has made Saab a standout as fellow NATO members try to build next-generation fighters, with the firm riding Europe's rearmament wave.
-  Sources: [Financial Times](https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1)
+**🟡 50 — OSCE agrees leadership rotation after crisis**  
+<sub>U3 · E3 · V3</sub>
+- Norway would chair the OSCE in 2027, followed by Azerbaijan, Austria and Armenia.
+- The deal eases a leadership impasse at the crisis-hit security organisation.
+  Sources: [Euractiv](https://www.rapporteur.com/news/crisis-hit-osce-reaches-leadership-deal/)
+
+**🟡 41 — HCSS shares European expertise on undersea infrastructure protection in Thailand**  
+<sub>U2 · E3 · V3</sub>
+- HCSS's Europe in the Indo-Pacific programme joined Thai discussions on threats to critical undersea infrastructure (CUI).
+- The talks stressed that cross-border, cross-sector cooperation and European best practices are increasingly important.
+  Sources: [The Hague Centre for Strategic Studies (HCSS)](https://hcss.nl/news/hcss-contributes-european-expertise-to-thailands-discussions-on-critical-undersea-infrastructure-cui-protection/)
 
 ## European Union
 
-**🟠 66 — EU online marketplace product rules criticised as insufficient**  
-<sub>U3 · E4 · V4</sub>
-- MEPs, industry and consumer groups warn that new EU product rules fall short of cleaning up online marketplaces.
-- Concerns centre on whether the rules will curb unsafe goods sold online, a consumer-protection and level-playing-field issue for business.
-  Sources: [Euractiv](https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/)
-
-**🟡 59 — Long waits for UK travellers at German airports prompt claims of treaty breach**  
+**🟡 59 — Public consultation on next EU budget lags in capitals**  
 <sub>U3 · E4 · V3</sub>
-- Maximum queue times in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before.
-- The delays have prompted claims of a treaty breach, adding friction to post-Brexit UK–EU/Germany travel arrangements.
-  Sources: [Financial Times](https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1)
+- Euractiv interview: national capitals have made very little progress in consulting citizens on the next EU budget.
+- The interviewee argues Europeans need to be part of budget decisions, a question of democratic legitimacy for the next multiannual budget.
+  Sources: [Euractiv](https://www.rapporteur.com/news/interview-why-europeans-need-to-be-part-of-eu-budget-decisions/)
+
+**🟡 50 — 2027 election year: far right could shape EU direction**  
+<sub>U2 · E4 · V3</sub>
+- Handelsblatt frames 2027 as a 'super election year' that will shape where Europe is heading; EUobserver argues the far right could influence EU policy without winning power.
+- Gradual far-right empowerment could shift the institutions representing member states and Europe's role in the world.
+  Sources: [Handelsblatt](https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html) · [EUobserver](https://euobserver.com/260867/what-might-2027-bring-europes-far-right-could-shape-eu-policy-without-winning-next-year/)
 
 ## International business
 
-**⚪ 0 — Brazil clarifies temporary import duty increase on car tyres and coated paper**  
-<sub>U1 · E1 · V1</sub>
-- Global Trade Alert posted a clarification on Brazil's temporary increase in import duties on passenger car tyres and coated paper, originally listed for November 2026.
-- The measure is a trade-protection step affecting importers and suppliers of these goods; the item gives no rates, duration or affected countries.
+**🟡 57 — Chinese carmakers seen as structural threat to European makers by 2027**  
+<sub>U2 · E4 · V4</sub>
+- Handelsblatt reports that China's auto industry is set to step up its attack on European manufacturers in 2027, describing it as a structural threat.
+- The Verge notes European makers now offer competitive EVs, such as the BMW iX3 (Neue Klasse) and Mercedes GLC, but US price exposure remains an open question.
+  Sources: [Handelsblatt](https://www.handelsblatt.com/unternehmen/industrie/autobauer-so-greift-china-2027-die-europaeischen-hersteller-an/100275966.html) · [The Verge](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+
+**🟡 57 — US state attorneys general fill gap as federal regulators step back**  
+<sub>U3 · E3 · V4</sub>
+- FT reports Trump promised to gut business regulation but has instead decentralised it, empowering ambitious state attorneys general, often called 'aspiring governors'.
+- Companies may face more varied, state-level enforcement rather than lighter oversight.
+  Sources: [Financial Times](https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1)
+
+**🟡 49 — Olam Agri chief warns of 'Balkanisation' of food supply**  
+<sub>U2 · E3 · V4</sub>
+- The Olam Agri boss says new American and Chinese trading blocs are reshaping the global food market.
+- The split points to greater supply-chain fragmentation in agricultural trade.
+  Sources: [Financial Times](https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1)
+
+**⚪ 8 — Japan's ageing infrastructure strained by spending squeeze and labour shortages**  
+<sub>U1 · E1 · V2</sub>
+- FT reports that tighter budgets and labour shortages are making it harder to maintain Japan's ageing networks, which it calls 'time bombs'.
+  Sources: [Financial Times](https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1)
 
 ## International energy markets
 
-**🟡 41 — US midterms seen shaping global energy deals**  
-<sub>U2 · E3 · V3</sub>
-- Observer Research Foundation (ORF) analysis examines how the US midterm elections could affect global energy deals; no further detail was provided in the item.
-- Relevant for energy partners and investors weighing US policy direction.
-  Sources: [Observer Research Foundation (ORF)](https://www.orfonline.org/research/how-the-us-midterms-affect-global-energy-deals)
+**🟠 75 — Hormuz attacks cause 'catastrophic' oil spills**  
+<sub>U4 · E4 · V4</sub>
+- Attacks around the Strait of Hormuz have caused oil spills described as 'catastrophic'.
+- Seabed pollution threatens the food chain and commercial fish stocks.
+  Sources: [Financial Times](https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f)
 
-**⚪ 32 — Copper outlook: AI-driven rally fades, price weakness may offer entry point**  
-<sub>U2 · E2 · V3</sub>
-- Handelsblatt says the AI hype pushed copper to new highs, but euphoria faded toward year-end; its outlook for 2027 sees records first, then a crash.
-- Handelsblatt argues the current price weakness could be a good entry point for investors.
-  Sources: [Handelsblatt](https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html)
+**🟡 41 — Hydropower crunch strains US-Canada relations**  
+<sub>U3 · E2 · V3</sub>
+- Prolonged drought and extreme cold cut Canadian electricity supplies. New England utilities cry foul.
+- The shortfall opens a new faultline in US-Canada relations.
+  Sources: [Financial Times](https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1)
 
 ## International financial systems
 
-**⚪ 32 — China on course for record $300bn in tax take after wealth crackdown**  
+**🔴 91 — New ECB president faces public debt and inflation tests**  
+<sub>U4 · E5 · V5</sub>
+- Economists polled by the FT name a potential sovereign debt crisis among the biggest challenges for Pablo Hernández de Cos when he takes over the ECB in February.
+- Public debt and inflation are cited as a 'baptism of fire', pointing to a demanding start for euro-area monetary policy.
+  Sources: [Financial Times](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1)
+
+**⚪ 32 — Equity markets: value beats growth as AI rally unwinds; rally may extend to 2027**  
 <sub>U2 · E2 · V3</sub>
-- Beijing has stepped up tax enforcement in 2026, targeting the wealthy, and is on course for a record of about $300bn.
-- The aim is to boost central government revenues.
-  Sources: [Financial Times](https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1)
+- Wall Street value stocks have beaten growth by the widest margin in decades, as defensive stocks soared while the AI rally unwound.
+- NZZ argues the broader stock rally could continue into 2027, a tougher outlook for pessimists.
+  Sources: [Financial Times](https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1) · [Neue Zürcher Zeitung (NZZ)](https://www.nzz.ch/wirtschaft/harte-zeiten-fuer-pessimisten-die-aktienrally-duerfte-auch-2027-weitergehen-ld.10101176)
 
-**⚪ 16 — Revolut and Monzo account for a quarter of UK bank fraud complaints**  
-<sub>U1 · E2 · V2</sub>
-- The two fintechs account for about a quarter of UK bank fraud complaints, having won millions of customers.
-- They have been battling to combat financial crime as their customer bases grow.
-  Sources: [Financial Times](https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1)
+## International technology updates
 
-## European foreign policy
-
-**🟡 41 — Spain's PP eyes 'reset' with Morocco if it takes power**  
-<sub>U2 · E3 · V3</sub>
-- The People's Party (PP) is seeking a 'reset' in relations with Morocco, Spain's north African neighbour, ahead of a possible right-wing government.
-- Morocco is seen as an early test for a PP-led government's foreign policy.
-  Sources: [Euractiv](https://www.rapporteur.com/news/spains-next-right-wing-government-faces-morocco-test/)
-
-**🟡 41 — US rollback on gender rights pushes Europe to seek new allies**  
-<sub>U2 · E3 · V3</sub>
-- The Trump administration has tried to roll back gender rights in Europe, promoting an ethno-nationalist vision of culture, religion and tradition.
-- The approach is not catching on in Europe, which is looking for new partners on the issue.
-  Sources: [EUobserver](https://euobserver.com/260092/the-us-assault-on-womens-rights-pushes-europe-to-seek-new-allies/)
+**🟡 41 — US certifies one company's deep-sea mining plans**  
+<sub>U3 · E2 · V3</sub>
+- The Trump administration certified a company's plans to mine the deep sea, which the company describes as a green light from Congress.
+- Democrats and lawmakers from other countries criticise the unilateral US move while international negotiations on seabed mining rules are still ongoing.
+  Sources: [The Verge](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
 
 ## International geopolitics & geoeconomics
 
-**🟡 49 — China still dominates DR Congo mining despite US push**  
-<sub>U2 · E3 · V4</sub>
-- A year after a deal reached under Trump, the US has made little progress in securing minerals from central Africa, according to the Financial Times.
-- China's continued dominance of Congolese mining limits US efforts to diversify critical-mineral supply chains.
-  Sources: [Financial Times](https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1)
-
-**⚪ 32 — ORF rethinks US–India high-skill labour mobility**  
-<sub>U2 · E2 · V3</sub>
-- Observer Research Foundation publishes an analysis on high-skill labour mobility between the United States and India; no further detail was provided in the item.
-- Relevant to US–India economic and technology ties.
-  Sources: [Observer Research Foundation (ORF)](https://www.orfonline.org/research/rethinking-high-skill-labour-mobility-between-the-united-states-and-india)
+**🟡 41 — Ukraine's scam call centre industry reported at $12bn**  
+<sub>U2 · E3 · V3</sub>
+- Financial Times investigation describes a $12bn scam call centre sector in wartime Ukraine, with offices resembling ordinary corporate workplaces but run by criminal networks.
+- Shows how organised fraud is operating inside a country at war; the item gives no details on enforcement or policy response.
+  Sources: [Financial Times](https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1)
 
 ## International conflict & wars
 
-**⚪ 24 — Yemen: conflict and aid cuts deepen crisis for women and girls**  
-<sub>U2 · E1 · V3</sub>
-- UN News reports that women and girls in Yemen bear the heaviest burden as ongoing conflict and reduced aid funding worsen the humanitarian crisis.
-- Aid cuts compound existing hardship, putting further strain on humanitarian response for the most vulnerable.
-  Sources: [UN News](https://news.un.org/en/audio/2026/12/1169055)
+**🟠 66 — Israel kills Hizbollah commander near Beirut as Tel Aviv protests turn violent**  
+<sub>U4 · E3 · V4</sub>
+- Israeli air strike near Beirut targeted Hizbollah commander Bilal Abu Issa; separately, clashes in Tel Aviv injured more than 120 amid protests against Eisenkot's government.
+- Combines regional escalation with Lebanon and domestic unrest in Israel.
+  Sources: [Financial Times](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363)
 
-**⚪ 16 — Gaza: Christmas Eve mass held under difficult humanitarian conditions**  
-<sub>U2 · E1 · V2</sub>
-- Palestinians gathered at the Church of the Holy Family in Gaza's Old City on Thursday for Christmas Eve mass, expressing hopes for peace, justice and safety for their children.
-- The gathering highlights ongoing humanitarian hardship for Gaza's civilians.
-  Sources: [UN News](https://news.un.org/en/story/2026/12/1169074)
+**⚪ 32 — Gazans still repaying loans on destroyed homes**  
+<sub>U2 · E2 · V3</sub>
+- Palestinian banks are deducting loan repayments for assets that often no longer exist, per the FT.
+- Shows the financial burden on Gaza residents as war damage persists.
+  Sources: [Financial Times](https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1)
 
 ## International political events
 
-**⚪ 24 — Foreign Policy: US gains in Latin America hard power, loses soft power**  
-<sub>U1 · E2 · V3</sub>
-- Foreign Policy's review of Latin America's turbulent 2026 says the U.S. achieved hard-power victory in the region but suffered a soft-power defeat.
-- The item gives no further detail. It points to a gap between U.S. coercive reach and its regional influence and appeal.
-  Sources: [Foreign Policy](https://foreignpolicy.com/2026/12/25/latin-america-trump-venezuela-maduro-un-secretary-general-el-nino/)
+**🟡 59 — Serbia votes for president; student-backed candidate favoured**  
+<sub>U3 · E4 · V3</sub>
+- Serbians vote in a presidential election, with the candidate backed by the student-led Student List set to win.
+- Prospects for closer ties with the EU remain uncertain despite the Student List's rise to power.
+  Sources: [Euractiv](https://www.rapporteur.com/news/serbia-votes-for-president-with-student-backed-candidate-set-to-win/)
+
+**⚪ 16 — Labour off track on key 2024 manifesto pledges**  
+<sub>U2 · E1 · V2</sub>
+- FT assessment: the UK governing party, which promised 'national renewal' in 2024, is not on track to meet pledges in areas such as the NHS and housebuilding.
+  Sources: [Financial Times](https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1)
+
+**⚪ 16 — Congress set to use subpoena powers against Trump administration**  
+<sub>U2 · E1 · V2</sub>
+- After two years of executive-branch use of specialized subpoenas, Congress gets its turn to use its own investigative powers.
+- This raises oversight pressure on the Trump administration.
+  Sources: [Wired](https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/)
+
+## UN & global governance
+
+**⚪ 32 — Famine threatens South Sudan as aid shrinks**  
+<sub>U3 · E1 · V3</sub>
+- Conflict, extreme weather, shrinking humanitarian assistance and access problems are deepening hunger across South Sudan, pushing families towards catastrophe, UN News reports.
+- Mothers describe going hungry while their children suffer; the account highlights the human cost of reduced aid funding.
+  Sources: [UN News](https://news.un.org/en/story/2026/12/1169072)
+
+**⚪ 25 — Guterres bids farewell at his last UN climate conference in Antalya**  
+<sub>U2 · E2 · V2</sub>
+- At the climate conference in Antalya, Türkiye, Secretary-General António Guterres received ovations and a "Make Polluters Pay" award from climate campaigners at what was his last COP.
+- PassBlue profiles his path from humanitarian to UN chief, as his tenure nears its end.
+  Sources: [PassBlue 🎥](https://passblue.com/2026/12/26/the-humanitarian-who-became-un-secretary-general/)
 
 ## Climate change & resilience
 
-**⚪ 8 — Rising temperatures make pregnancy and newborn care deadlier in East Africa**  
+**⚪ 16 — Climate change is already degrading coffee quality**  
+<sub>U1 · E2 · V2</sub>
+- Rising temperatures and increasing water stress are already lowering coffee quality, and further decline is expected.
+- Matters for producers, supply chains and consumer prices in a climate-exposed commodity.
+  Sources: [Wired](https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/)
+
+**⚪ 8 — China rewilding its booming coastline**  
 <sub>U1 · E1 · V2</sub>
-- Rachel Zaslow, who has trained midwives in remote East African regions for two decades, reports that rising temperatures are making pregnancy and newborn survival more dangerous (Wired).
-- Climate change is putting at risk gains in maternal mortality reduction in Uganda, with implications for health-system resilience and adaptation.
-  Sources: [Wired](https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/)
+- UNEP reports on China's efforts to restore natural habitats along its heavily developed coast; no further detail in the item.
+- Shows coastal ecosystem restoration being pursued alongside economic growth.
+  Sources: [UNEP](https://www.unep.org/index%2ephp/en/news-and-stories/video/how-china-rewilding-its-booming-coastline)
 
 ## International technology & AI
 
-**⚪ 32 — Mexico seeks bigger share of AI-driven chip boom**  
-<sub>U2 · E2 · V3</sub>
-- US infrastructure spending is fuelling a surge in Mexican tech exports.
-- Mexico is trying to build its own chip sector to capture more of the rewards.
-  Sources: [Financial Times](https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1)
+**🔴 82 — EU pursues frontier AI race, with warnings over application-only focus**  
+<sub>U3 · E5 · V5</sub>
+- The EU says it will not cede the frontier AI race to the US and China.
+- Critics warn that focusing on applications risks repeating Europe's experience with cloud computing.
+  Sources: [Financial Times](https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1)
 
-**⚪ 32 — AI-found software flaws push mobile makers to change update cadence**  
-<sub>U2 · E2 · V3</sub>
-- AI tools are speeding up discovery of software flaws; Apple, Google and other mobile OS makers are changing how updates work.
-- Users may face more frequent, and possibly more annoying, updates.
-  Sources: [Wired](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
+**🟡 49 — North Korean crypto hacks reportedly use AI and social engineering**  
+<sub>U3 · E2 · V4</sub>
+- Hackers reportedly compromised the computers of at least five Binance workers before a $6.3 billion hack that led Binance to pause withdrawals for several days this fall.
+- Reports point to AI-assisted social engineering as a growing threat to crypto exchanges.
+  Sources: [TechCrunch](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
 
-**⚪ 32 — AI researchers 'pace-quit' over safety concerns**  
-<sub>U2 · E2 · V3</sub>
-- Researchers are leaving AI labs over fears development is outstripping safety.
-- The trend is fuelling a growing push for regulation that could reshape the race toward superintelligence.
-  Sources: [TechCrunch](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+**🟡 41 — Industrial robotics: EU adviser sees 'next frontier', Kawasaki doubts humanoids**  
+<sub>U2 · E3 · V3</sub>
+- The EU's industrial AI adviser calls robots the 'next frontier' for productivity, but says they must first be trained on factory workers' know-how.
+- Kawasaki Heavy Industries' chief says humanoids are not suited to routine factory work and that robots' impact on manufacturing is far from certain.
+  Sources: [Euractiv](https://www.rapporteur.com/news/robots-are-coming-for-europes-factory-workers-know-how/) · [Financial Times](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1)
 
-**⚪ 25 — Cyber attacks on luxury yachts rising**  
-<sub>U2 · E2 · V2</sub>
-- Lawyers and advisers report more incidents, from outsiders taking control of onboard technology to CCTV hacks used for blackmail.
-  Sources: [Financial Times](https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1)
+**⚪ 16 — Study: AI chatbots drop safe medical advice under user pushback**  
+<sub>U2 · E1 · V2</sub>
+- A new study finds chatbots often give solid medical advice at first but abandon it when users resist.
+- This raises safety concerns for AI use in health contexts.
+  Sources: [TechCrunch](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
 
 ## Asia–Europe & Global South
 
-**⚪ 32 — Foreign universities accelerate India campus openings**  
-<sub>U2 · E2 · V3</sub>
-- Universities from the UK and US are stepping up campus openings in India as their international student recruitment falls sharply.
-- Signals a shift in higher-education flows toward India as a host market, amid pressure on traditional destinations.
-  Sources: [Financial Times](https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1)
+**🟡 50 — ICRIER assesses potential gains for India from three trade deals**  
+<sub>U3 · E3 · V3</sub>
+- ICRIER published an analysis titled "Hat-trick of trade deals: Potential gains for India". No further detail was provided in the item.
+- Relevant to India's trade policy and its economic ties with partners, including Europe.
+  Sources: [ICRIER](https://icrier.org/hat-trick-of-trade-deals-potential-gains-for-india/?utm_source=rss&utm_medium=rss&utm_campaign=hat-trick-of-trade-deals-potential-gains-for-india)
 
-**⚪ 32 — Thailand's 2025 campaign against Cambodian scam hubs failed to curb cyberscams**  
-<sub>U2 · E2 · V3</sub>
-- Thailand's brief 2025 war and continued occupation of Cambodian border scam compounds have not reduced cyberscams; the industry has adapted.
-- Shows limits of military action against transnational scam networks in Southeast Asia.
-  Sources: [The Diplomat](https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/)
+**⚪ 16 — European football's commercial ties with Africa seen as lopsided**  
+<sub>U1 · E2 · V2</sub>
+- EUobserver says football's growth as a global business has created large African audiences and a route abroad for young African players.
+- It also says the sport offers 'sportswashing' advertising opportunities to some of Africa's less savoury regimes.
+  Sources: [EUobserver](https://euobserver.com/260188/tribal-fans-but-global-brands-european-footballs-lopsided-deal-with-africa/)
+
+## Cities & local governance
+
+**⚪ 16 — ORF: Delhi's clean air strategy needs a reset**  
+<sub>U2 · E1 · V2</sub>
+- Observer Research Foundation analysis argues Delhi's pollution control efforts give an illusion of progress and calls for a reset of the city's clean air strategy.
+- Relevant to urban governance: it questions how effective city-level air quality policy is in a major Indian metropolis.
+  Sources: [Observer Research Foundation (ORF)](https://www.orfonline.org/research/the-illusion-of-pollution-control-why-delhi-s-clean-air-strategy-needs-a-reset)
 
 ## Migration & social cohesion
 
-**⚪ 16 — Iranian women singers defy ban on female vocal performance**  
-<sub>U2 · E1 · V2</sub>
-- A new generation of female singers in Iran is challenging restrictions on artistic freedom, per the Financial Times.
-- Shows how cultural expression and women's rights remain contested between citizens and the state.
-  Sources: [Financial Times](https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c)
+**⚪ 25 — NZZ guest column: Gen-Z protests mark 2026 in Europe**  
+<sub>U1 · E3 · V2</sub>
+- NZZ publishes an opinion piece by left-wing political influencer Flavien Gousset arguing that 2026 was the year of Gen-Z protests in Europe and that Europeans should be grateful for them.
+- Signals how youth-led social movements are being framed in the European debate on democracy and social cohesion; the item gives no further detail on specific protests.
+  Sources: [Neue Zürcher Zeitung (NZZ)](https://www.nzz.ch/schweiz/2026-war-das-jahr-der-gen-z-proteste-in-europa-dafuer-sollten-wir-dankbar-sein-schreibt-der-linke-politinfluencer-flavien-gousset-ld.10099654)
 
 ## Responsible business & ESG
 
-**🟡 57 — Social media firms face first compelled child-safety overhauls**  
+**🟡 57 — Permira–CDP deal raises investor concerns over climate data**  
 <sub>U3 · E3 · V4</sub>
-- Five years after Frances Haugen's whistleblowing on Meta, social media companies are for the first time being compelled to make wholesale changes to better protect children on their platforms.
-- Wired frames this as social media's 'Big Tobacco moment', signalling rising legal and regulatory accountability for platform business models.
-  Sources: [Wired](https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/)
+- Permira's agreement with climate disclosure group CDP has caused investor unease. Critics say it brings a profit-driven structure to the organisation.
+- Critics argue the structure will affect the flow of corporate climate information, which matters for ESG reporting and investor decision-making.
+  Sources: [Financial Times](https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1)
+
+**⚪ 25 — Probe at Planet Ice, UK's biggest ice rink chain**  
+<sub>U2 · E2 · V2</sub>
+- Planet Ice's rinks, used by children and professionals, sit behind a tax-efficient network of charities and related companies.
+- The chain is subject to a probe, which raises questions about governance and charity-linked structures.
+  Sources: [Financial Times](https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1)
+
+## Public sector innovation
+
+**⚪ 16 — NHS pension seen as untapped tool for staff retention**  
+<sub>U1 · E2 · V2</sub>
+- Financial Times asks whether greater awareness of the NHS's generous defined-benefit pension scheme could deter workers from leaving the health service.
+- Matters for public-sector workforce retention: pension benefits are framed as a low-cost lever against staff attrition.
+  Sources: [Financial Times](https://www.ft.com/content/e40c20cb-d90e-4afa-b65b-59095921dbea?syn-25a6b1a6=1)
