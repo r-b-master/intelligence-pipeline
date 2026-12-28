@@ -1,0 +1,34 @@
+Daily briefing — Mon 28 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [84] Finnish jet shot down Russian Kh-101 missile over central Finland; accidental launch not ruled out. (Polish Institute of International Affairs (PISM): https://pism.pl/publikacje/zestrzelenie-pocisku-ch-101-nad-finlandia)
+2. [84] Europe criticises US strikes on Cuba; EU imposes temporary flight ban over the island. (Euractiv: https://www.rapporteur.com/news/europe-urges-restraint-after-us-strikes-on-cuba/)
+3. [75] Slovak PM Fico criticised EU sanctions on Russia in talks with Putin. (Euractiv: https://www.rapporteur.com/news/slovak-pm-fico-slams-eu-sanctions-in-talks-with-putin/)
+4. [66] Commentary urges Europe to secure control of frozen Russian assets in 2027. (EUobserver: https://euobserver.com/260725/what-might-2027-bring-it-must-be-the-year-europe-takes-control-of-putins-billions-before-someone-else-does/)
+5. [66] Export controls on critical minerals shape supply access; US, China, Africa and Congo vie for position. (Global Trade Alert: https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories)
+
+EUROPEAN SECURITY AND RUSSIA
+• Commentaries debate how far European leaders should confront Putin, while Van Gennip says Europe must choose its own strength.
+• Ukraine war shifts toward hybrid warfare and battlefield innovation, including drones, AI and wartime medicine.
+Sources: EUobserver (https://euobserver.com/261807/donald-of-oz-downfall-the-united-states-remains-a-law-governed-democracy-what-about-europe/) · Het Financieele Dagblad (https://fd.nl/opinie/1622000/europa-blijft-alleen-overeind-als-het-nu-keuzes-maakt-en-doorpakt) · Foreign Policy (https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/) · War on the Rocks (https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/)
+
+TECHNOLOGY, AI AND CHIPS
+• Trump reportedly warned Republicans that new chip export controls could make an attack on Taiwan 'inevitable'; Singapore indicted Megaspeed over Nvidia chip transfers to China.
+• AI concerns may push EU regulators toward tougher Big Tech fines, though US and China pushback and Ireland's enforcement bottleneck complicate this.
+Sources: TechCrunch (https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) · Financial Times (https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1) · EUobserver (https://euobserver.com/261504/what-might-2027-bring-ai-fears-may-push-eu-regulators-to-hit-harder-against-big-tech/)
+
+GEOECONOMICS AND TRADE
+• Chinese carmakers are expected to intensify exports in 2027, described as a structural threat to European manufacturers.
+• Russia extended zero export duties on grains and capped sunflower duties through March 2027.
+Sources: Handelsblatt (https://www.handelsblatt.com/unternehmen/industrie/autobauer-wie-china-2027-den-druck-auf-europas-autoindustrie-erhoeht/100275966.html) · Global Trade Alert (https://globaltradealert.org/state-act/100661-russia-government-zeroes-grain-export-duties-and-caps-sunflower-oil-and-meal-duties-september-december-2026)
+
+DATA AND EU POLICY
+• Compromised workplace survey data covering 15 countries may have fed EU lawmaking; Ipsos blames an Italian contractor.
+Sources: EUobserver (https://euobserver.com/261800/dodgy-workplace-survey-data-from-15-countries-could-have-been-used-to-make-eu-laws/)
+
+OTHER CONFLICTS AND POLITICS
+• Israel killed a Hezbollah commander; Lebanon warned of escalation and Iran condemned the strike.
+• Serbia's student-movement candidate won the presidency with nearly 84% in a boycotted vote.
+Sources: Euractiv (https://www.rapporteur.com/news/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander/) · Financial Times (https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
