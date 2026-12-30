@@ -1,0 +1,36 @@
+Daily briefing — Wed 30 Dec 2026
+
+TOP 5 TODAY (score 0–100)
+1. [100] EU sanctions on Russian gas take effect on New Year's Day, slowing Arctic LNG. (EUobserver: https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade/)
+2. [92] Russia hits Ukrainian power and water hours before a 48-hour New Year ceasefire. (Euractiv: https://www.rapporteur.com/news/russian-missiles-pound-ukraine-hours-before-new-year-truce/)
+3. [84] Germany blames Russia for foiled arson plot against a drone-components maker. (Financial Times: https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1)
+4. [84] EU gas storage is falling as the Russian import ban nears. (Euractiv: https://www.rapporteur.com/news/europes-gas-stockpile-dwindles-as-russian-import-ban-looms/)
+5. [84] US strikes on Cuba raise risks to Gulf Coast LNG shipping lanes. (The Verge: https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
+
+RUSSIA, UKRAINE AND EUROPEAN SECURITY
+• Dutch think tank HCSS lists incidents with possible Russian links; Atlantic Council warns of an intensifying Russian information war against Europe.
+• Fico met Putin in the Kremlin and rejected a new Iron Curtain; critics see election-campaign motives. Turkey is removing S-400s to pursue F-35s.
+• Ukraine hit a Russian plant in Bryansk region using only domestic missiles, according to PISM.
+Sources: Financial Times (https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1) · The Hague Centre for Strategic Studies (HCSS) (https://hcss.nl/news/gerben-bakker-is-nederland-in-oorlog-met-rusland-het-kan-elk-moment-ernstig-foutgaan/) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/) · EUobserver (https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign/)
+
+US STRIKE ON CUBA
+• Russia, China and US allies condemned the strike as a precedent; the UN Security Council met. Trump called talks with Cuba 'extremely good'.
+• Spain's Vox backs the strike, complicating coalition talks; Kim Jong Un condemned it but voiced 'good feelings' for Trump.
+Sources: Financial Times (https://www.ft.com/content/d83d2c54-cfed-43e1-a327-dda9596b32a0?syn-25a6b1a6=1) · Polish Institute of International Affairs (PISM) (https://pism.pl/publikacje/przyczyny-i-konsekwencje-ataku-usa-na-kube) · Atlantic Council (GeoEconomics Center) (https://www.atlanticcouncil.org/dispatches/the-long-economic-tail-of-precision-military-strikes-against-cuba/) · Foreign Affairs (https://www.foreignaffairs.com/cuba/how-lose-latin-america)
+
+ENERGY AND TRADE
+• Moscow warns the EU gas ban will raise prices; Russian LNG tankers are gathering off Norway.
+• Brazil seeks retaliation as the EU delays lifting its poultry ban; a decision is expected 19 January. Manila extended its pork import ban.
+Sources: EUobserver (https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade/) · Euractiv (https://www.rapporteur.com/news/europes-gas-stockpile-dwindles-as-russian-import-ban-looms/)
+
+CYBER, TECH AND ESG
+• European banks took services offline over a cyber threat; Google says a hacker accessed code from two AI models.
+• WRI says rescinding the US SEC climate disclosure rule leaves investors blind to climate risk.
+Sources: Euractiv (https://www.rapporteur.com/news/several-european-banks-take-services-offline-over-cyber-threat/) · World Resources Institute (WRI) (https://www.wri.org/insights/rescinding-sec-climate-disclosure-rule-impacts)
+
+SOCIETY AND LOCAL GOVERNMENT
+• A security incident at BNG stops some Dutch municipalities entering or authorising payments.
+• Europe's largest anti-racism NGO loses EU funding; Ceuta's emergency ends amid pressure on migrants.
+Sources: VNG (Association of Netherlands Municipalities) (https://vng.nl/nieuws/liveblog-veiligheidsincident-bij-bng) · EUobserver (https://euobserver.com/260210/israeli-politicians-praise-europes-far-right-as-funding-cuts-poised-to-close-eus-largest-anti-racism-ngo/)
+
+Full briefing, ranking and all stories: https://github.com/r-b-master/intelligence-pipeline/blob/main/archive/latest.md
