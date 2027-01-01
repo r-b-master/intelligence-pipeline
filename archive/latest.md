@@ -1,5 +1,5 @@
-# Daily briefing — Thursday 31 December 2026
+# Daily briefing — Friday 01 January 2027
 
-_0 stories from 151 new items across 279 sources._
+_0 stories from 122 new items across 279 sources._
 
 _No relevant new items today._
