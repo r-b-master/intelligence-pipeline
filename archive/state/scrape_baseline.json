@@ -218,6 +218,7 @@
     "https://fd.nl/politiek/1622213/von-der-leyen-stopt-eind-2029-als-voorzitter-van-de-europese-commissie",
     "https://fd.nl/politiek/1622778/wachtlijst-bij-uwv-loopt-verder-op-minister-vijlbrief-grijpt-in-fundamentele-verandering-nodig",
     "https://fd.nl/politiek/1623419/wat-verandert-er-in-2027-in-de-belastingen",
+    "https://fd.nl/politiek/1624065/stevige-groei-in-2027-als-we-het-kunnen-waarmaken",
     "https://fd.nl/samenleving/1620163/na-de-ramp-keerden-de-pelikanen-terug-naar-oekraine",
     "https://fd.nl/samenleving/1620260/techbazen-bereiden-zich-voor-op-het-einde-van-onze-wereld-zeggen-naomi-klein-en-astra-taylor",
     "https://fd.nl/samenleving/1620261/roeland-wil-2-6-mln-terug-die-hij-uitleende-aan-bart-branchegenoot-met-een-uitmuntende-babbel",
@@ -328,6 +329,7 @@
     "https://www.nzz.ch/international/frankreichs-wahl-2027-was-auf-dem-spiel-steht-fuer-die-ukraine-ld.10098531",
     "https://www.nzz.ch/international/g20-treffen-2026-putin-geisselt-sanktionen-trump-wirbt-fuers-golfhotel-ld.10092070",
     "https://www.nzz.ch/international/illegale-migration-ueber-den-aermelkanal-tiefster-stand-seit-2021-ld.10104373",
+    "https://www.nzz.ch/international/iran-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021246",
     "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
     "https://www.nzz.ch/international/lage-im-gazastreifen-news-und-hintergruende-zum-konflikt-im-nahen-osten-ld.1920307",
     "https://www.nzz.ch/international/libyen-wer-ist-khalifa-haftars-sohn-saddam-ld.10082055",
@@ -410,6 +412,7 @@
     "https://www.handelsblatt.com/audio/economic-challenges-podcast/economic-challenges-podcast-tipp-grosse-einschnitte-in-trumps-sozialpolitik-ab-2027/100280740.html",
     "https://www.handelsblatt.com/audio/handelsblatt-invest/invest-rally-im-dax-verschobener-ipo-was-die-hosts-2027-erwarten/100221428.html",
     "https://www.handelsblatt.com/audio/handelsblatt-invest/invest-rally-im-dax-verschobener-ipo-was-die-hosts-2027-erwarten/100279808.html",
+    "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-welche-entwicklungen-praegen-das-jahr-2027/100281328.html",
     "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-anleihen-unternehmen-leihen-sich-rekordsummen/100277813.html",
     "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-das-ende-der-35-stunden-woche-ist-erst-der-anfang-der-zumutungen/100275541.html",
     "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-das-problem-des-kanzlers-ist-jetzt-die-spd-nicht-die-afd/100278487.html",
@@ -2214,6 +2217,7 @@
     "https://www.orfonline.org/research/rethinking-consent-in-the-age-of-ai",
     "https://www.orfonline.org/research/rethinking-high-skill-labour-mobility-between-the-united-states-and-india",
     "https://www.orfonline.org/research/rethinking-how-to-finance-africa-s-climate-action-after-cop31",
+    "https://www.orfonline.org/research/scope-3-emission-index-corporate-decarbonisation-beyond-the-factory-gate",
     "https://www.orfonline.org/research/sheikh-hasina-s-return-gambit-the-politics-of-legitimacy-and-survival",
     "https://www.orfonline.org/research/stockpiling-energy-security-the-gulf-and-asia-s-complementary-pursuits-of-oil-storage",
     "https://www.orfonline.org/research/surf-up-a-strategic-urban-resilience-framework-for-uttar-pradesh",
@@ -2580,7 +2584,10 @@
     "https://news.un.org/en/story/2026/12/1169093",
     "https://news.un.org/en/story/2026/12/1169094",
     "https://news.un.org/en/story/2026/12/1169096",
-    "https://news.un.org/en/story/2026/12/1169098"
+    "https://news.un.org/en/story/2026/12/1169098",
+    "https://news.un.org/en/story/2027/01/1169095",
+    "https://news.un.org/en/story/2027/01/1169097",
+    "https://news.un.org/en/story/2027/01/1169099"
   ],
   "WHO": [
     "https://www.who.int/campaigns/international-day-of-persons-with-disabilities/2026",
@@ -2845,6 +2852,7 @@
     "https://www.unep.org/en/news-and-stories/video/seattles-green-comeback-meet-communities-uniting-nature",
     "https://www.unep.org/index%2Ephp/en/news-and-stories/press-release/cop31-governments-back-action-extreme-heat-and-sustainable-cooling",
     "https://www.unep.org/index%2Ephp/en/news-and-stories/story/carbon-credits-can-pay-protecting-forest-they-do-who-bears-cost",
+    "https://www.unep.org/index%2Ephp/en/news-and-stories/story/here-are-three-delicious-recipes-holiday-leftovers-michelin-starred-chef",
     "https://www.unep.org/index%2Ephp/en/news-and-stories/story/un-holding-major-conference-water-heres-why-its-important",
     "https://www.unep.org/index%2ephp/en/news-and-stories/video/how-china-rewilding-its-booming-coastline"
   ],
